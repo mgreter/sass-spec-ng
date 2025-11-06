@@ -14,8 +14,6 @@ Error: Interpolation isn't allowed in plain CSS.
   plain.css 2:11  @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> identifier/input.scss
 @use 'plain'
 <===> identifier/plain.css
@@ -32,8 +30,6 @@ Error: Interpolation isn't allowed in plain CSS.
   plain.css 2:7   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> quoted_string/input.scss
 @use 'plain'
 <===> quoted_string/plain.css
@@ -50,8 +46,6 @@ Error: Interpolation isn't allowed in plain CSS.
   plain.css 2:8   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> standalone/input.scss
 @use 'plain'
 <===> standalone/plain.css
@@ -67,3 +61,4 @@ Error: Interpolation isn't allowed in plain CSS.
   '
   plain.css 2:6   @use
   input.scss 1:1  root stylesheet
+

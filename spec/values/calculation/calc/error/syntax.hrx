@@ -9,8 +9,6 @@ Error: Missing argument.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> leading_operator/input.scss
 a {b: calc(+ 1px)}
 
@@ -74,8 +72,6 @@ Error: This operation can't be used in a calculation.
   '
   input.scss 1:16  root stylesheet
 
-<===>
-================================================================================
 <===> hash/input.scss
 a {b: calc(#)}
 
@@ -141,8 +137,6 @@ Error: "+" and "-" must be surrounded by whitespace in calculations.
   '
   input.scss 1:13  root stylesheet
 
-<===>
-================================================================================
 <===> no_whitespace/plus/after/input.scss
 a {b: calc(1 +1)}
 
@@ -174,8 +168,6 @@ Error: "+" and "-" must be surrounded by whitespace in calculations.
   '
   input.scss 1:14  root stylesheet
 
-<===>
-================================================================================
 <===> no_whitespace/plus/both/input.scss
 a {b: calc(1+1)}
 
@@ -187,8 +179,6 @@ Error: "+" and "-" must be surrounded by whitespace in calculations.
   '
   input.scss 1:13  root stylesheet
 
-<===>
-================================================================================
 <===> no_whitespace/minus/before/input.scss
 a {b: calc(1- 1)}
 
@@ -200,8 +190,6 @@ Error: "+" and "-" must be surrounded by whitespace in calculations.
   '
   input.scss 1:13  root stylesheet
 
-<===>
-================================================================================
 <===> no_whitespace/minus/after/input.scss
 a {b: calc(1 -1)}
 
@@ -213,8 +201,6 @@ Error: "+" and "-" must be surrounded by whitespace in calculations.
   '
   input.scss 1:14  root stylesheet
 
-<===>
-================================================================================
 <===> no_whitespace/minus/both/input.scss
 a {b: calc(1-1)}
 
@@ -225,3 +211,4 @@ Error: "+" and "-" must be surrounded by whitespace in calculations.
   |             ^
   '
   input.scss 1:13  root stylesheet
+

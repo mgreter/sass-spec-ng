@@ -14,8 +14,6 @@ Error: Missing argument $color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_many/input.scss
 @use "sass:color";
 a {b: color.adjust(red, 1)}

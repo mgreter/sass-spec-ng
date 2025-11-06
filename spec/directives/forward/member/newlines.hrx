@@ -36,8 +36,6 @@ Error: Nothing may be indented beneath a @forward rule.
   '
   input.sass 2:3  root stylesheet
 
-<===>
-================================================================================
 <===> error/show/whitespace_between/input.sass
 @forward "upstream" show a
   c
@@ -53,3 +51,4 @@ Error: Nothing may be indented beneath a @forward rule.
   |   ^
   '
   input.sass 2:3  root stylesheet
+

@@ -15,8 +15,6 @@ Error: Missing argument.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/syntax/one_arg/input.scss
 a {b: clamp(1px)}
 
@@ -94,8 +92,6 @@ Error: 1s and 2px are incompatible.
   '
   input.scss 1:13  root stylesheet
 
-<===>
-================================================================================
 <===> error/known_incompatible/second/input.scss
 a {b: clamp(1px, 2s, 3px)}
 
@@ -108,8 +104,6 @@ Error: 1px and 2s are incompatible.
   '
   input.scss 1:13  root stylesheet
 
-<===>
-================================================================================
 <===> error/known_incompatible/third/input.scss
 a {b: clamp(1px, 2px, 3s)}
 
@@ -122,8 +116,6 @@ Error: 1px and 3s are incompatible.
   '
   input.scss 1:13  root stylesheet
 
-<===>
-================================================================================
 <===> error/complex_unit/input.scss
 a {b: clamp(1px*1px, 2%*2%, 3px*3px)}
 
@@ -135,8 +127,6 @@ Error: Number calc(1px * 1px) isn't compatible with CSS calculations.
   '
   input.scss 1:13  root stylesheet
 
-<===>
-================================================================================
 <===> simplified/lower_bound/far_below/input.scss
 a {b: clamp(1px, 0px, 3px)}
 

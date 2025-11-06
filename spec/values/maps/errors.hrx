@@ -9,3 +9,4 @@ Error: (foo: bar) isn't a valid CSS value.
   |             ^^^^
   '
   input.scss 2:13  root stylesheet
+

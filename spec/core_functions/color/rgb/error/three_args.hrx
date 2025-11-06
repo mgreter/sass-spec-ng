@@ -11,8 +11,6 @@ Error: $red: "foo" is not a number.
   '
   input.scss 2:6  root stylesheet
 
-<===>
-================================================================================
 <===> green/type/input.scss
 a {
   b: rgb(0, "foo", 0);
@@ -26,8 +24,6 @@ Error: $green: "foo" is not a number.
   '
   input.scss 2:6  root stylesheet
 
-<===>
-================================================================================
 <===> blue/type/input.scss
 a {
   b: rgb(0, 0, "foo");
@@ -40,3 +36,4 @@ Error: $blue: "foo" is not a number.
   |      ^^^^^^^^^^^^^^^^
   '
   input.scss 2:6  root stylesheet
+

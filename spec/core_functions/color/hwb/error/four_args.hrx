@@ -10,8 +10,6 @@ Error: Expected hue channel to be a number, was "foo".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> whiteness/type/input.scss
 @use "sass:color";
 a {b: color.hwb(0, "foo", 40%, 0.5)}
@@ -24,8 +22,6 @@ Error: Expected whiteness channel to be a number, was "foo".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> whiteness/unit/none/input.scss
 @use "sass:color";
 a {b: color.hwb(0, 30, 40%, 0.5)}
@@ -38,8 +34,6 @@ Error: $whiteness: Expected 30 to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> whiteness/unit/wrong/input.scss
 @use "sass:color";
 a {b: color.hwb(0, 30px, 40%, 0.5)}
@@ -52,8 +46,6 @@ Error: $whiteness: Expected 30px to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> blackness/type/input.scss
 @use "sass:color";
 a {b: color.hwb(0, 30%, "foo", 0.5)}
@@ -66,8 +58,6 @@ Error: Expected blackness channel to be a number, was "foo".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> blackness/unit/none/input.scss
 @use "sass:color";
 a {b: color.hwb(0, 30%, 40, 0.5)}
@@ -80,8 +70,6 @@ Error: $blackness: Expected 40 to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> blackness/unit/wrong/input.scss
 @use "sass:color";
 a {b: color.hwb(0, 30%, 40px, 0.5)}
@@ -94,8 +82,6 @@ Error: $blackness: Expected 40px to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> alpha/unit/input.scss
 @use "sass:color";
 a {b: color.hwb(0, 0%, 0%, 0.5px)}
@@ -107,3 +93,4 @@ Error: $alpha: Expected 0.5px to have unit "%" or no units.
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

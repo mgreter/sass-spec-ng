@@ -13,8 +13,6 @@ Error: Only 4 arguments allowed, but 5 were passed.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_few_args/input.scss
 a {b: mix(red)}
 
@@ -30,8 +28,6 @@ Error: Missing argument $color2.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> null_method/non_legacy/color1/input.scss
 a {b: mix(lch(20% -20 0), red)}
 
@@ -54,8 +50,6 @@ Error: $color1: To use color.mix() with non-legacy color lch(20% 0 0deg), you mu
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> null_method/non_legacy/color2/input.scss
 a {b: mix(red, lch(20% -20 0))}
 
@@ -78,8 +72,6 @@ Error: $color2: To use color.mix() with non-legacy color lch(20% 0 0deg), you mu
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> color_interpolation_method/input.scss
 a {b: mix(red, blue, $method: brighter)}
 
@@ -102,8 +94,6 @@ Error: $method: Unknown color space "brighter".
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> interpolation/number/input.scss
 a {b: mix(red, blue, $method: hsl 1)}
 
@@ -126,8 +116,6 @@ Error: $method: 1 is not a string.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> interpolation_list/separator/input.scss
 a {b: mix(red, blue, $method: hsl, longer hue)}
 
@@ -139,8 +127,6 @@ Error: Positional arguments must come before keyword arguments.
   '
   input.scss 1:36  root stylesheet
 
-<===>
-================================================================================
 <===> interpolation_list/slash/input.scss
 a {b: mix(red, blue, $method: hsl/longer/hue)}
 
@@ -163,8 +149,6 @@ Error: $method: Unknown color space "hsl/longer/hue".
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> interpolation_list/quoted/input.scss
 a {b: mix(red, blue, $method: "hsl longer hue")}
 
@@ -187,8 +171,6 @@ Error: $method: Expected "hsl longer hue" to be an unquoted string.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> invalid_method/wrong_hue_keyword/input.scss
 a {b: mix(red, blue, $method: hsl longer shade)}
 
@@ -311,8 +293,8 @@ Error: $method: Hue interpolation method "HueInterpolationMethod.longer hue" may
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> missing_hue_string/input.scss
 a {b: mix(red, blue, $method: lch decreasing)}
 
@@ -359,8 +341,6 @@ Error: $method: (decreasing hue) is not a string.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/color1/input.scss
 a {b: mix(1, blue)}
 
@@ -383,8 +363,6 @@ Error: $color1: 1 is not a color.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/color2/input.scss
 a {b: mix(red, 1)}
 
@@ -407,8 +385,6 @@ Error: $color2: 1 is not a color.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/weight/input.scss
 a {b: mix(red, blue, green)}
 
@@ -431,8 +407,6 @@ Error: $weight: green is not a number.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> bounds/too_low/input.scss
 a {b: mix(red, blue, -0.001%)}
 
@@ -455,8 +429,6 @@ Error: $weight: Expected -0.001% to be within 0% and 100%.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> bounds/too_high/input.scss
 a {b: mix(red, blue, 100.001%)}
 
@@ -478,3 +450,4 @@ Error: $weight: Expected 100.001% to be within 0% and 100%.
   |       ^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 1:7  root stylesheet
+

@@ -11,8 +11,6 @@ Error: Nothing may be indented beneath a custom property.
   '
   input.sass 3:5  root stylesheet
 
-<===>
-================================================================================
 <===> brackets/curly/input.scss
 .curly {
   --prop: };

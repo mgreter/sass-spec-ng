@@ -170,8 +170,6 @@ Error: Missing argument $calc.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:meta";
 a {b: meta.calc-args(calc(var(--c)), calc(var(--d)))}
@@ -188,8 +186,6 @@ Error: Only 1 argument allowed, but 2 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/invalid_args/input.scss
 @use "sass:meta";
 a {b: meta.calc-args(1)}
@@ -201,3 +197,4 @@ Error: $calc: 1 is not a calculation.
   |       ^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

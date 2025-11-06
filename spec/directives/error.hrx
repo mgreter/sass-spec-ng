@@ -9,8 +9,6 @@ Error: a
   '
   input.sass 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> sass/semicolon_comment/input.sass
 @error a; // b
 
@@ -22,8 +20,6 @@ Error: a
   '
   input.sass 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> sass/multiline_after/input.sass
 @error
 a

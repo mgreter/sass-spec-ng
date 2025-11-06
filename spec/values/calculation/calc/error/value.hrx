@@ -10,8 +10,6 @@ Error: Value null can't be used in a calculation.
   '
   input.scss 2:12  root stylesheet
 
-<===>
-================================================================================
 <===> variable/boolean/input.scss
 $a: true;
 b {c: calc($a)}
@@ -24,8 +22,6 @@ Error: Value true can't be used in a calculation.
   '
   input.scss 2:12  root stylesheet
 
-<===>
-================================================================================
 <===> variable/color/input.scss
 $a: blue;
 b {c: calc($a)}
@@ -38,8 +34,6 @@ Error: Value blue can't be used in a calculation.
   '
   input.scss 2:12  root stylesheet
 
-<===>
-================================================================================
 <===> variable/function/input.scss
 @use 'sass:meta';
 $a: meta.get-function("get-function", $module: "meta");
@@ -53,8 +47,6 @@ Error: Value get-function("get-function") can't be used in a calculation.
   '
   input.scss 3:12  root stylesheet
 
-<===>
-================================================================================
 <===> variable/list/input.scss
 $a: 1 2 3;
 b {c: calc($a)}
@@ -67,8 +59,6 @@ Error: Value (1 2 3) can't be used in a calculation.
   '
   input.scss 2:12  root stylesheet
 
-<===>
-================================================================================
 <===> variable/map/input.scss
 $a: (b: c);
 d {e: calc($a)}
@@ -81,8 +71,6 @@ Error: Value (b: c) can't be used in a calculation.
   '
   input.scss 2:12  root stylesheet
 
-<===>
-================================================================================
 <===> variable/quoted_string/input.scss
 $a: "foo";
 b {c: calc($a)}
@@ -95,8 +83,6 @@ Error: Value "foo" can't be used in a calculation.
   '
   input.scss 2:12  root stylesheet
 
-<===>
-================================================================================
 <===> function/null/input.scss
 @function a() {@return null}
 b {c: calc(a())}
@@ -109,8 +95,6 @@ Error: Value null can't be used in a calculation.
   '
   input.scss 2:12  root stylesheet
 
-<===>
-================================================================================
 <===> function/boolean/input.scss
 @function a() {@return true}
 b {c: calc(a())}
@@ -123,8 +107,6 @@ Error: Value true can't be used in a calculation.
   '
   input.scss 2:12  root stylesheet
 
-<===>
-================================================================================
 <===> function/color/input.scss
 @function a() {@return blue}
 b {c: calc(a())}
@@ -137,8 +119,6 @@ Error: Value blue can't be used in a calculation.
   '
   input.scss 2:12  root stylesheet
 
-<===>
-================================================================================
 <===> function/function/input.scss
 @use 'sass:meta';
 @function a() {@return meta.get-function("get-function", $module: "meta")}
@@ -152,8 +132,6 @@ Error: Value get-function("get-function") can't be used in a calculation.
   '
   input.scss 3:12  root stylesheet
 
-<===>
-================================================================================
 <===> function/list/input.scss
 @function a() {@return 1 2 3}
 b {c: calc(a())}
@@ -166,8 +144,6 @@ Error: Value (1 2 3) can't be used in a calculation.
   '
   input.scss 2:12  root stylesheet
 
-<===>
-================================================================================
 <===> function/map/input.scss
 @function a() {@return (b: c)}
 d {e: calc(a())}
@@ -180,8 +156,6 @@ Error: Value (b: c) can't be used in a calculation.
   '
   input.scss 2:12  root stylesheet
 
-<===>
-================================================================================
 <===> function/quoted_string/input.scss
 @function a() {@return "foo"}
 b {c: calc(a())}
@@ -193,3 +167,4 @@ Error: Value "foo" can't be used in a calculation.
   |            ^^^
   '
   input.scss 2:12  root stylesheet
+

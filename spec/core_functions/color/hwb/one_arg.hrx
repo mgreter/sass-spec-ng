@@ -299,8 +299,6 @@ Error: $channels: Expected hue channel to be a number, was "from".
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> relative_color/error/quoted/no_alpha/input.scss
 a {b: hwb("from" #aaa h w b)}
 
@@ -312,8 +310,6 @@ Error: $channels: Expected hue channel to be a number, was "from".
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> relative_color/error/wrong_keyword/alpha/input.scss
 a {b: hwb(c #aaa h w b / 25%)}
 
@@ -325,8 +321,6 @@ Error: $channels: Expected hue channel to be a number, was c.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> relative_color/error/wrong_keyword/no_alpha/input.scss
 a {b: hwb(c #aaa h w b)}
 
@@ -337,3 +331,4 @@ Error: $channels: Expected hue channel to be a number, was c.
   |       ^^^^^^^^^^^^^^^^^
   '
   input.scss 1:7  root stylesheet
+

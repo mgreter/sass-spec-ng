@@ -146,8 +146,6 @@ Error: Number calc(-1.75px / 1em) isn't compatible with CSS calculations.
   '
   input.scss 1:13  root stylesheet
 
-<===>
-================================================================================
 <===> error/units/incompatible/first_and_second/input.scss
 a {b: hypot(1deg, 1px, 1turn)}
 
@@ -160,8 +158,6 @@ Error: 1deg and 1px are incompatible.
   '
   input.scss 1:13  root stylesheet
 
-<===>
-================================================================================
 <===> error/units/incompatible/first_and_third/input.scss
 a {b: hypot(1deg, 1turn, 1px)}
 
@@ -174,8 +170,6 @@ Error: 1deg and 1px are incompatible.
   '
   input.scss 1:13  root stylesheet
 
-<===>
-================================================================================
 <===> error/units/incompatible/second_and_third/input.scss
 a {b: hypot(1turn, 1deg, 1px)}
 
@@ -188,8 +182,6 @@ Error: 1turn and 1px are incompatible.
   '
   input.scss 1:13  root stylesheet
 
-<===>
-================================================================================
 <===> error/units/real_and_unitless/input.scss
 a {b: hypot(1px, 1)}
 
@@ -202,8 +194,6 @@ Error: 1px and 1 are incompatible.
   '
   input.scss 1:13  root stylesheet
 
-<===>
-================================================================================
 <===> error/first_type/input.scss
 a {b: hypot("0", 1px, 1px)}
 
@@ -241,8 +231,8 @@ Error: Missing argument.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> error/syntax/invalid_arg/input.scss
 a {b: hypot(12, $, 14)}
 
@@ -266,3 +256,4 @@ Error: This operation can't be used in a calculation.
   |               ^
   '
   input.scss 1:15  root stylesheet
+

@@ -50,8 +50,6 @@ Error: This variable was not declared with !default in the @used module.
   '
   input.scss 4:3  root stylesheet
 
-<===>
-================================================================================
 <===> multi_use/input.scss
 @use 'module' with (
   $a: 'a',
@@ -101,3 +99,4 @@ Error: This variable was not declared with !default in the @used module.
   |   ^^^^^^^^^^^^^
   '
   input.scss 4:3  root stylesheet
+

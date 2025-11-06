@@ -165,8 +165,6 @@ Error: Only 3 arguments allowed, but 4 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_few_args/input.scss
 @use "sass:string";
 a {b: string.split("a/b/c")}
@@ -183,8 +181,6 @@ Error: Missing argument $separator.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/string/input.scss
 @use "sass:string";
 a {b: string.split(1, "%")}
@@ -197,8 +193,6 @@ Error: $string: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/separator/input.scss
 @use "sass:string";
 a {b: string.split("1/2/3", 1)}
@@ -211,8 +205,6 @@ Error: $separator: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/limit/input.scss
 @use "sass:string";
 a {b: string.split("1/2/3", "/", "1")}
@@ -225,8 +217,6 @@ Error: $limit: "1" is not a number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/decimal/input.scss
 @use "sass:string";
 a {b: string.split("1/2/3", "/", 0.5)}
@@ -239,8 +229,6 @@ Error: $limit: 0.5 is not an int.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/negative_limit/input.scss
 @use "sass:string";
 a {b: string.split("1/2/3", "/", -1)}

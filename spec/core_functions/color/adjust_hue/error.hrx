@@ -13,8 +13,6 @@ Error: Missing argument $degrees.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_many_args/input.scss
 a {b: adjust-hue(red, 1, 2)}
 
@@ -30,8 +28,6 @@ Error: Only 2 arguments allowed, but 3 were passed.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/color/input.scss
 a {b: adjust-hue(1, 2)}
 
@@ -54,8 +50,6 @@ Error: $color: 1 is not a color.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/hue/input.scss
 a {b: adjust-hue(red, blue)}
 
@@ -78,8 +72,6 @@ Error: $degrees: blue is not a number.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> non_legacy/input.scss
 a {b: adjust-hue(lch(0% 0 0deg), 10deg)}
 
@@ -101,3 +93,4 @@ Error: adjust-hue() is only supported for legacy colors. Please use color.adjust
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 1:7  root stylesheet
+

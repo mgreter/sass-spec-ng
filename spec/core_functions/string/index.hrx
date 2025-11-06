@@ -129,8 +129,6 @@ Error: $string: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/substring/input.scss
 @use "sass:string";
 a {b: string.index("c", 1)}
@@ -143,8 +141,6 @@ Error: $substring: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_few_args/input.scss
 @use "sass:string";
 a {b: string.index("c")}
@@ -161,8 +157,6 @@ Error: Missing argument $substring.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:string";
 a {b: string.index("c", "d", "e")}
@@ -178,3 +172,4 @@ Error: Only 2 arguments allowed, but 3 were passed.
   |           ========================== declaration
   '
   input.scss 2:7  root stylesheet
+

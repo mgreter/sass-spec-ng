@@ -9,8 +9,6 @@ Error: $red: Expected 0.1px to have unit "%" or no units.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> unit/green/input.scss
 a {b: color(srgb 0.1 0.2px 0.3)}
 
@@ -22,8 +20,6 @@ Error: $green: Expected 0.2px to have unit "%" or no units.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> unit/blue/input.scss
 a {b: color(srgb 0.1 0.2 0.3px)}
 
@@ -35,8 +31,6 @@ Error: $blue: Expected 0.3px to have unit "%" or no units.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> unit/alpha/slash/input.scss
 a {b: color(srgb 0.1 0.2 0.3/0.4px)}
 
@@ -48,8 +42,6 @@ Error: $alpha: Expected 0.4px to have unit "%" or no units.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> unit/alpha/slash_list/input.scss
 @use 'sass:list';
 a {b: color(list.slash(srgb 0.1 0.2 0.3, 0.4px))}
@@ -62,8 +54,6 @@ Error: $alpha: Expected 0.4px to have unit "%" or no units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/red/input.scss
 a {b: color(srgb c 0.2 0.3)}
 
@@ -75,8 +65,6 @@ Error: $description: Expected red channel to be a number, was c.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/green/input.scss
 a {b: color(srgb 0.1 c 0.3)}
 
@@ -88,8 +76,6 @@ Error: $description: Expected green channel to be a number, was c.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/blue/input.scss
 a {b: color(srgb 0.1 0.2 c)}
 
@@ -101,8 +87,6 @@ Error: $description: Expected blue channel to be a number, was c.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/alpha/slash_list/input.scss
 @use 'sass:list';
 a {b: color(list.slash(srgb 0.1 0.2 0.3, c))}
@@ -115,8 +99,6 @@ Error: $description: c is not a number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> list/bracketed/input.scss
 a {b: color([srgb 0.1 0.2 0.3])}
 
@@ -128,8 +110,6 @@ Error: $description: Expected an unbracketed list, was [srgb 0.1 0.2 0.3]
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> list/comma/input.scss
 a {b: color((srgb, 0.1, 0.2, 0.3))}
 
@@ -141,8 +121,6 @@ Error: $description: Expected a space- or slash-separated list, was (srgb, 0.1, 
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> list/slash/three/input.scss
 @use 'sass:list';
 a {b: color(list.slash(srgb 0.1, 0.2, 0.3))}
@@ -155,8 +133,6 @@ Error: $description: Only 2 slash-separated elements allowed, but 3 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> list/slash/one/input.scss
 @use 'sass:list';
 $single-arg-slash-separated: list.append((), srgb 0.1 0.2 0.3, $separator: slash);
@@ -170,8 +146,6 @@ Error: $description: Only 2 slash-separated elements allowed, but 1 was passed.
   '
   input.scss 3:7  root stylesheet
 
-<===>
-================================================================================
 <===> list/after_space/input.scss
 a {b: color(srgb (0.1 0.2 0.3))}
 
@@ -183,8 +157,6 @@ Error: $description: Expected red channel to be a number, was (0.1 0.2 0.3).
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> list/too_few_channels/input.scss
 a {b: color(srgb 0.1 0.2)}
 
@@ -196,8 +168,6 @@ Error: $description: The srgb color space has 3 channels but (srgb 0.1 0.2) has 
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> list/too_many_channels/input.scss
 a {b: color(srgb 0.1 0.2 0.3 0.4)}
 
@@ -209,8 +179,6 @@ Error: $description: The srgb color space has 3 channels but (srgb 0.1 0.2 0.3 0
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_few_args/no_channels/input.scss
 a {b: color(srgb)}
 
@@ -222,8 +190,6 @@ Error: $description: The srgb color space has 3 channels but srgb has 0.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_few_args/no_space/input.scss
 a {b: color(1 2 3)}
 
@@ -235,8 +201,6 @@ Error: $description: 1 is not a string.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_few_args/none/input.scss
 a {b: color()}
 
@@ -252,8 +216,6 @@ Error: Missing argument $description.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_many_args/input.scss
 a {b: color(srgb 0.1 0.2 0.3 0.4)}
 
@@ -265,8 +227,6 @@ Error: $description: The srgb color space has 3 channels but (srgb 0.1 0.2 0.3 0
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> unknown_space/input.scss
 a {b: color(foo 1 2 3)}
 
@@ -278,8 +238,6 @@ Error: $description: Unknown color space "foo".
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> relative_color/quoted/alpha/input.scss
 a {b: color("from" #aaa srgb r g b / 25%)}
 
@@ -291,8 +249,6 @@ Error: $description: Expected "from" to be an unquoted string.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> relative_color/quoted/no_alpha/input.scss
 a {b: color("from" #aaa srgb r g b)}
 
@@ -304,8 +260,6 @@ Error: $description: Expected "from" to be an unquoted string.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> relative_color/wrong_keyword/alpha/input.scss
 a {b: color(c #aaa srgb r g b / 25%)}
 
@@ -317,8 +271,6 @@ Error: $description: Unknown color space "c".
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> relative_color/wrong_keyword/no_alpha/input.scss
 a {b: color(c #aaa srgb r g b)}
 
@@ -329,3 +281,4 @@ Error: $description: Unknown color space "c".
   |       ^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 1:7  root stylesheet
+

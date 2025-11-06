@@ -10,8 +10,6 @@ Error: $whiteness: Expected 1 to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> none/blackness/input.scss
 @use "sass:color";
 a {b: color.change(black, $blackness: 1)}
@@ -24,8 +22,6 @@ Error: $blackness: Expected 1 to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> wrong/whiteness/input.scss
 @use "sass:color";
 a {b: color.change(white, $whiteness: 1px)}
@@ -38,8 +34,6 @@ Error: $whiteness: Expected 1px to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> wrong/blackness/input.scss
 @use "sass:color";
 a {b: color.change(black, $blackness: 1px)}
@@ -51,3 +45,4 @@ Error: $blackness: Expected 1px to have unit "%".
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

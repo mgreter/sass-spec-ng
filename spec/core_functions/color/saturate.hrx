@@ -301,8 +301,6 @@ Error: Missing argument $amount.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 a {b: saturate(plum, 1%, 2)}
 
@@ -318,8 +316,6 @@ Error: Only 2 arguments allowed, but 3 were passed.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/one_arg/type/input.scss
 a {b: saturate(red)}
 
@@ -331,9 +327,6 @@ Error: $amount: red is not a number.
   '
   input.scss 1:7  root stylesheet
 
-
-<===>
-================================================================================
 <===> error/with_module/one_arg/type/input.scss
 @use "sass:color";
 a {b: color.saturate(var(--c))}
@@ -350,8 +343,6 @@ Error: Missing argument $amount.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/two_args/type/color/input.scss
 a {b: saturate(1, 2)}
 
@@ -374,8 +365,6 @@ Error: $color: 1 is not a color.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/two_args/type/lightness/input.scss
 a {b: saturate(plum, blue)}
 
@@ -398,8 +387,6 @@ Error: $amount: blue is not a number.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/two_args/bounds/too_low/input.scss
 a {b: saturate(plum, -0.001)}
 
@@ -422,8 +409,6 @@ Error: $amount: Expected -0.001 to be within 0 and 100.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/two_args/bounds/too_high/input.scss
 a {b: saturate(plum, 100.001)}
 
@@ -446,8 +431,6 @@ Error: $amount: Expected 100.001 to be within 0 and 100.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/non_legacy/input.scss
 a {b: saturate(color(srgb 1 1 1), 10%)}
 
@@ -469,3 +452,4 @@ Error: saturate() is only supported for legacy colors. Please use color.adjust()
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 1:7  root stylesheet
+

@@ -70,8 +70,8 @@ Error: You may not @extend selectors across media queries.
     '
   input.scss 2:6  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> cross_media/before/both_in_media/input.scss
 @media screen {
   a {@extend b}
@@ -96,8 +96,8 @@ Error: You may not @extend selectors across media queries.
     '
   input.scss 2:6  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> cross_media/after/extend_in_media/input.scss
 a {b: c}
 
@@ -118,8 +118,8 @@ Error: You may not @extend selectors across media queries.
     '
   input.scss 4:6  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> cross_media/after/both_in_media/input.scss
 @media print {
   a {b: c}
@@ -144,8 +144,8 @@ Error: You may not @extend selectors across media queries.
     '
   input.scss 6:6  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> cross_media/merged/input.scss
 @media screen {
   a {@extend b !optional}

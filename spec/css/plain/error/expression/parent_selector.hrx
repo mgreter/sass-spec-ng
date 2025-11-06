@@ -13,3 +13,4 @@ Error: The parent selector isn't allowed in plain CSS.
   '
   plain.css 2:6   @use
   input.scss 1:1  root stylesheet
+

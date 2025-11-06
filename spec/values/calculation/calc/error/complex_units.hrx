@@ -9,8 +9,6 @@ Error: Number calc(2px * 1px) isn't compatible with CSS calculations.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> multiple_numerator/from_variable/input.scss
 $a: 1px * 2px;
 b {c: calc(1% + $a)}
@@ -23,8 +21,6 @@ Error: Number calc(2px * 1px) isn't compatible with CSS calculations.
   '
   input.scss 2:12  root stylesheet
 
-<===>
-================================================================================
 <===> denominator/within_calc/input.scss
 a {b: calc(1% + 1 / 2px)}
 
@@ -36,8 +32,6 @@ Error: Number calc(0.5 / 1px) isn't compatible with CSS calculations.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> denominator/from_variable/input.scss
 @use "sass:math";
 $a: math.div(1, 2px);
@@ -51,8 +45,6 @@ Error: Number calc(0.5 / 1px) isn't compatible with CSS calculations.
   '
   input.scss 3:12  root stylesheet
 
-<===>
-================================================================================
 <===> numerator_and_denominator/within_calc/input.scss
 a {b: calc(1% + 1s / 2px)}
 
@@ -64,8 +56,6 @@ Error: Number calc(0.5s / 1px) isn't compatible with CSS calculations.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> numerator_and_denominator/from_variable/input.scss
 @use "sass:math";
 $a: math.div(1s, 2px);
@@ -78,3 +68,4 @@ Error: Number calc(0.5s / 1px) isn't compatible with CSS calculations.
   |            ^^^^^^^
   '
   input.scss 3:12  root stylesheet
+

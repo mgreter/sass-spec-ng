@@ -156,8 +156,6 @@ Error: $map: 1 is not a map.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_few_args/input.scss
 @use "sass:map";
 a {b: map.has-key(1)}
@@ -173,3 +171,4 @@ Error: Missing argument $key.
   |           ============================= declaration
   '
   input.scss 2:7  root stylesheet
+

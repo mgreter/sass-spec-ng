@@ -359,8 +359,6 @@ Error: Expected identifier.
   '
   input.scss 1:16  root stylesheet
 
-<===>
-================================================================================
 <===> error/supports/declaration/custom_prop/empty/input.scss
 @import url("a.css") supports(--a:);
 

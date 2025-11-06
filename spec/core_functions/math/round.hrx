@@ -146,8 +146,6 @@ Error: $number: c is not a number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_few_args/input.scss
 @use "sass:math";
 a {b: math.round()}
@@ -164,8 +162,6 @@ Error: Missing argument $number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:math";
 a {b: math.round(1, 2)}
@@ -182,3 +178,4 @@ Error: Only 1 argument allowed, but 2 were passed.
   |           ============== declaration
   '
   input.scss 2:7  root stylesheet
+

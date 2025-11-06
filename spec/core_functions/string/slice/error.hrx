@@ -10,8 +10,6 @@ Error: $string: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/start_at/input.scss
 @use "sass:string";
 a {b: string.slice("cde", "f")}
@@ -24,8 +22,6 @@ Error: $start-at: "f" is not a number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/end_at/input.scss
 @use "sass:string";
 a {b: string.slice("cde", 1, "f")}
@@ -38,8 +34,6 @@ Error: $end-at: "f" is not a number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> decimal/start/input.scss
 @use "sass:string";
 a {b: string.slice("", 0.5)}
@@ -52,8 +46,6 @@ Error: 0.5 is not an int.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> decimal/end/input.scss
 @use "sass:string";
 a {b: string.slice("", 1, 1.5)}
@@ -66,8 +58,6 @@ Error: 1.5 is not an int.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> unit/start/input.scss
 @use "sass:string";
 a {b: string.slice("", 1px)}
@@ -80,8 +70,6 @@ Error: $start-at: Expected 1px to have no units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> unit/end/input.scss
 @use "sass:string";
 a {b: string.slice("", 1, 2px)}
@@ -94,8 +82,6 @@ Error: $end-at: Expected 2px to have no units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> wrong_name/input.scss
 @use "sass:string";
 a {b: string.str-slice("c", 1, 1)}
@@ -126,8 +112,6 @@ Error: Missing argument $start-at.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_many_args/input.scss
 @use "sass:string";
 a {b: string.slice("cde", 1, 2, 3)}
@@ -143,3 +127,4 @@ Error: Only 3 arguments allowed, but 4 were passed.
   |           ====================================== declaration
   '
   input.scss 2:7  root stylesheet
+

@@ -10,8 +10,6 @@ Error: $lightness: Expected 30px to have unit "%" or no units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> chroma/input.scss
 @use "sass:color";
 a {b: color.change(lch(50% 30 50deg), $chroma: 20px)}
@@ -24,8 +22,6 @@ Error: $chroma: Expected 20px to have unit "%" or no units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> hue/input.scss
 @use "sass:color";
 a {b: color.change(lch(50% 30 50deg), $hue: 20%)}
@@ -37,3 +33,4 @@ Error: $hue: Expected 20% to have an angle unit (deg, grad, rad, turn).
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

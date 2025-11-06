@@ -13,8 +13,8 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:5  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> not_default/input.scss
 @use "sass:meta";
 $_: meta.load("other", $with: (a: b));
@@ -30,8 +30,8 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:5  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> namespace/input.scss
 @use "sass:meta";
 $_: meta.load("midstream", $with: (a: b));
@@ -51,8 +51,8 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:5  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> nested/input.scss
 @use "sass:meta";
 $_: meta.load("other", $with: (a: b));
@@ -68,8 +68,8 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:5  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> conflict/input.scss
 @use "sass:meta";
 $_: meta.load("midstream", $with: (a: b));
@@ -100,8 +100,8 @@ Error: This variable is available from multiple global modules.
   _midstream.scss 4:1  load()
   input.scss 2:5       root stylesheet
 
-<===>
-================================================================================
+
+
 <===> repeated_variable/input.scss
 @use "sass:meta";
 $_: meta.load("other", $with: (a-b: c, a_b: c));
@@ -240,8 +240,8 @@ Error: _other.scss was already loaded, so it can't be configured using "with".
   '
   input.scss 3:5  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> multi_configuration/double_load/unconfigured_first/input.scss
 @use "sass:meta";
 $_: meta.load("other");
@@ -260,8 +260,8 @@ Error: _other.scss was already loaded, so it can't be configured using "with".
   '
   input.scss 3:5  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> multi_configuration/double_load/through_forward/input.scss
 @use "sass:meta";
 $_: meta.load("forwarded");
@@ -291,8 +291,8 @@ Error: This module was already loaded, so it can't be configured using "with".
   _midstream.scss 1:1  load()
   input.scss 3:5       root stylesheet
 
-<===>
-================================================================================
+
+
 <===> multi_configuration/use_and_load/both_configured/input.scss
 @use "sass:meta";
 @use "other" with ($a: b);
@@ -333,8 +333,8 @@ Error: Expected expression.
   _loads.scss 2:5  @use
   input.scss 3:1   root stylesheet
 
-<===>
-================================================================================
+
+
 <===> multi_configuration/use_and_load/unconfigured_first/input.scss
 @use "sass:meta";
 @use "other";
@@ -395,8 +395,8 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:5  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> through_forward/hide/input.scss
 @use "sass:meta";
 $_: meta.load("used", $with: (a: b));
@@ -415,8 +415,8 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:5  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> through_forward/as/input.scss
 @use "sass:meta";
 $_: meta.load("used", $with: (a: b));
@@ -435,8 +435,8 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:5  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> through_forward/with/input.scss
 @use "sass:meta";
 $_: meta.load("used", $with: (a: b));

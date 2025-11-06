@@ -21,3 +21,4 @@ Error: Missing argument $color.
     '
   input.scss 7:3  colors()
   input.scss 7:3  root stylesheet
+

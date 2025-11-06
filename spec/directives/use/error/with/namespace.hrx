@@ -15,3 +15,4 @@ Error: This variable was not declared with !default in the @used module.
   |                        ^^^^^
   '
   input.scss 1:24  root stylesheet
+

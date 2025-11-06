@@ -10,3 +10,4 @@ Error: Variable keyword argument map must have string keys.
   |                   ^^^^^^^
   '
   input.scss 3:19  root stylesheet
+

@@ -16,8 +16,8 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> hide/input.scss
 @use "sass:meta";
 @include meta.load-css("used", $with: (a: b));
@@ -36,8 +36,8 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> as/input.scss
 @use "sass:meta";
 @include meta.load-css("used", $with: (a: b));
@@ -56,8 +56,8 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> with/input.scss
 @use "sass:meta";
 @include meta.load-css("used", $with: (a: b));

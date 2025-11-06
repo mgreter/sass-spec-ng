@@ -24,3 +24,4 @@ Error: "&" may only used at the beginning of a compound selector.
   '
   include.scss 1:4  @import
   input.scss 1:9    root stylesheet
+

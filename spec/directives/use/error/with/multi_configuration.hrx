@@ -21,8 +21,6 @@ Error: This module was already loaded, so it can't be configured using "with".
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> multi_file/input.scss
 @use "left";
 @use "right";
@@ -49,8 +47,6 @@ Error: This module was already loaded, so it can't be configured using "with".
   _right.scss 1:1  @use
   input.scss 2:1   root stylesheet
 
-<===>
-================================================================================
 <===> unconfigured_first/input.scss
 @use "other" as o1;
 @use "other" as o2 with ($a: b);
@@ -68,8 +64,6 @@ Error: This module was already loaded, so it can't be configured using "with".
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> through_forward/input.scss
 @use "forwarded";
 @use "midstream" with ($a: b, $c: d);
@@ -97,3 +91,4 @@ Error: This module was already loaded, so it can't be configured using "with".
   '
   _midstream.scss 1:1  @use
   input.scss 2:1       root stylesheet
+

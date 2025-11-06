@@ -103,8 +103,6 @@ Error: expected selector.
   '
   input.sass 1:2  root stylesheet
 
-<===>
-================================================================================
 <===> error/empty_placeholder/input.scss
 % {
   a: b;

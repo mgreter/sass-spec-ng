@@ -9,8 +9,6 @@ Error: $lightness: Expected 1px to have unit "%" or no units.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> unit/chroma/input.scss
 a {b: lch(1% 2px 3deg)}
 
@@ -22,8 +20,6 @@ Error: $chroma: Expected 2px to have unit "%" or no units.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> unit/hue/unrelated/input.scss
 a {b: lch(1% 2 3px)}
 
@@ -35,8 +31,6 @@ Error: $hue: Expected 3px to have an angle unit (deg, grad, rad, turn).
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> unit/hue/percent/input.scss
 a {b: lch(1% 2 3%)}
 
@@ -48,8 +42,6 @@ Error: $hue: Expected 3% to have an angle unit (deg, grad, rad, turn).
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> unit/alpha/slash/input.scss
 a {b: lch(1% 2 3deg/0.4px)}
 
@@ -61,8 +53,6 @@ Error: $alpha: Expected 0.4px to have unit "%" or no units.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> unit/alpha/slash_list/input.scss
 @use 'sass:list';
 a {b: lch(list.slash(1% 2 3deg, 0.4px))}
@@ -75,8 +65,6 @@ Error: $alpha: Expected 0.4px to have unit "%" or no units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/lightness/input.scss
 a {b: lch(c 2 3deg)}
 
@@ -88,8 +76,6 @@ Error: $channels: Expected lightness channel to be a number, was c.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/chroma/input.scss
 a {b: lch(1% c 3deg)}
 
@@ -101,8 +87,6 @@ Error: $channels: Expected chroma channel to be a number, was c.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/hue/input.scss
 a {b: lch(1% 2 c)}
 
@@ -114,8 +98,6 @@ Error: $channels: Expected hue channel to be a number, was c.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/alpha/slash_list/input.scss
 @use 'sass:list';
 a {b: lch(list.slash(1% 2 3deg, c))}
@@ -128,8 +110,6 @@ Error: $channels: c is not a number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> list/bracketed/input.scss
 a {b: lch([1% 2 3deg])}
 
@@ -141,8 +121,6 @@ Error: $channels: Expected an unbracketed list, was [1% 2 3deg]
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> list/comma/input.scss
 a {b: lch((1%, 2, 3deg))}
 
@@ -154,8 +132,6 @@ Error: $channels: Expected a space- or slash-separated list, was (1%, 2, 3deg)
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> list/slash/three/input.scss
 @use 'sass:list';
 a {b: lch(list.slash(1%, 2, 3deg))}
@@ -168,8 +144,6 @@ Error: $channels: Only 2 slash-separated elements allowed, but 3 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> list/slash/one/input.scss
 @use 'sass:list';
 $single-arg-slash-separated: list.append((), 1% 2 3deg, $separator: slash);
@@ -183,8 +157,6 @@ Error: $channels: Only 2 slash-separated elements allowed, but 1 was passed.
   '
   input.scss 3:7  root stylesheet
 
-<===>
-================================================================================
 <===> list/empty/input.scss
 a {b: lch(())}
 
@@ -196,8 +168,6 @@ Error: $channels: Color component list may not be empty.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> list/empty_space/input.scss
 @use 'sass:list';
 $empty-space: list.join((), (), $separator: space);
@@ -211,8 +181,6 @@ Error: $channels: Color component list may not be empty.
   '
   input.scss 3:7  root stylesheet
 
-<===>
-================================================================================
 <===> list/too_few_channels/input.scss
 a {b: lch(1% 2)}
 
@@ -224,8 +192,6 @@ Error: $channels: The lch color space has 3 channels but (1% 2) has 2.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> list/too_many_channels/input.scss
 a {b: lch(1% 2 3deg 0.4)}
 
@@ -237,8 +203,6 @@ Error: $channels: The lch color space has 3 channels but (1% 2 3deg 0.4) has 4.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_few_args/input.scss
 a {b: lch()}
 
@@ -254,8 +218,6 @@ Error: Missing argument $channels.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_many_args/input.scss
 a {b: lch(1%, 2, 3deg, 0.4)}
 
@@ -270,3 +232,4 @@ Error: Only 1 argument allowed, but 4 were passed.
   |           ============== declaration
   '
   input.scss 1:7  root stylesheet
+

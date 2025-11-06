@@ -335,8 +335,6 @@ Error: $module: 1 is neither a string nor a module reference.
   '
   input.scss 2:5  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_few_args/input.scss
 @use "sass:meta";
 $a: meta.module-mixins();
@@ -353,8 +351,6 @@ Error: Missing argument $module.
   '
   input.scss 2:5  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:meta";
 $a: meta.module-mixins("meta", "c");
@@ -371,8 +367,6 @@ Error: Only 1 argument allowed, but 2 were passed.
   '
   input.scss 2:5  root stylesheet
 
-<===>
-================================================================================
 <===> error/missing/input.scss
 @use "sass:meta";
 $a: meta.module-mixins("other");

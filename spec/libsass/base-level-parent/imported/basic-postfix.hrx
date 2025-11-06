@@ -24,3 +24,4 @@ Error: A top-level selector may not contain a parent selector with a suffix.
   '
   include.scss 1:1  @import
   input.scss 1:9    root stylesheet
+

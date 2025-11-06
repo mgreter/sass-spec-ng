@@ -24,8 +24,6 @@ Error: A top-level selector may not contain a parent selector with a suffix.
   '
   - 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> parent/non_initial/input.scss
 @use "sass:selector";
 a {b: selector.nest("c", "[d]&")}
@@ -43,8 +41,6 @@ Error: "&" may only used at the beginning of a compound selector.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> parent/prefix/input.scss
 @use "sass:selector";
 a {b: selector.nest("c", "d&")}
@@ -62,8 +58,6 @@ Error: "&" may only used at the beginning of a compound selector.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> invalid/initial/input.scss
 @use "sass:selector";
 a {b: selector.nest("[c")}
@@ -81,8 +75,6 @@ Error: expected more input.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> invalid/later/input.scss
 @use "sass:selector";
 a {b: selector.nest("c", "[d")}
@@ -100,8 +92,6 @@ Error: expected more input.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/initial/input.scss
 @use "sass:selector";
 a {b: selector.nest(1)}
@@ -115,8 +105,6 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/later/input.scss
 @use "sass:selector";
 a {b: selector.nest("c", 1)}
@@ -130,8 +118,6 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_few_args/input.scss
 @use "sass:selector";
 a {b: selector.nest()}

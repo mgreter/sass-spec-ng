@@ -169,8 +169,6 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> space/hwb/no_missing/input.scss
 @use "sass:color";
 a {b: color.invert(hwb(30deg 20% 40%), $space: hwb)}

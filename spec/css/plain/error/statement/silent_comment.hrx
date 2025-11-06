@@ -12,3 +12,4 @@ Error: Silent comments aren't allowed in plain CSS.
   '
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
+

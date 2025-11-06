@@ -25,3 +25,4 @@ Error: You may not @extend selectors across media queries.
     |             ^^^^^^^^^^^^^^^^ extension
     '
   input.scss 9:13  root stylesheet
+

@@ -32,8 +32,6 @@ Error: Expected "important".
   '
   input.scss 3:8  root stylesheet
 
-<===>
-================================================================================
 <===> error/syntax/sass/multiline/after_prop/input.sass
 a
   b: c
@@ -46,3 +44,4 @@ Error: Expected identifier.
   |       ^
   '
   input.sass 2:7  root stylesheet
+

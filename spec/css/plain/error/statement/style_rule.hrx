@@ -16,8 +16,6 @@ Error: Nested declarations aren't allowed in plain CSS.
   plain.css 2:6   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> nested_property/value/input.scss
 @use 'plain'
 
@@ -37,8 +35,6 @@ Error: Nested declarations aren't allowed in plain CSS.
   plain.css 2:8   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> parent_selector/suffix/input.scss
 @use 'plain';
 
@@ -54,8 +50,6 @@ Error: Parent selectors can't have suffixes in plain CSS.
   plain.css 1:4   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> trailing_combinator/no_nesting/input.scss
 @use 'plain';
 
@@ -71,8 +65,6 @@ Error: expected selector.
   plain.css 1:5   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> trailing_combinator/nesting/input.scss
 @use 'plain';
 
@@ -88,8 +80,6 @@ Error: expected selector.
   plain.css 1:5   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> leading_combinator/top_level/input.scss
 @use 'plain';
 
@@ -105,8 +95,6 @@ Error: Top-level leading combinators aren't allowed in plain CSS.
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> leading_combinator/through_load_css/input.scss
 @use "sass:meta";
 
@@ -124,8 +112,6 @@ Error: Top-level leading combinators aren't allowed in plain CSS.
   plain.css 1:1   load-css()
   input.scss 3:4  root stylesheet
 
-<===>
-================================================================================
 <===> leading_combinator/through_import/input.scss
 a {@import "plain"}
 
@@ -151,8 +137,6 @@ Error: Top-level leading combinators aren't allowed in plain CSS.
   plain.css 1:1    @import
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> placeholder_selector/input.scss
 @use 'plain'
 <===> placeholder_selector/plain.css
@@ -169,8 +153,6 @@ Error: Placeholder selectors aren't allowed in plain CSS.
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> interpolation/selector/input.scss
 @use 'plain'
 <===> interpolation/selector/plain.css
@@ -187,8 +169,6 @@ Error: Interpolation isn't allowed in plain CSS.
   plain.css 1:2   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> interpolation/declaration/input.scss
 @use 'plain'
 <===> interpolation/declaration/plain.css
@@ -205,8 +185,6 @@ Error: Interpolation isn't allowed in plain CSS.
   plain.css 2:4   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> interpolation/custom_property/input.scss
 @use 'plain'
 <===> interpolation/custom_property/plain.css
@@ -222,3 +200,4 @@ Error: Interpolation isn't allowed in plain CSS.
   '
   plain.css 2:8   @use
   input.scss 1:1  root stylesheet
+

@@ -133,8 +133,6 @@ Error: Missing argument.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 a {b: sign(0, 0)}
 
@@ -171,3 +169,4 @@ Error: This operation can't be used in a calculation.
   |              ^
   '
   input.scss 1:14  root stylesheet
+

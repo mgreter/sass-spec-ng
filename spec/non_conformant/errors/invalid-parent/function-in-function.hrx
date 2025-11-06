@@ -9,3 +9,4 @@ Error: This at-rule is not allowed here.
   |   ^^^^^^^^^^^^^^^^
   '
   input.scss 2:3  root stylesheet
+

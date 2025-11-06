@@ -130,8 +130,6 @@ Error: unrecognized syntax
   '
   input.sass 3:3  root stylesheet
 
-<===>
-================================================================================
 <===> error/after_arg_indented/sass/input.sass
 a
   b: c
@@ -148,3 +146,4 @@ Error: Nothing may be indented beneath a @extend rule.
   |     ^
   '
   input.sass 6:5  root stylesheet
+

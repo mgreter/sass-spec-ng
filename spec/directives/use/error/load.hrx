@@ -180,8 +180,6 @@ Error: Module loop: this module is already being loaded.
   '
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> loop/use_to_use/input.scss
 @use "other";
 
@@ -197,8 +195,6 @@ Error: Module loop: this module is already being loaded.
   other.scss 1:1  @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> loop/use_to_import/input.scss
 @use "other";
 
@@ -225,8 +221,6 @@ Error: This file is already being loaded.
   other.scss 1:9  @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> loop/import_to_use/input.scss
 @import "other";
 
@@ -252,8 +246,6 @@ Error: Module loop: this module is already being loaded.
   other.scss 1:1  @import
   input.scss 1:9  root stylesheet
 
-<===>
-================================================================================
 <===> conflicting_namespace/explicit/input.scss
 @use "other1" as other;
 @use "other2" as other;
@@ -272,8 +264,6 @@ Error: There's already a module with namespace "other".
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> conflicting_namespace/implicit/input.scss
 @use "dir1/other";
 @use "dir2/other";
@@ -292,8 +282,6 @@ Error: There's already a module with namespace "other".
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> conflicting_namespace/built_in/input.scss
 // Regression test for sass/dart-sass#1047
 @use "sass:math";
@@ -309,8 +297,6 @@ Error: There's already a module with namespace "math".
   '
   input.scss 3:1  root stylesheet
 
-<===>
-================================================================================
 <===> conflicting_namespace/mixed/input.scss
 @use "other";
 @use "other2" as other;
@@ -329,8 +315,6 @@ Error: There's already a module with namespace "other".
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> top_level_include_declaration/upstream_mixin/input.scss
 @use "upstream";
 @include upstream.a;
@@ -347,8 +331,6 @@ Error: Declarations may only be used within style rules.
   _upstream.scss 1:12  a()
   input.scss 2:1       root stylesheet
 
-<===>
-================================================================================
 <===> top_level_include_declaration/input_mixin/input.scss
 @use 'upstream';
 @mixin a { b: c }
@@ -365,3 +347,4 @@ Error: Declarations may only be used within style rules.
   '
   input.scss 2:12  a()
   input.scss 3:1   root stylesheet
+

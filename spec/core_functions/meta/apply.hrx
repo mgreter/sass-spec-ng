@@ -149,8 +149,6 @@ Error: Missing argument $a.
   input.scss 5:4  a()
   input.scss 5:4  root stylesheet
 
-<===>
-================================================================================
 <===> error/use_as_function/input.scss
 @use "sass:meta";
 
@@ -186,8 +184,6 @@ Error: Missing argument $mixin.
   '
   input.scss 3:4  root stylesheet
 
-<===>
-================================================================================
 <===> error/wrong_arg_type/input.scss
 @use "sass:meta";
 
@@ -201,8 +197,6 @@ Error: $mixin: 2px is not a mixin reference.
   '
   input.scss 3:4  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:meta";
 
@@ -223,8 +217,6 @@ Error: Only 0 arguments allowed, but 1 was passed.
   input.scss 6:4  a()
   input.scss 6:4  root stylesheet
 
-<===>
-================================================================================
 <===> error/missing_mixin_args/input.scss
 @use "sass:meta";
 
@@ -245,8 +237,6 @@ Error: Missing argument $a.
   input.scss 6:4  a()
   input.scss 6:4  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args_mixin_accepts_args/input.scss
 @use "sass:meta";
 
@@ -266,3 +256,4 @@ Error: Only 1 argument allowed, but 2 were passed.
     '
   input.scss 6:4  a()
   input.scss 6:4  root stylesheet
+

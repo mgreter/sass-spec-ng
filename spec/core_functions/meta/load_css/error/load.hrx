@@ -35,8 +35,6 @@ Error: Module loop: input.scss is already being loaded.
   _other.scss 2:1  load-css()
   input.scss 2:1   root stylesheet
 
-<===>
-================================================================================
 <===> top_level_include_declaration/input.scss
 @use "sass:meta";
 @include meta.load-css("upstream");
@@ -55,8 +53,6 @@ Error: Declarations may only be used within style rules.
   _upstream.scss 2:1   load-css()
   input.scss 2:1       root stylesheet
 
-<===>
-================================================================================
 <===> nested/without_use/input.scss
 @use 'sass:meta';
 .a {
@@ -77,8 +73,8 @@ Error: Declarations may only be used within style rules.
   _upstream.scss 2:1   load-css()
   input.scss 3:3       root stylesheet
 
-<===>
-================================================================================
+
+
 <===> nested/with_use/input.scss
 @use 'sass:meta';
 .a {
@@ -102,3 +98,4 @@ Error: Declarations may only be used within style rules.
   _midstream.scss 2:12  b()
   _midstream.scss 3:1   load-css()
   input.scss 3:3        root stylesheet
+

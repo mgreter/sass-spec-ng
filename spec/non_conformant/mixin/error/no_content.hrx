@@ -12,3 +12,4 @@ Error: Mixin doesn't accept a content block.
   | ^^^^^^^^^^^^^^^^^^^ invocation
   '
   input.scss 3:1  root stylesheet
+

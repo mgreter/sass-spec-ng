@@ -26,3 +26,4 @@ Error: This variable is available from multiple global modules.
     '
   _midstream.scss 4:1  @use
   input.scss 1:1       root stylesheet
+

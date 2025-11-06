@@ -15,8 +15,6 @@ Error: $selector: Parent selectors aren't allowed here.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> parse/invalid/input.scss
 @use "sass:selector";
 a {b: selector.parse("[c")}
@@ -34,8 +32,6 @@ Error: $selector: expected more input.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> parse/extra/input.scss
 @use "sass:selector";
 a {b: selector.parse("c {")}
@@ -53,8 +49,6 @@ Error: $selector: expected selector.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_nested/input.scss
 @use "sass:list";
 @use "sass:selector";
@@ -69,8 +63,6 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 3:7  root stylesheet
 
-<===>
-================================================================================
 <===> inner_comma/input.scss
 @use "sass:selector";
 a {b: selector.parse(((c,),))}
@@ -84,8 +76,6 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> outer_space/input.scss
 @use "sass:list";
 @use "sass:selector";
@@ -100,8 +90,6 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 3:7  root stylesheet
 
-<===>
-================================================================================
 <===> slash_list/top_level/input.scss
 @use "sass:selector";
 @use "sass:list";
@@ -116,8 +104,6 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 3:7  root stylesheet
 
-<===>
-================================================================================
 <===> slash_list/in_comma_list/input.scss
 @use "sass:selector";
 @use "sass:list";
@@ -132,8 +118,6 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 3:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/input.scss
 @use "sass:selector";
 a {b: selector.parse(1)}
@@ -147,8 +131,6 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> wrong_name/input.scss
 @use "sass:selector";
 a {b: selector.selector-parse(".c.d")}
@@ -179,8 +161,6 @@ Error: Only 1 argument allowed, but 2 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_few_args/input.scss
 @use "sass:selector";
 a {b: selector.parse()}
@@ -196,3 +176,4 @@ Error: Missing argument $selector.
   |           ================ declaration
   '
   input.scss 2:7  root stylesheet
+

@@ -10,3 +10,4 @@ Error: Plain CSS functions don't support keyword arguments.
   |            ^^^^^^^^^^^^^^
   '
   input.scss 2:12  root stylesheet
+

@@ -15,8 +15,6 @@ Error: $super: Parent selectors aren't allowed here.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> super/invalid/input.scss
 @use "sass:selector";
 a {b: selector.is-superselector("[c", "d")}
@@ -34,8 +32,6 @@ Error: $super: expected more input.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> super/type/input.scss
 @use "sass:selector";
 a {b: selector.is-superselector(1, "c")}
@@ -49,8 +45,6 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> sub/parent/input.scss
 @use "sass:selector";
 a {b: selector.is-superselector("c", "&")}
@@ -68,8 +62,6 @@ Error: $sub: Parent selectors aren't allowed here.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> sub/invalid/input.scss
 @use "sass:selector";
 a {b: selector.is-superselector("c", "[d")}
@@ -87,8 +79,6 @@ Error: $sub: expected more input.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> sub/type/input.scss
 @use "sass:selector";
 a {b: selector.is-superselector("c", 1)}
@@ -102,8 +92,6 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_many_args/input.scss
 @use "sass:selector";
 a {b: selector.is-superselector("c", "d", "e")}
@@ -120,8 +108,6 @@ Error: Only 2 arguments allowed, but 3 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_few_args/input.scss
 @use "sass:selector";
 a {b: selector.is-superselector("c")}
@@ -137,3 +123,4 @@ Error: Missing argument $sub.
   |           ============================== declaration
   '
   input.scss 2:7  root stylesheet
+

@@ -20,3 +20,4 @@ Error: Only 2 arguments allowed, but 3 were passed.
     '
   input.scss 4:3  foo()
   input.scss 4:3  root stylesheet
+

@@ -14,3 +14,4 @@ Error: expected selector.
   '
   input.scss 2:12  bar()
   input.scss 6:3   root stylesheet
+

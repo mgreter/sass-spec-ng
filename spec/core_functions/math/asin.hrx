@@ -120,8 +120,6 @@ Error: $number: "0" is not a number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/units/input.scss
 @use "sass:math";
 a {b: math.asin(1px)}
@@ -134,8 +132,6 @@ Error: $number: Expected 1px to have no units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/zero_args/input.scss
 @use "sass:math";
 a {b: math.asin()}
@@ -152,8 +148,6 @@ Error: Missing argument $number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:math";
 a {b: math.asin(0, 0)}
@@ -169,3 +163,4 @@ Error: Only 1 argument allowed, but 2 were passed.
   |           ============= declaration
   '
   input.scss 2:7  root stylesheet
+

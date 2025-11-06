@@ -234,8 +234,6 @@ Error: Missing argument $color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:color";
 a {b: color.complement(red, lch, 1)}
@@ -252,8 +250,6 @@ Error: Only 2 arguments allowed, but 3 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/input.scss
 @use "sass:color";
 a {b: color.complement(1)}
@@ -266,8 +262,6 @@ Error: $color: 1 is not a color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/null_space/non_legacy/input.scss
 @use "sass:color";
 a {b: color.complement(oklch(0.63 0.26 29.2))}
@@ -280,8 +274,6 @@ Error: $space: null is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/space/non_polar_angle/input.scss
 @use "sass:color";
 a {b: color.complement(red, xyz)}
@@ -308,8 +300,6 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/space/missing/legacy/same/explicit/input.scss
 @use "sass:color";
 a {b: color.complement(hsl(none 30% 40%), $space: hsl)}
@@ -322,8 +312,6 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/space/missing/legacy/analogous/hue/input.scss
 @use "sass:color";
 a {b: color.complement(hsl(none 30% 40%), $space: lch)}
@@ -336,8 +324,6 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/space/missing/legacy/analogous/lightness/input.scss
 // This is an error specifically because hsl(0deg 50% none) converts through
 // rgb(0 0 0) to lch(none 0 none), so adjusting the hue fails.
@@ -352,8 +338,6 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 4:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/space/missing/modern/same/input.scss
 @use "sass:color";
 a {b: color.complement(lch(40% 30% none), $space: hsl)}
@@ -366,8 +350,6 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/space/missing/modern/analogous/input.scss
 @use "sass:color";
 a {b: color.complement(lch(40% 30% none), $space: lch)}
@@ -380,8 +362,6 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/space/powerless/legacy/explicit/input.scss
 @use "sass:color";
 a {b: color.complement(grey, $space: hsl)}
@@ -394,8 +374,6 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/space/powerless/modern/input.scss
 @use "sass:color";
 a {b: color.complement(lab(50% 0 0), $space: lch)}
@@ -407,3 +385,4 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

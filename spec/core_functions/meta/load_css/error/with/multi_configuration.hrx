@@ -22,8 +22,8 @@ Error: _other.scss was already loaded, so it can't be configured using "with".
   '
   input.scss 3:1  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> double_load/unconfigured_first/input.scss
 @use "sass:meta";
 @include meta.load-css("other");
@@ -42,8 +42,8 @@ Error: _other.scss was already loaded, so it can't be configured using "with".
   '
   input.scss 3:1  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> double_load/through_forward/input.scss
 @use "sass:meta";
 @include meta.load-css("forwarded");
@@ -73,8 +73,8 @@ Error: This module was already loaded, so it can't be configured using "with".
   _midstream.scss 1:1  load-css()
   input.scss 3:1       root stylesheet
 
-<===>
-================================================================================
+
+
 <===> use_and_load/both_configured/input.scss
 @use "sass:meta";
 @use "other" with ($a: b);
@@ -93,8 +93,8 @@ Error: _other.scss was already loaded, so it can't be configured using "with".
   '
   input.scss 3:1  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> use_and_load/load_first/input.scss
 // This indirection is necessary so that we can execute `meta.load-css()` before
 // we begin loading `used`.
@@ -120,8 +120,8 @@ Error: This module was already loaded, so it can't be configured using "with".
   '
   input.scss 4:1  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> use_and_load/unconfigured_first/input.scss
 @use "sass:meta";
 @use "other";
@@ -140,8 +140,8 @@ Error: _other.scss was already loaded, so it can't be configured using "with".
   '
   input.scss 3:1  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> use_and_load/through_forward/input.scss
 @use "sass:meta";
 @use "forwarded";
