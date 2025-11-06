@@ -12,6 +12,31 @@ Error: 1px and 1em have incompatible units.
   '
   input.scss 1:24  root stylesheet
 
+<===> error/error-libsass
+Error: 1px and 1em have incompatible units.
+  ,
+1 | @use "other" with ($a: 1px + 1em);
+  |                              ^^^
+  '
+  input.scss 1:30  @use
+  ,
+1 | @use "other" with ($a: 1px + 1em);
+  |                        ^^^
+  '
+  input.scss 1:24  @use
+  ,
+1 | @use "other" with ($a: 1px + 1em);
+  |                        ^^^^^^^^^
+  '
+  input.scss 1:24  @use
+  ,
+1 | @use "other" with ($a: 1px + 1em);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet
+
+<===>
+================================================================================
 <===> variable_defined_later/input.scss
 @use "other" with ($a: $b);
 $b: c;

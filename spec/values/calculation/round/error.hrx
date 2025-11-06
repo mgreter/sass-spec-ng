@@ -107,6 +107,25 @@ Error: 10px and 5 are incompatible.
   '
   input.scss 1:13  root stylesheet
 
+<===> two_argument/units/real_and_unitless/error-libsass
+Error: 10px and 5 are incompatible.
+  ,
+1 | a {b: round(10px, 5)}
+  |                   ^
+  '
+  input.scss 1:19  round()
+  ,
+1 | a {b: round(10px, 5)}
+  |             ^^^^
+  '
+  input.scss 1:13  round()
+  ,
+1 | a {b: round(10px, 5)}
+  |       ^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+<===>
+================================================================================
 <===> two_argument/units/known_incompatible/input.scss
 a {b: round(10deg, 5px)}
 
@@ -119,6 +138,25 @@ Error: 10deg and 5px are incompatible.
   '
   input.scss 1:13  root stylesheet
 
+<===> two_argument/units/known_incompatible/error-libsass
+Error: 10deg and 5px are incompatible.
+  ,
+1 | a {b: round(10deg, 5px)}
+  |                    ^^^
+  '
+  input.scss 1:20  round()
+  ,
+1 | a {b: round(10deg, 5px)}
+  |             ^^^^^
+  '
+  input.scss 1:13  round()
+  ,
+1 | a {b: round(10deg, 5px)}
+  |       ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+<===>
+================================================================================
 <===> two_argument/units/complex_and_unknown/input.scss
 a {b: round(1px*2px, 10%)}
 
@@ -130,6 +168,21 @@ Error: Number calc(2px * 1px) isn't compatible with CSS calculations.
   '
   input.scss 1:13  root stylesheet
 
+<===> two_argument/units/complex_and_unknown/error-libsass
+Error: Number calc(2px * 1px) isn't compatible with CSS calculations.
+  ,
+1 | a {b: round(1px*2px, 10%)}
+  |             ^^^^^^^
+  '
+  input.scss 1:13  round()
+  ,
+1 | a {b: round(1px*2px, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> two_argument/missing_step/input.scss
 a {b: round(nearest, 5)}
 
@@ -230,6 +283,21 @@ Error: 12px must be either nearest, up, down or to-zero.
   '
   input.scss 2:6  root stylesheet
 
+<===> three_argument/strategy/operation/error-libsass
+Error: 12px must be either nearest, up, down or to-zero.
+  ,
+2 |   e: round(10px + 2px, 8px, 9px);
+  |            ^^^^^^^^^^
+  '
+  input.scss 2:12  round()
+  ,
+2 |   e: round(10px + 2px, 8px, 9px);
+  |      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:6   root stylesheet
+
+<===>
+================================================================================
 <===> three_argument/strategy_type/input.scss
 $wrong_input: "nearest";
 a {b: round($wrong_input, 0, 0)}

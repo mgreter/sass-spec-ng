@@ -45,6 +45,21 @@ Error: $base: Expected 1px to have no units.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/base_has_units/error-libsass
+Error: $base: Expected 1px to have no units.
+  ,
+2 | a {b: math.pow(1px, 0)}
+  |                ^^^
+  '
+  input.scss 2:16  pow()
+  ,
+2 | a {b: math.pow(1px, 0)}
+  |       ^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/exponent_has_units/input.scss
 @use "sass:math";
 a {b: math.pow(0, 1px)}
@@ -57,6 +72,21 @@ Error: $exponent: Expected 1px to have no units.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/exponent_has_units/error-libsass
+Error: $exponent: Expected 1px to have no units.
+  ,
+2 | a {b: math.pow(0, 1px)}
+  |                   ^^^
+  '
+  input.scss 2:19  pow()
+  ,
+2 | a {b: math.pow(0, 1px)}
+  |       ^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/zero_args/input.scss
 @use "sass:math";
 a {b: math.pow()}

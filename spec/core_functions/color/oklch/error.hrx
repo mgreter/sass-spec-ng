@@ -31,6 +31,21 @@ Error: $hue: Expected 3px to have an angle unit (deg, grad, rad, turn).
   '
   input.scss 1:7  root stylesheet
 
+<===> unit/hue/unrelated/error-libsass
+Error: $hue: Expected 3px to have an angle unit (deg, grad, rad, turn).
+  ,
+1 | a {b: oklch(1% 0.2 3px)}
+  |                    ^^^
+  '
+  input.scss 1:20  oklch()
+  ,
+1 | a {b: oklch(1% 0.2 3px)}
+  |       ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> unit/hue/percent/input.scss
 a {b: oklch(1% 0.2 3%)}
 
@@ -42,6 +57,21 @@ Error: $hue: Expected 3% to have an angle unit (deg, grad, rad, turn).
   '
   input.scss 1:7  root stylesheet
 
+<===> unit/hue/percent/error-libsass
+Error: $hue: Expected 3% to have an angle unit (deg, grad, rad, turn).
+  ,
+1 | a {b: oklch(1% 0.2 3%)}
+  |                    ^^
+  '
+  input.scss 1:20  oklch()
+  ,
+1 | a {b: oklch(1% 0.2 3%)}
+  |       ^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> unit/alpha/slash/input.scss
 a {b: oklch(1% 0.2 3deg/0.4px)}
 

@@ -138,6 +138,21 @@ Error: Expected 1% to have no units.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/units/unknown/error-libsass
+Error: $number: Expected 1% to have no units.
+  ,
+1 | a {b: log(1%)}
+  |           ^^
+  '
+  input.scss 1:11  log()
+  ,
+1 | a {b: log(1%)}
+  |       ^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/units/unitless_and_real/input.scss
 a {b: log(1, 1px)}
 
@@ -149,6 +164,21 @@ Error: Expected 1px to have no units.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/units/unitless_and_real/error-libsass
+Error: $base: Expected 1px to have no units.
+  ,
+1 | a {b: log(1, 1px)}
+  |              ^^^
+  '
+  input.scss 1:14  log()
+  ,
+1 | a {b: log(1, 1px)}
+  |       ^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/units/known_incompatible/input.scss
 a {b: log(1deg, 1px)}
 
@@ -160,6 +190,21 @@ Error: Expected 1deg to have no units.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/units/known_incompatible/error-libsass
+Error: $number: Expected 1deg to have no units.
+  ,
+1 | a {b: log(1deg, 1px)}
+  |           ^^^^
+  '
+  input.scss 1:11  log()
+  ,
+1 | a {b: log(1deg, 1px)}
+  |       ^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/units/complex_and_unknown/input.scss
 a {b: log(1px*2px, 10%)}
 
@@ -171,6 +216,21 @@ Error: Expected calc(2px * 1px) to have no units.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/units/complex_and_unknown/error-libsass
+Error: $number: Expected calc(2px * 1px) to have no units.
+  ,
+1 | a {b: log(1px*2px, 10%)}
+  |           ^^^^^^^
+  '
+  input.scss 1:11  log()
+  ,
+1 | a {b: log(1px*2px, 10%)}
+  |       ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/units/known/input.scss
 a {b: log(3px)}
 
@@ -182,6 +242,21 @@ Error: Expected 3px to have no units.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/units/known/error-libsass
+Error: $number: Expected 3px to have no units.
+  ,
+1 | a {b: log(3px)}
+  |           ^^^
+  '
+  input.scss 1:11  log()
+  ,
+1 | a {b: log(3px)}
+  |       ^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/number_type/input.scss
 a {b: log("0")}
 
@@ -266,3 +341,10 @@ Error: This operation can't be used in a calculation.
   '
   input.scss 1:13  root stylesheet
 
+<===> error/sass_script/error-libsass
+Error: This operation can't be used in a calculation.
+  ,
+1 | a {b: log(7 % 3)}
+  |           ^^^^^
+  '
+  input.scss 1:11  root stylesheet

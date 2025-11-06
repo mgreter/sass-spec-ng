@@ -78,6 +78,21 @@ Error: Expected 1% to have no units.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/units/unknown/error-libsass
+Error: $number: Expected 1% to have no units.
+  ,
+1 | a {b: sqrt(1%)}
+  |            ^^
+  '
+  input.scss 1:12  sqrt()
+  ,
+1 | a {b: sqrt(1%)}
+  |       ^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/units/real/input.scss
 a {b: sqrt(16px)}
 
@@ -89,6 +104,21 @@ Error: Expected 16px to have no units.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/units/real/error-libsass
+Error: $number: Expected 16px to have no units.
+  ,
+1 | a {b: sqrt(16px)}
+  |            ^^^^
+  '
+  input.scss 1:12  sqrt()
+  ,
+1 | a {b: sqrt(16px)}
+  |       ^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/type/input.scss
 a {b: sqrt("0")}
 
@@ -160,3 +190,10 @@ Error: This operation can't be used in a calculation.
   '
   input.scss 1:14  root stylesheet
 
+<===> error/sass_script/error-libsass
+Error: This operation can't be used in a calculation.
+  ,
+1 | a {b: sqrt(7 % 3)}
+  |            ^^^^^
+  '
+  input.scss 1:12  root stylesheet

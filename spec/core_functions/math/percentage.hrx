@@ -88,6 +88,21 @@ Error: $number: Expected 1% to have no units.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/unit/error-libsass
+Error: $number: Expected 1% to have no units.
+  ,
+2 | a {b: math.percentage(1%)}
+  |                       ^^
+  '
+  input.scss 2:23  percentage()
+  ,
+2 | a {b: math.percentage(1%)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/too_few_args/input.scss
 @use "sass:math";
 a {b: math.percentage()}

@@ -154,6 +154,21 @@ Error: $number: Expected 1px to have an angle unit (deg, grad, rad, turn).
   '
   input.scss 2:7  root stylesheet
 
+<===> error/unit/error-libsass
+Error: $number: Expected 1px to have an angle unit (deg, grad, rad, turn).
+  ,
+2 | a {b: math.sin(1px)}
+  |                ^^^
+  '
+  input.scss 2:16  sin()
+  ,
+2 | a {b: math.sin(1px)}
+  |       ^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/zero_args/input.scss
 @use "sass:math";
 a {b: math.sin()}

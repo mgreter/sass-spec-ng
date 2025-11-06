@@ -70,6 +70,21 @@ Error: $start-at: Expected 1px to have no units.
   '
   input.scss 2:7  root stylesheet
 
+<===> unit/start/error-libsass
+Error: $start-at: Expected 1px to have no units.
+  ,
+2 | a {b: string.slice("", 1px)}
+  |                        ^^^
+  '
+  input.scss 2:24  str-slice()
+  ,
+2 | a {b: string.slice("", 1px)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> unit/end/input.scss
 @use "sass:string";
 a {b: string.slice("", 1, 2px)}
@@ -82,6 +97,21 @@ Error: $end-at: Expected 2px to have no units.
   '
   input.scss 2:7  root stylesheet
 
+<===> unit/end/error-libsass
+Error: $end-at: Expected 2px to have no units.
+  ,
+2 | a {b: string.slice("", 1, 2px)}
+  |                           ^^^
+  '
+  input.scss 2:27  str-slice()
+  ,
+2 | a {b: string.slice("", 1, 2px)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> wrong_name/input.scss
 @use "sass:string";
 a {b: string.str-slice("c", 1, 1)}
