@@ -39,6 +39,21 @@ Error: $channels: Expected a space- or slash-separated list, was (0, 100%, 50%)
   '
   input.scss 2:6  root stylesheet
 
+<===> list/comma_separated/error-libsass
+Error: $channels: Expected a space- or slash-separated list, was (0, 100%, 50%)
+  ,
+2 |   b: hsl((0, 100%, 50%));
+  |          ^^^^^^^^^^^^^^
+  '
+  input.scss 2:10  hsl()
+  ,
+2 |   b: hsl((0, 100%, 50%));
+  |      ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:6   root stylesheet
+
+<===>
+================================================================================
 <===> list/bracketed/input.scss
 a {
   b: hsl([0 100% 50%]);
@@ -52,6 +67,21 @@ Error: $channels: Expected an unbracketed list, was [0 100% 50%]
   '
   input.scss 2:6  root stylesheet
 
+<===> list/bracketed/error-libsass
+Error: $channels: Expected an unbracketed list, was [0 100% 50%]
+  ,
+2 |   b: hsl([0 100% 50%]);
+  |          ^^^^^^^^^^^^
+  '
+  input.scss 2:10  hsl()
+  ,
+2 |   b: hsl([0 100% 50%]);
+  |      ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:6   root stylesheet
+
+<===>
+================================================================================
 <===> list/one_element/input.scss
 a {
   b: hsl(0);
@@ -341,6 +371,21 @@ Error: $channels: Expected a space-separated list, was (0, 100%, 50%)
   '
   input.scss 2:7  root stylesheet
 
+<===> slash_list/channels/comma_separated/error-libsass
+Error: $channels: Expected a space-separated list, was (0, 100%, 50%)
+  ,
+2 | a {b: hsl(list.slash((0, 100%, 50%), 1))}
+  |                      ^^^^^^^^^^^^^^
+  '
+  input.scss 2:22  hsl()
+  ,
+2 | a {b: hsl(list.slash((0, 100%, 50%), 1))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> slash_list/channels/bracketed/input.scss
 @use "sass:list";
 a {b: hsl(list.slash([0 100% 50%], 1))}
@@ -353,6 +398,21 @@ Error: $channels: Expected an unbracketed list, was [0 100% 50%]
   '
   input.scss 2:7  root stylesheet
 
+<===> slash_list/channels/bracketed/error-libsass
+Error: $channels: Expected an unbracketed list, was [0 100% 50%]
+  ,
+2 | a {b: hsl(list.slash([0 100% 50%], 1))}
+  |                      ^^^^^^^^^^^^
+  '
+  input.scss 2:22  hsl()
+  ,
+2 | a {b: hsl(list.slash([0 100% 50%], 1))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> slash_list/channels/one_element/input.scss
 @use "sass:list";
 a {b: hsl(list.slash(0, 1))}

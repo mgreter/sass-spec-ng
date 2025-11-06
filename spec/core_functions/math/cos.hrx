@@ -98,6 +98,21 @@ Error: $number: "0" is not a number.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/type/error-libsass
+Error: $number: "0" is not a number.
+  ,
+2 | a {b: math.cos("0")}
+  |                ^^^
+  '
+  input.scss 2:16  cos()
+  ,
+2 | a {b: math.cos("0")}
+  |       ^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/unit/input.scss
 @use "sass:math";
 a {b: math.cos(1px)}

@@ -166,6 +166,21 @@ Error: $map1: 1 is not a map.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/type/map1/error-libsass
+Error: $map1: 1 is not a map.
+  ,
+2 | a {b: map.deep-merge(1, (c: d))}
+  |                      ^
+  '
+  input.scss 2:22  deep-merge()
+  ,
+2 | a {b: map.deep-merge(1, (c: d))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/type/map2/input.scss
 @use 'sass:map';
 a {b: map.deep-merge((c: d), 1)}
@@ -178,6 +193,21 @@ Error: $map2: 1 is not a map.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/type/map2/error-libsass
+Error: $map2: 1 is not a map.
+  ,
+2 | a {b: map.deep-merge((c: d), 1)}
+  |                              ^
+  '
+  input.scss 2:30  deep-merge()
+  ,
+2 | a {b: map.deep-merge((c: d), 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/too_few_args/input.scss
 @use 'sass:map';
 a {b: map.deep-merge((c: d))}

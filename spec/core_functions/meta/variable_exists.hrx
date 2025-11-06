@@ -295,6 +295,21 @@ Error: $name: 12px is not a string.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/argument/type/error-libsass
+Error: $name: 12px is not a string.
+  ,
+2 | a {b: meta.variable-exists(12px)}
+  |                            ^^^^
+  '
+  input.scss 2:28  variable-exists()
+  ,
+2 | a {b: meta.variable-exists(12px)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/argument/too_few/input.scss
 @use "sass:meta";
 a {b: meta.variable-exists()}

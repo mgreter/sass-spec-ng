@@ -123,6 +123,21 @@ Error: $channels: Expected a space- or slash-separated list, was (1, 2, 3)
   '
   input.scss 2:6  root stylesheet
 
+<===> list/comma_separated/error-libsass
+Error: $channels: Expected a space- or slash-separated list, was (1, 2, 3)
+  ,
+2 |   b: rgb((1, 2, 3));
+  |          ^^^^^^^^^
+  '
+  input.scss 2:10  rgb()
+  ,
+2 |   b: rgb((1, 2, 3));
+  |      ^^^^^^^^^^^^^^
+  '
+  input.scss 2:6   root stylesheet
+
+<===>
+================================================================================
 <===> list/bracketed/input.scss
 a {
   b: rgb([1 2 3]);
@@ -136,6 +151,21 @@ Error: $channels: Expected an unbracketed list, was [1 2 3]
   '
   input.scss 2:6  root stylesheet
 
+<===> list/bracketed/error-libsass
+Error: $channels: Expected an unbracketed list, was [1 2 3]
+  ,
+2 |   b: rgb([1 2 3]);
+  |          ^^^^^^^
+  '
+  input.scss 2:10  rgb()
+  ,
+2 |   b: rgb([1 2 3]);
+  |      ^^^^^^^^^^^^
+  '
+  input.scss 2:6   root stylesheet
+
+<===>
+================================================================================
 <===> type/red/input.scss
 a {
   b: rgb("foo" 2 3);
@@ -341,6 +371,21 @@ Error: $channels: Expected a space-separated list, was (1, 2, 3)
   '
   input.scss 2:7  root stylesheet
 
+<===> slash_list/channels/comma_separated/error-libsass
+Error: $channels: Expected a space-separated list, was (1, 2, 3)
+  ,
+2 | a {b: rgb(list.slash((1, 2, 3), 1))}
+  |                      ^^^^^^^^^
+  '
+  input.scss 2:22  rgb()
+  ,
+2 | a {b: rgb(list.slash((1, 2, 3), 1))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> slash_list/channels/bracketed/input.scss
 @use "sass:list";
 a {b: rgb(list.slash([1 2 3], 1))}
@@ -353,6 +398,21 @@ Error: $channels: Expected an unbracketed list, was [1 2 3]
   '
   input.scss 2:7  root stylesheet
 
+<===> slash_list/channels/bracketed/error-libsass
+Error: $channels: Expected an unbracketed list, was [1 2 3]
+  ,
+2 | a {b: rgb(list.slash([1 2 3], 1))}
+  |                      ^^^^^^^
+  '
+  input.scss 2:22  rgb()
+  ,
+2 | a {b: rgb(list.slash([1 2 3], 1))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> slash_list/channels/one_element/input.scss
 @use "sass:list";
 a {b: rgb(list.slash(1, 1))}

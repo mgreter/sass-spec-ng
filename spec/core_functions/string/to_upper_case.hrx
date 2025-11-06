@@ -78,6 +78,21 @@ Error: $string: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/type/error-libsass
+Error: $string: 1 is not a string.
+  ,
+2 | a {b: string.to-upper-case(1)}
+  |                            ^
+  '
+  input.scss 2:28  to-upper-case()
+  ,
+2 | a {b: string.to-upper-case(1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/too_few_args/input.scss
 @use "sass:string";
 a {b: string.to-upper-case()}

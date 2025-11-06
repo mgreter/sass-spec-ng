@@ -273,6 +273,26 @@ Error: Undefined variable.
   _midstream.scss 1:31  @use
   input.scss 1:1        root stylesheet
 
+<===> invalid_expression/variable_defined_later/error-libsass
+Error: Undefined variable.
+  ,
+1 | @forward "upstream" with ($a: $b);
+  |                               ^^
+  '
+  _midstream.scss 1:31  @forward
+  ,
+1 | @forward "upstream" with ($a: $b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _midstream.scss 1:1   @use
+  ,
+1 | @use "midstream";
+  | ^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1        root stylesheet
+
+<===>
+================================================================================
 <===> invalid_expression/module_loaded_later/input.scss
 @use "midstream";
 
@@ -330,6 +350,21 @@ Error: The same variable may only be configured once.
   _other.scss 1:34  @use
   input.scss 1:1    root stylesheet
 
+<===> repeated_variable/error-libsass
+Error: The same variable may only be configured once.
+  ,
+1 | @forward "upstream" with ($a: b, $a: c);
+  |                                  ^^^^^
+  '
+  _other.scss 1:34  @use
+  ,
+1 | @use "other";
+  | ^^^^^^^^^^^^
+  '
+  input.scss 1:1    root stylesheet
+
+<===>
+================================================================================
 <===> core_module/input.scss
 @use "other";
 

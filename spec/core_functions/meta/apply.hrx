@@ -222,6 +222,21 @@ Error: $mixin: 2px is not a mixin reference.
   '
   input.scss 3:4  root stylesheet
 
+<===> error/wrong_arg_type/error-libsass
+Error: $mixin: 2px is not a mixin reference.
+  ,
+3 | a {@include meta.apply(2px)}
+  |                        ^^^
+  '
+  input.scss 3:24  apply()
+  ,
+3 | a {@include meta.apply(2px)}
+  |    ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:4   root stylesheet
+
+<===>
+================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:meta";
 

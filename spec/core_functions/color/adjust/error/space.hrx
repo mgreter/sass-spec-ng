@@ -37,3 +37,15 @@ Error: $space: Expected "lab" to be an unquoted string.
   '
   input.scss 2:7  root stylesheet
 
+<===> quoted/error-libsass
+Error: $space: Expected "lab" to be an unquoted string.
+  ,
+2 | a {b: color.adjust(red, $space: "lab")}
+  |                                 ^^^^^
+  '
+  input.scss 2:33  adjust()
+  ,
+2 | a {b: color.adjust(red, $space: "lab")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet

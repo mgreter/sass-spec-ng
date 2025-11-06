@@ -146,3 +146,15 @@ Error: $mixin: get-function("red") is not a mixin reference.
   '
   input.scss 3:7  root stylesheet
 
+<===> error/args/wrong_type/error-libsass
+Error: $mixin: get-function("red") is not a mixin reference.
+  ,
+3 | a {b: meta.accepts-content(meta.get-function("red"))}
+  |                            ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:28  accepts-content()
+  ,
+3 | a {b: meta.accepts-content(meta.get-function("red"))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:7   root stylesheet

@@ -304,6 +304,21 @@ Error: $color: 1 is not a color.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/type/color/error-libsass
+Error: $color: 1 is not a color.
+  ,
+1 | a {b: desaturate(1, 2)}
+  |                  ^
+  '
+  input.scss 1:18  desaturate()
+  ,
+1 | a {b: desaturate(1, 2)}
+  |       ^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/type/lightness/input.scss
 a {b: desaturate(plum, blue)}
 
@@ -326,6 +341,21 @@ Error: $amount: blue is not a number.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/type/lightness/error-libsass
+Error: $amount: blue is not a number.
+  ,
+1 | a {b: desaturate(plum, blue)}
+  |                        ^^^^
+  '
+  input.scss 1:24  desaturate()
+  ,
+1 | a {b: desaturate(plum, blue)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/bounds/too_low/input.scss
 a {b: desaturate(plum, -0.001)}
 

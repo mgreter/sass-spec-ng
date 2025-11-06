@@ -119,6 +119,21 @@ Error: $string: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/type/error-libsass
+Error: $string: 1 is not a string.
+  ,
+2 | a {b: string.length(1)}
+  |                     ^
+  '
+  input.scss 2:21  str-length()
+  ,
+2 | a {b: string.length(1)}
+  |       ^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/too_few_args/input.scss
 @use "sass:string";
 a {b: string.length()}

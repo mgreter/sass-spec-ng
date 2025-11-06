@@ -10,6 +10,21 @@ Error: $color: c is not a color.
   '
   input.scss 2:7  root stylesheet
 
+<===> color/type/error-libsass
+Error: $color: c is not a color.
+  ,
+2 | a {b: color.to-gamut(c, $method: local-minde)}
+  |                      ^
+  '
+  input.scss 2:22  to-gamut()
+  ,
+2 | a {b: color.to-gamut(c, $method: local-minde)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> space/type/input.scss
 @use "sass:color";
 a {b: color.to-gamut(pink, $space: red, $method: local-minde)}
@@ -22,6 +37,21 @@ Error: $space: red is not a string.
   '
   input.scss 2:7  root stylesheet
 
+<===> space/type/error-libsass
+Error: $space: red is not a string.
+  ,
+2 | a {b: color.to-gamut(pink, $space: red, $method: local-minde)}
+  |                                    ^^^
+  '
+  input.scss 2:36  to-gamut()
+  ,
+2 | a {b: color.to-gamut(pink, $space: red, $method: local-minde)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> space/unknown/input.scss
 @use "sass:color";
 a {b: color.to-gamut(pink, $space: c, $method: local-minde)}
@@ -61,6 +91,21 @@ Error: $space: Expected "rgb" to be an unquoted string.
   '
   input.scss 2:7  root stylesheet
 
+<===> space/quoted/error-libsass
+Error: $space: Expected "rgb" to be an unquoted string.
+  ,
+2 | a {b: color.to-gamut(pink, $space: "rgb", $method: local-minde)}
+  |                                    ^^^^^
+  '
+  input.scss 2:36  to-gamut()
+  ,
+2 | a {b: color.to-gamut(pink, $space: "rgb", $method: local-minde)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> method/type/input.scss
 @use "sass:color";
 a {b: color.to-gamut(pink, $method: 1)}
@@ -73,6 +118,21 @@ Error: $method: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
+<===> method/type/error-libsass
+Error: $method: 1 is not a string.
+  ,
+2 | a {b: color.to-gamut(pink, $method: 1)}
+  |                                     ^
+  '
+  input.scss 2:37  to-gamut()
+  ,
+2 | a {b: color.to-gamut(pink, $method: 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> method/unknown/input.scss
 @use "sass:color";
 a {b: color.to-gamut(pink, $method: c)}
@@ -107,6 +167,21 @@ Error: $method: Expected "clip" to be an unquoted string.
   '
   input.scss 2:7  root stylesheet
 
+<===> method/quoted/error-libsass
+Error: $method: Expected "clip" to be an unquoted string.
+  ,
+2 | a {b: color.to-gamut(pink, $method: "clip")}
+  |                                     ^^^^^^
+  '
+  input.scss 2:37  to-gamut()
+  ,
+2 | a {b: color.to-gamut(pink, $method: "clip")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> method/absent/input.scss
 @use "sass:color";
 a {b: color.to-gamut(pink)}

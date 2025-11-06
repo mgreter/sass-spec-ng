@@ -194,6 +194,21 @@ Error: $color: "black" is not a color.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/type/color/error-libsass
+Error: $color: "black" is not a color.
+  ,
+2 | a {b: color.is-missing("black", "red")}
+  |                        ^^^^^^^
+  '
+  input.scss 2:24  is-missing()
+  ,
+2 | a {b: color.is-missing("black", "red")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/type/channel/input.scss
 @use "sass:color";
 a {b: color.is-missing(black, red)}
@@ -206,6 +221,21 @@ Error: $channel: red is not a string.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/type/channel/error-libsass
+Error: $channel: red is not a string.
+  ,
+2 | a {b: color.is-missing(black, red)}
+  |                               ^^^
+  '
+  input.scss 2:31  is-missing()
+  ,
+2 | a {b: color.is-missing(black, red)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/channel/wrong_space/input.scss
 @use "sass:color";
 a {b: color.is-missing(black, "hue")}

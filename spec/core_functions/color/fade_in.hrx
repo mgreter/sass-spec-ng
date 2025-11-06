@@ -279,6 +279,21 @@ Error: $color: 1 is not a color.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/type/color/error-libsass
+Error: $color: 1 is not a color.
+  ,
+1 | a {b: fade-in(1, 0.1)}
+  |               ^
+  '
+  input.scss 1:15  fade-in()
+  ,
+1 | a {b: fade-in(1, 0.1)}
+  |       ^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/type/alpha/input.scss
 a {b: fade-in(red, blue)}
 
@@ -301,6 +316,21 @@ Error: $amount: blue is not a number.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/type/alpha/error-libsass
+Error: $amount: blue is not a number.
+  ,
+1 | a {b: fade-in(red, blue)}
+  |                    ^^^^
+  '
+  input.scss 1:20  fade-in()
+  ,
+1 | a {b: fade-in(red, blue)}
+  |       ^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/bounds/too_low/input.scss
 a {b: fade-in(red, -0.001)}
 

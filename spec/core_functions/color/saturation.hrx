@@ -182,6 +182,21 @@ Error: $color: 1 is not a color.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/type/error-libsass
+Error: $color: 1 is not a color.
+  ,
+2 | a {b: color.saturation(1)}
+  |                        ^
+  '
+  input.scss 2:24  saturation()
+  ,
+2 | a {b: color.saturation(1)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/non_legacy/input.scss
 @use "sass:color";
 a {b: color.saturation(color(srgb 1 1 1))}

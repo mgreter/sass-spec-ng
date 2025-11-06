@@ -12,6 +12,20 @@ Error: $name: 12px is not a string.
 
 
 
+<===> argument/type/name/error-libsass
+Error: $name: 12px is not a string.
+  ,
+2 | a {b: meta.function-exists(12px)}
+  |                            ^^^^
+  '
+  input.scss 2:28  function-exists()
+  ,
+2 | a {b: meta.function-exists(12px)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+<===>
+================================================================================
 <===> argument/type/module/input.scss
 @use "sass:meta";
 a {b: meta.function-exists("red", 1)}
