@@ -16,6 +16,26 @@ Error: This variable was not declared with !default in the @used module.
   _midstream.scss 1:27  @use
   input.scss 1:1        root stylesheet
 
+<===> undefined/error-libsass
+Error: $a was not declared with !default in the @used module.
+  ,
+1 | @forward "upstream" with ($a: b);
+  |                           ^^^^^
+  '
+  _midstream.scss 1:27  @forward
+  ,
+1 | @forward "upstream" with ($a: b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _midstream.scss 1:1   @use
+  ,
+1 | @use "midstream";
+  | ^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1        root stylesheet
+
+<===>
+================================================================================
 <===> not_default/input.scss
 @use "midstream";
 
@@ -34,6 +54,26 @@ Error: This variable was not declared with !default in the @used module.
   _midstream.scss 1:27  @use
   input.scss 1:1        root stylesheet
 
+<===> not_default/error-libsass
+Error: $a was not declared with !default in the @used module.
+  ,
+1 | @forward "upstream" with ($a: b);
+  |                           ^^^^^
+  '
+  _midstream.scss 1:27  @forward
+  ,
+1 | @forward "upstream" with ($a: b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _midstream.scss 1:1   @use
+  ,
+1 | @use "midstream";
+  | ^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1        root stylesheet
+
+<===>
+================================================================================
 <===> namespace/input.scss
 @use "downstream";
 
@@ -56,6 +96,26 @@ Error: This variable was not declared with !default in the @used module.
   _downstream.scss 1:28  @use
   input.scss 1:1         root stylesheet
 
+<===> namespace/error-libsass
+Error: $a was not declared with !default in the @used module.
+  ,
+1 | @forward "midstream" with ($a: b);
+  |                            ^^^^^
+  '
+  _downstream.scss 1:28  @forward
+  ,
+1 | @forward "midstream" with ($a: b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _downstream.scss 1:1   @use
+  ,
+1 | @use "downstream";
+  | ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1         root stylesheet
+
+<===>
+================================================================================
 <===> nested/input.scss
 @use "midstream";
 
@@ -74,6 +134,26 @@ Error: This variable was not declared with !default in the @used module.
   _midstream.scss 1:27  @use
   input.scss 1:1        root stylesheet
 
+<===> nested/error-libsass
+Error: $a was not declared with !default in the @used module.
+  ,
+1 | @forward "upstream" with ($a: b);
+  |                           ^^^^^
+  '
+  _midstream.scss 1:27  @forward
+  ,
+1 | @forward "upstream" with ($a: b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _midstream.scss 1:1   @use
+  ,
+1 | @use "midstream";
+  | ^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1        root stylesheet
+
+<===>
+================================================================================
 <===> conflict/input.scss
 @use "downstream";
 
@@ -107,6 +187,25 @@ Error: This variable is available from multiple global modules.
   _downstream.scss 1:1  @use
   input.scss 1:1        root stylesheet
 
+<===> conflict/error-libsass
+Error: This variable is available from multiple global modules.
+  ,
+4 | $a: c !default;
+  | ^^^^^^^^^^^^^^
+  '
+  _midstream.scss 4:1   @forward
+  ,
+1 | @forward "midstream" with ($a: b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _downstream.scss 1:1  @use
+  ,
+1 | @use "downstream";
+  | ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1        root stylesheet
+<===>
+================================================================================
 <===> invalid_expression/error/input.scss
 @use "midstream";
 
@@ -196,6 +295,26 @@ Error: There is no module with namespace "upstream".
   _midstream.scss 1:33  @use
   input.scss 1:1        root stylesheet
 
+<===> invalid_expression/module_loaded_later/error-libsass
+Error: There is no module with namespace "upstream".
+  ,
+1 | @forward "configured" with ($a: upstream.$b);
+  |                                 ^^^^^^^^^^^
+  '
+  _midstream.scss 1:33  @forward
+  ,
+1 | @forward "configured" with ($a: upstream.$b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _midstream.scss 1:1   @use
+  ,
+1 | @use "midstream";
+  | ^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1        root stylesheet
+
+<===>
+================================================================================
 <===> repeated_variable/input.scss
 @use "other";
 
@@ -226,6 +345,21 @@ Error: Built-in modules can't be configured.
   _other.scss 1:1  @use
   input.scss 1:1   root stylesheet
 
+<===> core_module/error-libsass
+Error: Built-in modules can't be configured.
+  ,
+1 | @forward "sass:color" with ($a: b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _other.scss 1:1  @use
+  ,
+1 | @use "other";
+  | ^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet
+
+<===>
+================================================================================
 <===> private/README.md
 These will be errors in Dart Sass 2.0.0.
 
@@ -326,6 +460,16 @@ Error: This module was already loaded, so it can't be configured using "with".
   '
   input.scss 2:1  root stylesheet
 
+<===> multi_configuration/one_file/error-libsass
+Error: This module was already loaded, so it can't be configured using "with".
+  ,
+2 | @forward "other" with ($a: b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet
+
+<===>
+================================================================================
 <===> multi_configuration/multi_file/input.scss
 @use "left";
 @use "right";
@@ -352,6 +496,21 @@ Error: This module was already loaded, so it can't be configured using "with".
   _right.scss 1:1  @use
   input.scss 2:1   root stylesheet
 
+<===> multi_configuration/multi_file/error-libsass
+Error: This module was already loaded, so it can't be configured using "with".
+  ,
+1 | @forward "other" with ($a: b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _right.scss 1:1  @use
+  ,
+2 | @use "right";
+  | ^^^^^^^^^^^^
+  '
+  input.scss 2:1   root stylesheet
+
+<===>
+================================================================================
 <===> multi_configuration/unconfigured_first/input.scss
 @forward "other";
 @forward "other" with ($a: b);
@@ -369,6 +528,16 @@ Error: This module was already loaded, so it can't be configured using "with".
   '
   input.scss 2:1  root stylesheet
 
+<===> multi_configuration/unconfigured_first/error-libsass
+Error: This module was already loaded, so it can't be configured using "with".
+  ,
+2 | @forward "other" with ($a: b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet
+
+<===>
+================================================================================
 <===> multi_configuration/through_forward/input.scss
 @use "upstream";
 @forward "midstream" with ($a: b, $c: d);
@@ -397,6 +566,21 @@ Error: This module was already loaded, so it can't be configured using "with".
   _midstream.scss 1:1  @forward
   input.scss 2:1       root stylesheet
 
+<===> multi_configuration/through_forward/error-libsass
+Error: This module was already loaded, so it can't be configured using "with".
+  ,
+1 | @forward "upstream";
+  | ^^^^^^^^^^^^^^^^^^^
+  '
+  _midstream.scss 1:1  @forward
+  ,
+2 | @forward "midstream" with ($a: b, $c: d);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1       root stylesheet
+
+<===>
+================================================================================
 <===> through_forward/show/input.scss
 @forward "midstream" with ($a: b);
 
@@ -414,6 +598,21 @@ Error: This variable was not declared with !default in the @used module.
   '
   input.scss 1:28  root stylesheet
 
+<===> through_forward/show/error-libsass
+Error: $a was not declared with !default in the @used module.
+  ,
+1 | @forward "midstream" with ($a: b);
+  |                            ^^^^^
+  '
+  input.scss 1:28  @forward
+  ,
+1 | @forward "midstream" with ($a: b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet
+
+<===>
+================================================================================
 <===> through_forward/hide/input.scss
 @forward "midstream" with ($a: b);
 
@@ -431,6 +630,21 @@ Error: This variable was not declared with !default in the @used module.
   '
   input.scss 1:28  root stylesheet
 
+<===> through_forward/hide/error-libsass
+Error: $a was not declared with !default in the @used module.
+  ,
+1 | @forward "midstream" with ($a: b);
+  |                            ^^^^^
+  '
+  input.scss 1:28  @forward
+  ,
+1 | @forward "midstream" with ($a: b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet
+
+<===>
+================================================================================
 <===> through_forward/as/input.scss
 @forward "midstream" with ($a: b);
 
@@ -448,6 +662,21 @@ Error: This variable was not declared with !default in the @used module.
   '
   input.scss 1:28  root stylesheet
 
+<===> through_forward/as/error-libsass
+Error: $a was not declared with !default in the @used module.
+  ,
+1 | @forward "midstream" with ($a: b);
+  |                            ^^^^^
+  '
+  input.scss 1:28  @forward
+  ,
+1 | @forward "midstream" with ($a: b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet
+
+<===>
+================================================================================
 <===> through_forward/with/input.scss
 @forward "midstream" with ($a: b);
 
@@ -465,3 +694,15 @@ Error: This variable was not declared with !default in the @used module.
   '
   input.scss 1:28  root stylesheet
 
+<===> through_forward/with/error-libsass
+Error: $a was not declared with !default in the @used module.
+  ,
+1 | @forward "midstream" with ($a: b);
+  |                            ^^^^^
+  '
+  input.scss 1:28  @forward
+  ,
+1 | @forward "midstream" with ($a: b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet

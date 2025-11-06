@@ -22,6 +22,20 @@ Error: $module: 1 is neither a string nor a module reference.
   '
   input.scss 2:7  root stylesheet
 
+<===> argument/type/module/error-libsass
+Error: $module: 1 is neither a string nor a module reference.
+  ,
+2 | a {b: meta.get-mixin(c, $module: 1)}
+  |                                  ^
+  '
+  input.scss 2:34  get-mixin()
+  ,
+2 | a {b: meta.get-mixin(c, $module: 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+<===>
+================================================================================
 <===> argument/mixin_ref/input.scss
 @use "sass:meta";
 @mixin a() {}
@@ -206,6 +220,15 @@ Error: This mixin is available from multiple global modules.
     '
   input.scss 5:7  root stylesheet
 
+<===> conflict/error-libsass
+Error: This mixin is available from multiple global modules.
+  ,
+5 | a {b: meta.get-mixin(member)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 5:7  root stylesheet
+<===>
+================================================================================
 <===> escape/unquoted/non_normalized/input.scss
 @use "sass:meta";
 @use "sass:string";

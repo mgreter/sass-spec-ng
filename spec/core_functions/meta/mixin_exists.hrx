@@ -372,6 +372,20 @@ Error: $module: 1 is neither a string nor a module reference.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/argument/type/module/error-libsass
+Error: $module: 1 is neither a string nor a module reference.
+  ,
+2 | a {b: meta.mixin-exists(c, 1)}
+  |                            ^
+  '
+  input.scss 2:28  mixin-exists()
+  ,
+2 | a {b: meta.mixin-exists(c, 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+<===>
+================================================================================
 <===> error/argument/too_few/input.scss
 @use "sass:meta";
 a {b: meta.mixin-exists()}
@@ -450,6 +464,15 @@ Error: This mixin is available from multiple global modules.
     '
   input.scss 5:7  root stylesheet
 
+<===> error/conflict/error-libsass
+Error: This mixin is available from multiple global modules.
+  ,
+5 | a {b: meta.mixin-exists(member)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 5:7  root stylesheet
+<===>
+================================================================================
 <===> error/module/non_existent/input.scss
 @use "sass:meta";
 a {b: meta.mixin-exists("c", "d")}

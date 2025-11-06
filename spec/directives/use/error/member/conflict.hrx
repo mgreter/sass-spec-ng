@@ -23,6 +23,15 @@ Error: This variable is available from multiple global modules.
     '
   input.scss 4:7  root stylesheet
 
+<===> variable/error-libsass
+Error: This variable is available from multiple global modules.
+  ,
+4 | a {b: $member}
+  |       ^^^^^^^
+  '
+  input.scss 4:7  root stylesheet
+<===>
+================================================================================
 <===> function/input.scss
 @use "other1" as *;
 @use "other2" as *;
@@ -48,6 +57,15 @@ Error: This function is available from multiple global modules.
     '
   input.scss 4:7  root stylesheet
 
+<===> function/error-libsass
+Error: This function is available from multiple global modules.
+  ,
+4 | a {b: member()}
+  |       ^^^^^^^^
+  '
+  input.scss 4:7  root stylesheet
+<===>
+================================================================================
 <===> mixin/input.scss
 @use "other1" as *;
 @use "other2" as *;
@@ -73,6 +91,15 @@ Error: This mixin is available from multiple global modules.
     '
   input.scss 4:4  root stylesheet
 
+<===> mixin/error-libsass
+Error: This mixin is available from multiple global modules.
+  ,
+4 | a {@include member}
+  |    ^^^^^^^^^^^^^^^
+  '
+  input.scss 4:4  root stylesheet
+<===>
+================================================================================
 <===> same_value/variable/input.scss
 @use "other1" as *;
 @use "other2" as *;
@@ -98,6 +125,15 @@ Error: This variable is available from multiple global modules.
     '
   input.scss 4:7  root stylesheet
 
+<===> same_value/variable/error-libsass
+Error: This variable is available from multiple global modules.
+  ,
+4 | a {b: $c}
+  |       ^^
+  '
+  input.scss 4:7  root stylesheet
+<===>
+================================================================================
 <===> same_value/function/input.scss
 @use "other1" as *;
 @use "other2" as *;
@@ -123,6 +159,15 @@ Error: This function is available from multiple global modules.
     '
   input.scss 4:7  root stylesheet
 
+<===> same_value/function/error-libsass
+Error: This function is available from multiple global modules.
+  ,
+4 | a {b: c()}
+  |       ^^^
+  '
+  input.scss 4:7  root stylesheet
+<===>
+================================================================================
 <===> same_value/mixin/input.scss
 @use "other1" as *;
 @use "other2" as *;
@@ -148,3 +193,10 @@ Error: This mixin is available from multiple global modules.
     '
   input.scss 4:4  root stylesheet
 
+<===> same_value/mixin/error-libsass
+Error: This mixin is available from multiple global modules.
+  ,
+4 | a {@include b}
+  |    ^^^^^^^^^^
+  '
+  input.scss 4:4  root stylesheet

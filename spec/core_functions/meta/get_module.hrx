@@ -178,6 +178,20 @@ Error: $module: null is neither a string nor a module reference.
 
 
 
+<===> error/argument/type/module/error-libsass
+Error: $module: null is neither a string nor a module reference.
+  ,
+2 | a {b: meta.get-module(null)}
+  |                       ^^^^
+  '
+  input.scss 2:23  get-module()
+  ,
+2 | a {b: meta.get-module(null)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+<===>
+================================================================================
 <===> error/argument/too_few/input.scss
 @use "sass:meta";
 a {b: meta.get-module()}
