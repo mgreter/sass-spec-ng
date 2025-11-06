@@ -10,8 +10,6 @@ Error: $lightness: Expected 1 to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> none/a/input.scss
 @use "sass:color";
 a {b: color.scale(lab(50% 40% -20%), $a: 1)}
@@ -24,8 +22,6 @@ Error: $a: Expected 1 to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> none/b/input.scss
 @use "sass:color";
 a {b: color.scale(lab(50% 40% -20%), $b: 1)}
@@ -38,8 +34,6 @@ Error: $b: Expected 1 to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> wrong/lightness/input.scss
 @use "sass:color";
 a {b: color.scale(lab(50% 40% -20%), $lightness: 1px)}
@@ -52,8 +46,6 @@ Error: $lightness: Expected 1px to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> wrong/a/input.scss
 @use "sass:color";
 a {b: color.scale(lab(50% 40% -20%), $a: 1px)}
@@ -66,8 +58,6 @@ Error: $a: Expected 1px to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> wrong/b/input.scss
 @use "sass:color";
 a {b: color.scale(lab(50% 40% -20%), $b: 1px)}
@@ -79,3 +69,4 @@ Error: $b: Expected 1px to have unit "%".
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

@@ -304,8 +304,8 @@ Error: () isn't a valid CSS value.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> error/too_many_args/input.scss
 a {b: alpha(red, green)}
 
@@ -317,8 +317,6 @@ Error: Only 1 argument allowed, but 2 were passed.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/input.scss
 @use "sass:color";
 a {b: color.alpha(1)}
@@ -343,8 +341,6 @@ Error: $color: 1 is not a color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/with_module/type/input.scss
 @use "sass:color";
 a {b: color.opacity(var(--c))}
@@ -369,8 +365,6 @@ Error: $color: var(--c) is not a color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/quoted_string/input.scss
 @use "sass:color";
 a {b: color.alpha("c=d")}
@@ -395,8 +389,6 @@ Error: $color: "c=d" is not a color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/unquoted_string/no_equals/input.scss
 @use "sass:color";
 a {b: color.alpha(cd)}
@@ -421,8 +413,6 @@ Error: $color: cd is not a color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/unquoted_string/non_identifier_before_equals/input.scss
 @use "sass:color";
 @use "sass:string";
@@ -448,8 +438,6 @@ Error: $color: 1=c is not a color.
   '
   input.scss 3:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/non_legacy/input.scss
 @use "sass:color";
 a {b: color.alpha(color(srgb 1 1 1))}

@@ -175,8 +175,6 @@ Error: $number: "0" is not a number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/number_has_units/input.scss
 @use "sass:math";
 a {b: math.log(1px)}
@@ -189,8 +187,6 @@ Error: $number: Expected 1px to have no units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/base_has_units/input.scss
 @use "sass:math";
 a {b: math.log(1, 1px)}
@@ -203,8 +199,6 @@ Error: $base: Expected 1px to have no units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/zero_args/input.scss
 @use "sass:math";
 a {b: math.log()}
@@ -221,8 +215,6 @@ Error: Missing argument $number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:math";
 a {b: math.log(0, 0, 0)}
@@ -238,3 +230,4 @@ Error: Only 2 arguments allowed, but 3 were passed.
   |           ========================= declaration
   '
   input.scss 2:7  root stylesheet
+

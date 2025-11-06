@@ -15,3 +15,4 @@ Error: Mixin doesn't accept a content block.
   |        =========================== declaration
   '
   input.scss 2:1  root stylesheet
+

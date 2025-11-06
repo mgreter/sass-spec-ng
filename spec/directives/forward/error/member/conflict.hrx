@@ -25,8 +25,6 @@ Error: Two forwarded modules both define a variable named $a.
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> function/input.scss
 @forward "other1";
 @forward "other2";
@@ -47,8 +45,6 @@ Error: Two forwarded modules both define a function named a.
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> mixin/input.scss
 @forward "other1";
 @forward "other2";
@@ -69,8 +65,6 @@ Error: Two forwarded modules both define a mixin named a.
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> same_value/variable/input.scss
 @forward "other1";
 @forward "other2";
@@ -91,8 +85,6 @@ Error: Two forwarded modules both define a variable named $a.
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> same_value/function/input.scss
 @forward "other1";
 @forward "other2";
@@ -113,8 +105,6 @@ Error: Two forwarded modules both define a function named a.
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> same_value/mixin/input.scss
 @forward "other1";
 @forward "other2";
@@ -135,8 +125,6 @@ Error: Two forwarded modules both define a mixin named a.
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> because_of_as/first/input.scss
 @forward "other1" as a-*;
 @forward "other2";
@@ -157,8 +145,6 @@ Error: Two forwarded modules both define a variable named $a-b.
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> because_of_as/last/input.scss
 @forward "other1";
 @forward "other2" as a-*;
@@ -178,3 +164,4 @@ Error: Two forwarded modules both define a variable named $a-b.
   | ^^^^^^^^^^^^^^^^^^^^^^^^ new @forward
   '
   input.scss 2:1  root stylesheet
+

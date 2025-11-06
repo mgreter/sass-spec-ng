@@ -12,8 +12,6 @@ Error: 1px and 1em have incompatible units.
   '
   input.scss 1:24  root stylesheet
 
-<===>
-================================================================================
 <===> variable_defined_later/input.scss
 @use "other" with ($a: $b);
 $b: c;
@@ -29,8 +27,6 @@ Error: Undefined variable.
   '
   input.scss 1:24  root stylesheet
 
-<===>
-================================================================================
 <===> module_loaded_later/input.scss
 @use "configured" with ($a: other.$b);
 @use "other";
@@ -48,3 +44,4 @@ Error: There is no module with namespace "other".
   |                             ^^^^^^^^
   '
   input.scss 1:29  root stylesheet
+

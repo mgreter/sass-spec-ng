@@ -10,8 +10,6 @@ Error: $name: 2px is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> argument/type/module/input.scss
 @use "sass:meta";
 a {b: meta.get-mixin(c, $module: 1)}
@@ -24,8 +22,6 @@ Error: $module: 1 is neither a string nor a module reference.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> argument/mixin_ref/input.scss
 @use "sass:meta";
 @mixin a() {}
@@ -41,8 +37,6 @@ Error: $name: get-mixin("a") is not a string.
   '
   input.scss 5:7  root stylesheet
 
-<===>
-================================================================================
 <===> argument/too_few/input.scss
 @use "sass:meta";
 a {b: meta.get-mixin()}
@@ -59,8 +53,6 @@ Error: Missing argument $name.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> argument/too_many/input.scss
 @use "sass:meta";
 a {b: meta.inspect(meta.get-mixin(c, true, d, e))}
@@ -77,8 +69,6 @@ Error: Only 2 arguments allowed, but 4 were passed.
   '
   input.scss 2:20  root stylesheet
 
-<===>
-================================================================================
 <===> non_existent/input.scss
 @use "sass:meta";
 a {b: meta.get-mixin(does-not-exist)}
@@ -114,8 +104,6 @@ Error: Mixin not found: d
   '
   input.scss 4:23  root stylesheet
 
-<===>
-================================================================================
 <===> through_forward/hide/input.scss
 @use "sass:meta";
 @use "midstream" as *;
@@ -137,8 +125,6 @@ Error: Mixin not found: c
   '
   input.scss 4:23  root stylesheet
 
-<===>
-================================================================================
 <===> conflict/input.scss
 @use "sass:meta";
 @use "other1" as *;
@@ -165,8 +151,6 @@ Error: This mixin is available from multiple global modules.
     '
   input.scss 5:7  root stylesheet
 
-<===>
-================================================================================
 <===> escape/unquoted/non_normalized/input.scss
 @use "sass:meta";
 @use "sass:string";

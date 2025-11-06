@@ -14,8 +14,6 @@ Error: This function isn't allowed in plain CSS.
   plain.css 2:6   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> variable_arguments/input.scss
 @use 'plain'
 <===> variable_arguments/plain.css
@@ -32,8 +30,6 @@ Error: expected ")".
   plain.css 2:22  @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> keyword_arguments/input.scss
 @use 'plain'
 <===> keyword_arguments/plain.css
@@ -49,3 +45,4 @@ Error: Sass variables aren't allowed in plain CSS.
   '
   plain.css 2:19  @use
   input.scss 1:1  root stylesheet
+

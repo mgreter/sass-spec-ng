@@ -56,8 +56,6 @@ More info: https://sass-lang.com/documentation/functions/color#adjust-hue
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> lighten/input.scss
 @use "sass:color";
 a {b: color.lighten(#abcdef, 10%)}
@@ -74,8 +72,6 @@ More info: https://sass-lang.com/documentation/functions/color#lighten
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> darken/input.scss
 @use "sass:color";
 a {b: color.darken(#abcdef, 10%)}
@@ -92,8 +88,6 @@ More info: https://sass-lang.com/documentation/functions/color#darken
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> saturate/input.scss
 @use "sass:color";
 a {b: color.saturate(#abcdef, 10%)}
@@ -110,8 +104,6 @@ More info: https://sass-lang.com/documentation/functions/color#saturate
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> desaturate/input.scss
 @use "sass:color";
 a {b: color.desaturate(#abcdef, 10%)}
@@ -128,8 +120,6 @@ More info: https://sass-lang.com/documentation/functions/color#desaturate
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> opacify/input.scss
 @use "sass:color";
 a {b: color.opacify(#abcdef, 0.5)}

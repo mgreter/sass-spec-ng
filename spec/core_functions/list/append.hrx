@@ -249,8 +249,6 @@ Error: $separator: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:list";
 a {b: list.append(c, d, comma, e)}
@@ -267,8 +265,6 @@ Error: Only 3 arguments allowed, but 4 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_few_args/input.scss
 @use "sass:list";
 a {b: list.append(c)}
@@ -285,8 +281,6 @@ Error: Missing argument $val.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/unknown_separator/input.scss
 @use "sass:list";
 a {b: list.append(c, d, $separator: e)}

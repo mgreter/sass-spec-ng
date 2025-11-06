@@ -14,8 +14,8 @@ Error: Missing argument $\$.
   input.scss 3:7  a()
   input.scss 3:7  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> keyword/escape/rest/unquoted/dash_insensitive/input.scss
 @use 'sass:string';
 @function a($b-c) {@return $b-c}
@@ -32,8 +32,8 @@ Error: Missing argument $b-c.
   input.scss 3:7  a()
   input.scss 3:7  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> keyword/escape/rest/unquoted/semantic/input.scss
 @use 'sass:string';
 @function a($\$) {@return $\$}
@@ -50,8 +50,8 @@ Error: Missing argument $\$.
   input.scss 3:7  a()
   input.scss 3:7  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> keyword/escape/rest/quoted/non_normalized/input.scss
 @function a($\$) {@return $\$}
 b {c: a(("\\24": d)...)}
@@ -67,8 +67,8 @@ Error: Missing argument $\$.
   input.scss 2:7  a()
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> keyword/escape/rest/quoted/dash_insensitive/input.scss
 @function a($b-c) {@return $b-c}
 d {e: a(("b\\5F c": f)...)}
@@ -84,8 +84,8 @@ Error: Missing argument $b-c.
   input.scss 2:7  a()
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> keyword/escape/rest/quoted/semantic/input.scss
 @function a($\$) {@return $\$}
 b {c: a(("$": d)...)}

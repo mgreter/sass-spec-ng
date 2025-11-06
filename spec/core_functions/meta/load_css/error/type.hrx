@@ -10,8 +10,6 @@ Error: $url: 1 is not a string.
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> with/map/input.scss
 @use "sass:meta";
 @include meta.load-css("other", $with: 1);
@@ -24,8 +22,6 @@ Error: $with: 1 is not a map.
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> with/key/input.scss
 @use "sass:meta";
 @include meta.load-css("other", $with: (1: null));
@@ -37,3 +33,4 @@ Error: $with key: 1 is not a string.
   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:1  root stylesheet
+

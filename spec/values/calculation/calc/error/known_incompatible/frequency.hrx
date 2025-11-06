@@ -9,8 +9,6 @@ Error: 1Hz and 1dpi are incompatible.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> hz/dpcm/input.scss
 a {b: calc(1Hz + 1dpcm)}
 
@@ -22,8 +20,6 @@ Error: 1Hz and 1dpcm are incompatible.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> hz/dppx/input.scss
 a {b: calc(1Hz + 1dppx)}
 
@@ -35,8 +31,6 @@ Error: 1Hz and 1dppx are incompatible.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> khz/dpi/input.scss
 a {b: calc(1kHz + 1dpi)}
 
@@ -48,8 +42,6 @@ Error: 1kHz and 1dpi are incompatible.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> khz/dpcm/input.scss
 a {b: calc(1kHz + 1dpcm)}
 
@@ -61,8 +53,6 @@ Error: 1kHz and 1dpcm are incompatible.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> khz/dppx/input.scss
 a {b: calc(1kHz + 1dppx)}
 
@@ -73,3 +63,4 @@ Error: 1kHz and 1dppx are incompatible.
   |            ^^^^^^^^^^^^
   '
   input.scss 1:12  root stylesheet
+

@@ -156,8 +156,6 @@ Error: $map: 1 is not a map.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_few_args/input.scss
 @use "sass:map";
 a {b: map.remove()}
@@ -174,8 +172,6 @@ Error: Missing argument $map.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/positional_and_named/input.scss
 @use "sass:map";
 a {b: map.remove((c: d, e: f), c, $key: e)}
@@ -187,3 +183,4 @@ Error: Argument $key was passed both by position and by name.
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

@@ -106,8 +106,6 @@ Error: Expected 10px to have no units.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/units/unknown_and_unitless/input.scss
 a {b: pow(10%, 10)}
 
@@ -119,8 +117,6 @@ Error: Expected 10% to have no units.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/units/real_and_unitless/input.scss
 a {b: pow(10px, 10)}
 
@@ -132,8 +128,6 @@ Error: Expected 10px to have no units.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/syntax/invalid_arg/input.scss
 a {b: pow(10, $)}
 
@@ -209,3 +203,4 @@ Error: This operation can't be used in a calculation.
   |             ^
   '
   input.scss 1:13  root stylesheet
+

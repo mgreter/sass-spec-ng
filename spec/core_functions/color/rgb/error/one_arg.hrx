@@ -11,8 +11,6 @@ Error: $channels: Color component list may not be empty.
   '
   input.scss 2:6  root stylesheet
 
-<===>
-================================================================================
 <===> list/one_element/input.scss
 a {
   b: rgb(1);
@@ -26,8 +24,6 @@ Error: $channels: The rgb color space has 3 channels but 1 has 1.
   '
   input.scss 2:6  root stylesheet
 
-<===>
-================================================================================
 <===> list/two_elements/input.scss
 a {
   b: rgb(1 2);
@@ -41,8 +37,6 @@ Error: $channels: The rgb color space has 3 channels but (1 2) has 2.
   '
   input.scss 2:6  root stylesheet
 
-<===>
-================================================================================
 <===> list/four_elements/input.scss
 a {
   b: rgb(1 2 3 0.4);
@@ -56,8 +50,6 @@ Error: $channels: The rgb color space has 3 channels but (1 2 3 0.4) has 4.
   '
   input.scss 2:6  root stylesheet
 
-<===>
-================================================================================
 <===> list/comma_separated/input.scss
 a {
   b: rgb((1, 2, 3));
@@ -71,8 +63,6 @@ Error: $channels: Expected a space- or slash-separated list, was (1, 2, 3)
   '
   input.scss 2:6  root stylesheet
 
-<===>
-================================================================================
 <===> list/bracketed/input.scss
 a {
   b: rgb([1 2 3]);
@@ -86,8 +76,6 @@ Error: $channels: Expected an unbracketed list, was [1 2 3]
   '
   input.scss 2:6  root stylesheet
 
-<===>
-================================================================================
 <===> type/red/input.scss
 a {
   b: rgb("foo" 2 3);
@@ -101,8 +89,6 @@ Error: $channels: Expected red channel to be a number, was "foo".
   '
   input.scss 2:6  root stylesheet
 
-<===>
-================================================================================
 <===> type/green/input.scss
 a {
   b: rgb(1 "foo" 3);
@@ -116,8 +102,6 @@ Error: $channels: Expected green channel to be a number, was "foo".
   '
   input.scss 2:6  root stylesheet
 
-<===>
-================================================================================
 <===> type/blue/input.scss
 a {
   b: rgb(1 2 "foo");
@@ -131,8 +115,6 @@ Error: $channels: Expected blue channel to be a number, was "foo".
   '
   input.scss 2:6  root stylesheet
 
-<===>
-================================================================================
 <===> quoted_var_slash/input.scss
 a {
   b: rgb(1 2 "var(--foo) / 0.4");
@@ -146,8 +128,6 @@ Error: $channels: Expected blue channel to be a number, was "var(--foo) / 0.4".
   '
   input.scss 2:6  root stylesheet
 
-<===>
-================================================================================
 <===> slash_list/too_few_elements/input.scss
 @use "sass:list";
 a {b: rgb(list.append((), 1 2 3, $separator: slash))}
@@ -160,8 +140,6 @@ Error: $channels: Only 2 slash-separated elements allowed, but 1 was passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> slash_list/too_many_elements/input.scss
 @use "sass:list";
 a {b: rgb(list.slash(1 2 3, 0.4, 1))}
@@ -174,8 +152,6 @@ Error: $channels: Only 2 slash-separated elements allowed, but 3 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> slash_list/channels/empty/input.scss
 @use "sass:list";
 a {b: rgb(list.slash((), 1))}
@@ -188,8 +164,6 @@ Error: $channels: Color component list may not be empty.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> slash_list/channels/comma_separated/input.scss
 @use "sass:list";
 a {b: rgb(list.slash((1, 2, 3), 1))}
@@ -202,8 +176,6 @@ Error: $channels: Expected a space-separated list, was (1, 2, 3)
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> slash_list/channels/bracketed/input.scss
 @use "sass:list";
 a {b: rgb(list.slash([1 2 3], 1))}
@@ -216,8 +188,6 @@ Error: $channels: Expected an unbracketed list, was [1 2 3]
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> slash_list/channels/one_element/input.scss
 @use "sass:list";
 a {b: rgb(list.slash(1, 1))}
@@ -230,8 +200,6 @@ Error: $channels: The rgb color space has 3 channels but (1 / 1) has 1.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> slash_list/channels/two_elements/input.scss
 @use "sass:list";
 a {b: rgb(list.slash(1 2, 1))}
@@ -244,8 +212,6 @@ Error: $channels: The rgb color space has 3 channels but (1 2 / 1) has 2.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> slash_list/channels/four_elements/input.scss
 @use "sass:list";
 a {b: rgb(list.slash(1 2 3 0.4, 1))}
@@ -257,3 +223,4 @@ Error: $channels: The rgb color space has 3 channels but (1 2 3 0.4 / 1) has 4.
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

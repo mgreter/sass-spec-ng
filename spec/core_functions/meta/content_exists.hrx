@@ -137,8 +137,6 @@ Error: Only 0 arguments allowed, but 1 was passed.
   input.scss 3:9  a()
   input.scss 5:1  root stylesheet
 
-<===>
-================================================================================
 <===> error/outside_mixin/input.scss
 @use "sass:meta";
 a {b: meta.content-exists()}
@@ -173,8 +171,6 @@ Error: content-exists() may only be called within a mixin.
   input.scss 3:3  call-content()
   input.scss 6:1  root stylesheet
 
-<===>
-================================================================================
 <===> error/in_function_called_by_mixin/input.scss
 @use "sass:meta";
 @function call-content-exists() {
@@ -196,3 +192,4 @@ Error: content-exists() may only be called within a mixin.
   input.scss 3:11  call-content-exists()
   input.scss 7:9   call-function()
   input.scss 10:1  root stylesheet
+

@@ -28,8 +28,8 @@ Error: This file is already being loaded.
   '
   input.sass 1:9  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> error/after_import_indented/sass/input.sass
 @import 
   "a"
@@ -42,8 +42,8 @@ Error: Nothing may be indented beneath a @import rule.
   '
   input.sass 2:3  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> error/after_identifier/sass/input.sass
 @import "a"
   b
@@ -56,8 +56,6 @@ Error: Nothing may be indented beneath a @import rule.
   '
   input.sass 2:3  root stylesheet
 
-<===>
-================================================================================
 <===> error/supports/declaration/followed_by_import_arg/after_comma/sass/input.sass
 @import "a" supports(b: c),
   "d.css"
@@ -70,8 +68,6 @@ Error: Nothing may be indented beneath a @import rule.
   '
   input.sass 2:3  root stylesheet
 
-<===>
-================================================================================
 <===> error/supports/condition_function/before_paren/sass/input.sass
 @import "a.css" supports(a
   (b))
@@ -84,8 +80,6 @@ Error: expected ":".
   '
   input.sass 2:6  root stylesheet
 
-<===>
-================================================================================
 <===> error/media/before/sass/input.sass
 @import url("a.css") 
   print
@@ -98,8 +92,8 @@ Error: Nothing may be indented beneath a @import rule.
   '
   input.sass 2:3  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> supports/declaration/prop/after_open/scss/input.scss
 @import "a.css" supports(
   a: b)

@@ -10,8 +10,6 @@ Error: $lightness: Expected 0.3px to have unit "%" or no units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> a/input.scss
 @use "sass:color";
 a {b: color.adjust(oklab(50% 0.2 -0.3), $a: 0.2px)}
@@ -24,8 +22,6 @@ Error: $a: Expected 0.2px to have unit "%" or no units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> b/input.scss
 @use "sass:color";
 a {b: color.adjust(oklab(50% 0.2 -0.3), $b: 0.2px)}
@@ -37,3 +33,4 @@ Error: $b: Expected 0.2px to have unit "%" or no units.
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

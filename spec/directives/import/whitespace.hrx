@@ -116,8 +116,6 @@ Error: Nothing may be indented beneath a @import rule.
   '
   input.sass 2:3  root stylesheet
 
-<===>
-================================================================================
 <===> error/before_comma/sass/input.sass
 @import "a.css"
   , "b.css"
@@ -130,8 +128,6 @@ Error: Nothing may be indented beneath a @import rule.
   '
   input.sass 2:3  root stylesheet
 
-<===>
-================================================================================
 <===> error/modifier/args/before/sass/input.sass
 @import "a.css"
   b(c)
@@ -143,3 +139,4 @@ Error: Nothing may be indented beneath a @import rule.
   |   ^
   '
   input.sass 2:3  root stylesheet
+

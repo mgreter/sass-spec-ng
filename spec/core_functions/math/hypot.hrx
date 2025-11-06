@@ -65,8 +65,6 @@ Error: "0" is not a number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/second/input.scss
 @use "sass:math";
 a {b: math.hypot(1px, "0", 1px)}
@@ -79,8 +77,6 @@ Error: "0" is not a number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/third/input.scss
 @use "sass:math";
 a {b: math.hypot(1px, 1px, "0")}
@@ -93,8 +89,6 @@ Error: "0" is not a number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/incompatible_units/first_and_second/input.scss
 @use "sass:math";
 a {b: math.hypot(1deg, 1px, 1turn)}
@@ -107,8 +101,6 @@ Error: $numbers[2]: 1px and $numbers[1]: 1deg have incompatible units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/incompatible_units/first_and_third/input.scss
 @use "sass:math";
 a {b: math.hypot(1deg, 1turn, 1px)}
@@ -121,8 +113,6 @@ Error: $numbers[3]: 1px and $numbers[1]: 1deg have incompatible units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/incompatible_units/second_and_third/input.scss
 @use "sass:math";
 a {b: math.hypot(1turn, 1deg, 1px)}
@@ -135,8 +125,6 @@ Error: $numbers[3]: 1px and $numbers[1]: 1turn have incompatible units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/incompatible_units/all/input.scss
 @use "sass:math";
 a {b: math.hypot(1turn, 1px, 1s)}
@@ -149,8 +137,6 @@ Error: $numbers[2]: 1px and $numbers[1]: 1turn have incompatible units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/some_unitless/first/input.scss
 @use "sass:math";
 a {b: math.hypot(0, 1px, 2px)}

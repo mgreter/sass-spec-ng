@@ -216,8 +216,6 @@ Error: $map1: 1 is not a map.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/map2/input.scss
 @use "sass:map";
 a {b: map.merge((c: d), 1)}
@@ -230,8 +228,6 @@ Error: $map2: 1 is not a map.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/nested/map1/input.scss
 @use "sass:map";
 a {b: map.merge(1, c, (d: e))}
@@ -244,8 +240,6 @@ Error: $map1: 1 is not a map.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/nested/map2/input.scss
 @use "sass:map";
 a {b: map.merge((c: d), e, 1)}
@@ -258,8 +252,6 @@ Error: $map2: 1 is not a map.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/zero_args/input.scss
 @use "sass:map";
 a {b: map.merge()}
@@ -276,8 +268,6 @@ Error: Missing argument $map1.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/one_arg/input.scss
 @use "sass:map";
 a {b: map.merge((c: d))}

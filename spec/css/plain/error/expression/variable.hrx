@@ -14,8 +14,6 @@ Error: Sass variables aren't allowed in plain CSS.
   plain.css 2:6   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> declaration/input.scss
 @use 'plain'
 <===> declaration/plain.css
@@ -29,3 +27,4 @@ Error: Sass variables aren't allowed in plain CSS.
   '
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
+

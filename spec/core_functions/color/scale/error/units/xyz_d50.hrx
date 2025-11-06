@@ -10,8 +10,6 @@ Error: $x: Expected 1 to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> none/y/input.scss
 @use "sass:color";
 a {b: color.scale(color(xyz-d50 0.2 0.5 0.7), $y: 1)}
@@ -24,8 +22,6 @@ Error: $y: Expected 1 to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> none/z/input.scss
 @use "sass:color";
 a {b: color.scale(color(xyz-d50 0.2 0.5 0.7), $z: 1)}
@@ -38,8 +34,6 @@ Error: $z: Expected 1 to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> wrong/x/input.scss
 @use "sass:color";
 a {b: color.scale(color(xyz-d50 0.2 0.5 0.7), $x: 1px)}
@@ -52,8 +46,6 @@ Error: $x: Expected 1px to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> wrong/y/input.scss
 @use "sass:color";
 a {b: color.scale(color(xyz-d50 0.2 0.5 0.7), $y: 1px)}
@@ -66,8 +58,6 @@ Error: $y: Expected 1px to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> wrong/z/input.scss
 @use "sass:color";
 a {b: color.scale(color(xyz-d50 0.2 0.5 0.7), $z: 1px)}
@@ -79,3 +69,4 @@ Error: $z: Expected 1px to have unit "%".
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

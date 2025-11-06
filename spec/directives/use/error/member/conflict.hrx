@@ -23,8 +23,6 @@ Error: This variable is available from multiple global modules.
     '
   input.scss 4:7  root stylesheet
 
-<===>
-================================================================================
 <===> function/input.scss
 @use "other1" as *;
 @use "other2" as *;
@@ -50,8 +48,6 @@ Error: This function is available from multiple global modules.
     '
   input.scss 4:7  root stylesheet
 
-<===>
-================================================================================
 <===> mixin/input.scss
 @use "other1" as *;
 @use "other2" as *;
@@ -77,8 +73,6 @@ Error: This mixin is available from multiple global modules.
     '
   input.scss 4:4  root stylesheet
 
-<===>
-================================================================================
 <===> same_value/variable/input.scss
 @use "other1" as *;
 @use "other2" as *;
@@ -104,8 +98,6 @@ Error: This variable is available from multiple global modules.
     '
   input.scss 4:7  root stylesheet
 
-<===>
-================================================================================
 <===> same_value/function/input.scss
 @use "other1" as *;
 @use "other2" as *;
@@ -131,8 +123,6 @@ Error: This function is available from multiple global modules.
     '
   input.scss 4:7  root stylesheet
 
-<===>
-================================================================================
 <===> same_value/mixin/input.scss
 @use "other1" as *;
 @use "other2" as *;
@@ -157,3 +147,4 @@ Error: This mixin is available from multiple global modules.
     |    ^^^^^^^^^^ mixin use
     '
   input.scss 4:4  root stylesheet
+

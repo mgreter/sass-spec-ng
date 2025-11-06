@@ -9,8 +9,6 @@ Error: 1s and 1Hz are incompatible.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> s/khz/input.scss
 a {b: calc(1s + 1kHz)}
 
@@ -22,8 +20,6 @@ Error: 1s and 1kHz are incompatible.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> s/dpi/input.scss
 a {b: calc(1s + 1dpi)}
 
@@ -35,8 +31,6 @@ Error: 1s and 1dpi are incompatible.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> s/dpcm/input.scss
 a {b: calc(1s + 1dpcm)}
 
@@ -48,8 +42,6 @@ Error: 1s and 1dpcm are incompatible.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> s/dppx/input.scss
 a {b: calc(1s + 1dppx)}
 
@@ -61,8 +53,6 @@ Error: 1s and 1dppx are incompatible.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> ms/hz/input.scss
 a {b: calc(1ms + 1Hz)}
 
@@ -74,8 +64,6 @@ Error: 1ms and 1Hz are incompatible.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> ms/khz/input.scss
 a {b: calc(1ms + 1kHz)}
 
@@ -87,8 +75,6 @@ Error: 1ms and 1kHz are incompatible.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> ms/dpi/input.scss
 a {b: calc(1ms + 1dpi)}
 
@@ -100,8 +86,6 @@ Error: 1ms and 1dpi are incompatible.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> ms/dpcm/input.scss
 a {b: calc(1ms + 1dpcm)}
 
@@ -113,8 +97,6 @@ Error: 1ms and 1dpcm are incompatible.
   '
   input.scss 1:12  root stylesheet
 
-<===>
-================================================================================
 <===> ms/dppx/input.scss
 a {b: calc(1ms + 1dppx)}
 
@@ -125,3 +107,4 @@ Error: 1ms and 1dppx are incompatible.
   |            ^^^^^^^^^^^
   '
   input.scss 1:12  root stylesheet
+

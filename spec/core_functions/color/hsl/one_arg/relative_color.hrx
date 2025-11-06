@@ -99,8 +99,6 @@ Error: $channels: Expected hue channel to be a number, was "from".
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/quoted/no_alpha/input.scss
 a {b: hsl("from" #aaa h s l)}
 
@@ -112,8 +110,6 @@ Error: $channels: Expected hue channel to be a number, was "from".
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/wrong_keyword/alpha/input.scss
 a {b: hsl(c #aaa h s l / 25%)}
 
@@ -125,8 +121,6 @@ Error: $channels: Expected hue channel to be a number, was c.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/wrong_keyword/no_alpha/input.scss
 a {b: hsl(c #aaa h s l)}
 
@@ -137,3 +131,4 @@ Error: $channels: Expected hue channel to be a number, was c.
   |       ^^^^^^^^^^^^^^^^^
   '
   input.scss 1:7  root stylesheet
+

@@ -14,8 +14,6 @@ Error: Missing argument $channel.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_many_args/input.scss
 @use "sass:color";
 a {b: color.channel(pink, "red", rgb, "red")}
@@ -32,8 +30,6 @@ Error: Only 3 arguments allowed, but 4 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/color/input.scss
 @use "sass:color";
 a {b: color.channel("pink", "red")}
@@ -46,8 +42,6 @@ Error: $color: "pink" is not a color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/channel/input.scss
 @use "sass:color";
 a {b: color.channel(pink, red)}
@@ -60,8 +54,6 @@ Error: $channel: red is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/space/input.scss
 @use "sass:color";
 a {b: color.channel(pink, "red", red)}
@@ -74,8 +66,6 @@ Error: $space: red is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> channel/unquoted/input.scss
 @use "sass:color";
 a {b: color.channel(hsl(50deg 50% 50%), hue)}
@@ -88,8 +78,6 @@ Error: $channel: Expected hue to be a quoted string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> channel/wrong_space/input.scss
 @use "sass:color";
 a {b: color.channel(red, "hue")}
@@ -144,8 +132,6 @@ Error: $space: Expected "hsl" to be an unquoted string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> space/unknown/input.scss
 @use "sass:color";
 a {b: color.channel(red, "hue", $space: "foo")}
@@ -157,3 +143,4 @@ Error: $space: Expected "foo" to be an unquoted string.
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

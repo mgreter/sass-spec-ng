@@ -10,8 +10,6 @@ Error: $color: 1 is not a color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> red/input.scss
 @use "sass:color";
 a {b: color.change(red, $red: c)}
@@ -163,3 +161,4 @@ Error: $space: 1 is not a string.
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

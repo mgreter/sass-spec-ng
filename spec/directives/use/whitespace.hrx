@@ -219,3 +219,4 @@ Error: Nothing may be indented beneath a @use rule.
   |   ^
   '
   input.sass 2:3  root stylesheet
+

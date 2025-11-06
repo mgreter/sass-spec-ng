@@ -11,3 +11,4 @@ Error: () isn't a valid CSS value.
   |        ======= unknown function treated as plain CSS
   '
   input.scss 2:12  root stylesheet
+

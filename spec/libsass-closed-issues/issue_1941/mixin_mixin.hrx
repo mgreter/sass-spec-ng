@@ -19,3 +19,4 @@ Error: Mixins may not contain mixin declarations.
   |   ^^^^^^^^^^^^^^
   '
   input.scss 2:3  root stylesheet
+

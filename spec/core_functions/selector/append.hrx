@@ -234,8 +234,6 @@ Error: Selector ".c ~" can't be used as a parent in a compound selector.
   '
   - 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> error/combinator/only/input.scss
 @use "sass:selector";
 a {b: selector.append(".c", ">", ".d")}
@@ -281,8 +279,6 @@ Error: Parent selectors aren't allowed here.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/invalid/input.scss
 @use "sass:selector";
 a {b: selector.append("[c", "d")}
@@ -300,8 +296,6 @@ Error: expected more input.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/input.scss
 @use "sass:selector";
 a {b: selector.append("c", 1)}
@@ -315,8 +309,6 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_few_args/input.scss
 @use "sass:selector";
 a {b: selector.append()}

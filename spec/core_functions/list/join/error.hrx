@@ -18,8 +18,6 @@ Error: $separator: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_many_args/input.scss
 @use "sass:list";
 a {b: list.join(c, d, comma, true, false)}
@@ -36,8 +34,6 @@ Error: Only 4 arguments allowed, but 5 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_few_args/input.scss
 @use "sass:list";
 a {b: list.join(c)}
@@ -54,8 +50,6 @@ Error: Missing argument $list2.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> named/input.scss
 @use "sass:list";
 a {b: list.join(c, d, $invalid: true)}
@@ -72,8 +66,6 @@ Error: No parameter named $invalid.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> positional_and_named/input.scss
 @use "sass:list";
 a {b: list.join(c, d, comma, true, false, $invalid: true)}
@@ -90,8 +82,8 @@ Error: Only 4 positional arguments allowed, but 5 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> unknown_separator/input.scss
 @use "sass:list";
 a {b: list.join(c, d, $separator: e)}

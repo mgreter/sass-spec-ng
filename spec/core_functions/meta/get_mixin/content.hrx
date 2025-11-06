@@ -144,8 +144,6 @@ Error: Mixin doesn't accept a content block.
     '
   input.scss 5:3  root stylesheet
 
-<===>
-================================================================================
 <===> error/denies_content/builtin/input.scss
 @use "sass:meta";
 
@@ -166,3 +164,4 @@ Error: Mixin doesn't accept a content block.
   |        =========================== declaration
   '
   input.scss 4:3  root stylesheet
+

@@ -10,8 +10,8 @@ Error: $name: 12px is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> argument/type/module/input.scss
 @use "sass:meta";
 a {b: meta.global-variable-exists("c", 1)}
@@ -24,8 +24,8 @@ Error: $module: 1 is neither a string nor a module reference.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> argument/too_few/input.scss
 @use "sass:meta";
 a {b: meta.global-variable-exists()}
@@ -42,8 +42,8 @@ Error: Missing argument $name.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> argument/too_many/input.scss
 @use "sass:meta";
 a {b: meta.global-variable-exists(c, d, e)}
@@ -60,8 +60,8 @@ Error: Only 2 arguments allowed, but 3 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> conflict/input.scss
 @use "sass:meta";
 @use "other1" as *;
@@ -88,8 +88,8 @@ Error: This variable is available from multiple global modules.
     '
   input.scss 5:7  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> module/non_existent/input.scss
 @use "sass:meta";
 a {b: meta.global-variable-exists("c", "d")}

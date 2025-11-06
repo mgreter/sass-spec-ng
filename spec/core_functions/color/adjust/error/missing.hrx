@@ -10,8 +10,6 @@ Error: $red: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> modern/input.scss
 @use "sass:color";
 a {b: color.adjust(lab(none 0 0), $lightness: 10%)}
@@ -24,8 +22,6 @@ Error: $lightness: Because the CSS working group is still deciding on the best b
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> powerless/legacy/input.scss
 @use "sass:color";
 a {b: color.adjust(grey, $hue: 10deg, $space: hsl)}
@@ -38,8 +34,6 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> powerless/modern/input.scss
 @use "sass:color";
 a {b: color.adjust(grey, $hue: 10deg, $space: lch)}
@@ -52,8 +46,6 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> alpha/input.scss
 @use "sass:color";
 a {b: color.adjust(rgb(0 0 0 / none), $alpha: 0.1)}
@@ -65,3 +57,4 @@ Error: $alpha: Because the CSS working group is still deciding on the best behav
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

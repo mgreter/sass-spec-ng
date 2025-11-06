@@ -14,8 +14,6 @@ Error: Missing argument $channel.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_many_args/input.scss
 @use "sass:color";
 a {b: color.is-powerless(black, "red", rgb, c)}
@@ -32,8 +30,6 @@ Error: Only 3 arguments allowed, but 4 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/color/input.scss
 @use "sass:color";
 a {b: color.is-powerless(c, "red")}
@@ -46,8 +42,6 @@ Error: $color: c is not a color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/channel/input.scss
 @use "sass:color";
 a {b: color.is-powerless(black, 1)}
@@ -60,8 +54,6 @@ Error: $channel: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/space/input.scss
 @use "sass:color";
 a {b: color.is-powerless(black, "red", $space: 1)}
@@ -74,8 +66,6 @@ Error: $space: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> channel/unquoted/input.scss
 @use "sass:color";
 a {b: color.is-powerless(hsl(0deg 0% 0%), hue)}
@@ -88,8 +78,6 @@ Error: $channel: Expected hue to be a quoted string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> channel/unknown/input.scss
 @use "sass:color";
 a {b: color.is-powerless(black, "c")}
@@ -144,8 +132,6 @@ Error: $space: Expected "rgb" to be an unquoted string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> space/unknown/input.scss
 @use "sass:color";
 a {b: color.is-powerless(black, "red", $space: c)}
@@ -157,3 +143,4 @@ Error: $space: Unknown color space "c".
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

@@ -78,8 +78,6 @@ Error: $string: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_few_args/input.scss
 @use "sass:string";
 a {b: string.to-lower-case()}
@@ -96,8 +94,6 @@ Error: Missing argument $string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:string";
 a {b: string.to-lower-case("", "")}
@@ -114,3 +110,4 @@ Error: Only 1 argument allowed, but 2 were passed.
   |           ====================== declaration
   '
   input.scss 2:7  root stylesheet
+

@@ -89,8 +89,6 @@ Error: Nothing may be indented beneath a variable declaration.
   '
   input.sass 2:3  root stylesheet
 
-<===>
-================================================================================
 <===> error/between_double_default/sass/input.sass
 $a: b !default
   !default
@@ -103,8 +101,6 @@ Error: Nothing may be indented beneath a variable declaration.
   '
   input.sass 2:3  root stylesheet
 
-<===>
-================================================================================
 <===> error/before_global/sass/input.sass
 $a: b
   !global
@@ -116,3 +112,4 @@ Error: Nothing may be indented beneath a variable declaration.
   |   ^
   '
   input.sass 2:3  root stylesheet
+

@@ -130,8 +130,6 @@ Error: $map: 1 is not a map.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_few_args/input.scss
 @use 'sass:map';
 a {b: map.deep-remove((c: d))}
@@ -147,3 +145,4 @@ Error: Missing argument $key.
   |           ================================= declaration
   '
   input.scss 2:7  root stylesheet
+

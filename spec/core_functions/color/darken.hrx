@@ -257,8 +257,6 @@ Error: Missing argument $amount.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 a {b: darken(red, 1%, 2)}
 
@@ -274,8 +272,6 @@ Error: Only 2 arguments allowed, but 3 were passed.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/color/input.scss
 a {b: darken(1, 2)}
 
@@ -298,8 +294,6 @@ Error: $color: 1 is not a color.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/lightness/input.scss
 a {b: darken(red, blue)}
 
@@ -322,8 +316,6 @@ Error: $amount: blue is not a number.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/bounds/too_low/input.scss
 a {b: darken(red, -0.001)}
 
@@ -346,8 +338,6 @@ Error: $amount: Expected -0.001 to be within 0 and 100.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/bounds/too_high/input.scss
 a {b: darken(red, 100.001)}
 
@@ -370,8 +360,6 @@ Error: $amount: Expected 100.001 to be within 0 and 100.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/non_legacy/input.scss
 a {b: darken(color(srgb 1 1 1), 10%)}
 

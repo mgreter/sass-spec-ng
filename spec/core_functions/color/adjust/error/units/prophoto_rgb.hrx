@@ -10,8 +10,6 @@ Error: $red: Expected 0.5px to have unit "%" or no units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> green/input.scss
 @use "sass:color";
 a {b: color.adjust(color(prophoto-rgb 0.2 0.5 0.7), $green: 0.5px)}
@@ -24,8 +22,6 @@ Error: $green: Expected 0.5px to have unit "%" or no units.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> blue/input.scss
 @use "sass:color";
 a {b: color.adjust(color(prophoto-rgb 0.2 0.5 0.7), $blue: 0.5px)}
@@ -37,3 +33,4 @@ Error: $blue: Expected 0.5px to have unit "%" or no units.
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

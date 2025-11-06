@@ -16,8 +16,6 @@ Error: This at-rule isn't allowed in plain CSS.
   plain.css 2:3   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> content/input.scss
 @use 'plain'
 <===> content/plain.css
@@ -32,8 +30,6 @@ Error: This at-rule isn't allowed in plain CSS.
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> debug/input.scss
 @use 'plain'
 <===> debug/plain.css
@@ -48,8 +44,6 @@ Error: This at-rule isn't allowed in plain CSS.
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> each/input.scss
 @use 'plain'
 <===> each/plain.css
@@ -68,8 +62,6 @@ Error: This at-rule isn't allowed in plain CSS.
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> error/input.scss
 @use 'plain'
 <===> error/plain.css
@@ -84,8 +76,6 @@ Error: This at-rule isn't allowed in plain CSS.
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> extend/input.scss
 @use 'plain'
 <===> extend/plain.css
@@ -102,8 +92,6 @@ Error: This at-rule isn't allowed in plain CSS.
   plain.css 2:3   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> for/input.scss
 @use 'plain'
 <===> for/plain.css
@@ -122,8 +110,6 @@ Error: This at-rule isn't allowed in plain CSS.
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> function/input.scss
 @use 'plain'
 <===> function/plain.css
@@ -140,8 +126,6 @@ Error: This at-rule isn't allowed in plain CSS.
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> if/input.scss
 @use 'plain'
 <===> if/plain.css
@@ -160,8 +144,6 @@ Error: This at-rule isn't allowed in plain CSS.
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> import/interpolated/input.scss
 @use 'plain'
 <===> import/interpolated/plain.css
@@ -176,8 +158,6 @@ Error: Interpolation isn't allowed in plain CSS.
   plain.css 1:17  @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> import/nested/input.scss
 @use 'plain'
 <===> import/nested/plain.css
@@ -206,8 +186,6 @@ Error: expected ";".
   plain.css 1:14  @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> include/input.scss
 @use 'plain'
 <===> include/plain.css
@@ -222,8 +200,6 @@ Error: This at-rule isn't allowed in plain CSS.
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> mixin/input.scss
 @use 'plain'
 <===> mixin/plain.css
@@ -242,8 +218,6 @@ Error: This at-rule isn't allowed in plain CSS.
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> return/input.scss
 @use 'plain'
 <===> return/plain.css
@@ -258,8 +232,6 @@ Error: This at-rule isn't allowed in plain CSS.
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> warn/input.scss
 @use 'plain'
 <===> warn/plain.css
@@ -274,8 +246,6 @@ Error: This at-rule isn't allowed in plain CSS.
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> while/input.scss
 @use 'plain'
 <===> while/plain.css
@@ -294,8 +264,6 @@ Error: This at-rule isn't allowed in plain CSS.
   plain.css 1:1   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> interpolation/input.scss
 @use 'plain'
 <===> interpolation/plain.css
@@ -309,3 +277,4 @@ Error: Interpolation isn't allowed in plain CSS.
   '
   plain.css 1:7   @use
   input.scss 1:1  root stylesheet
+

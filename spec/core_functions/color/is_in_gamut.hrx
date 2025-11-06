@@ -309,8 +309,6 @@ Error: Only 2 arguments allowed, but 3 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/input.scss
 @use "sass:color";
 a {b: color.is-in-gamut(1)}
@@ -323,8 +321,6 @@ Error: $color: 1 is not a color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/space_unknown/input.scss
 @use "sass:color";
 a {b: color.is-in-gamut(rgb(0 255 0), c)}
@@ -337,8 +333,6 @@ Error: $space: Unknown color space "c".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/invalid_character_start/input.scss
 @use "sass:color";
 a {b: color.is-in-gamut(rgb(0 255 0), .hsl)}

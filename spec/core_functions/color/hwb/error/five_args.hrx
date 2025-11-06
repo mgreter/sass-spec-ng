@@ -13,3 +13,4 @@ Error: Only 4 arguments allowed, but 5 were passed.
   |           ============================================ declaration
   '
   input.scss 2:7  root stylesheet
+

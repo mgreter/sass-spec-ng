@@ -139,8 +139,8 @@ Error: $module: 1 is neither a string nor a module reference.
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> error/argument/too_few/input.scss
 @use "sass:meta";
 @include meta.css();
@@ -157,8 +157,8 @@ Error: Missing argument $module.
   '
   input.scss 2:1  root stylesheet
 
-<===>
-================================================================================
+
+
 <===> error/argument/too_many/input.scss
 @use "sass:meta";
 @include meta.css(meta.get-module("meta"), a);

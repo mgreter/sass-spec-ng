@@ -146,8 +146,6 @@ Error: Missing argument $channel.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:color";
 a {b: color.is-missing(black, "red", rgb)}
@@ -164,8 +162,6 @@ Error: Only 2 arguments allowed, but 3 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/color/input.scss
 @use "sass:color";
 a {b: color.is-missing("black", "red")}
@@ -178,8 +174,6 @@ Error: $color: "black" is not a color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/channel/input.scss
 @use "sass:color";
 a {b: color.is-missing(black, red)}
@@ -192,8 +186,6 @@ Error: $channel: red is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/channel/wrong_space/input.scss
 @use "sass:color";
 a {b: color.is-missing(black, "hue")}
@@ -220,8 +212,6 @@ Error: $channel: Expected hue to be a quoted string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/channel/wrong_case/input.scss
 @use "sass:color";
 a {b: color.is-missing(black, "RED")}

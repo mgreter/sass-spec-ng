@@ -244,8 +244,6 @@ Error: $string: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/insert/input.scss
 @use "sass:string";
 a {b: string.insert("", 1, 1)}
@@ -258,8 +256,6 @@ Error: $insert: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/index/input.scss
 @use "sass:string";
 a {b: string.insert("", "", "")}
@@ -272,8 +268,6 @@ Error: $index: "" is not a number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/decimal/input.scss
 @use "sass:string";
 a {b: string.insert("", "", 0.5)}
@@ -286,8 +280,6 @@ Error: $index: 0.5 is not an int.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_few_args/input.scss
 @use "sass:string";
 a {b: string.insert("", "")}
@@ -304,8 +296,6 @@ Error: Missing argument $index.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:string";
 a {b: string.insert("", "", 1, 2)}
@@ -321,3 +311,4 @@ Error: Only 3 arguments allowed, but 4 were passed.
   |           ================================ declaration
   '
   input.scss 2:7  root stylesheet
+

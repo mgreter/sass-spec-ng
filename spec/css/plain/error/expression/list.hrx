@@ -14,8 +14,6 @@ Error: Expected expression.
   plain.css 2:7   @use
   input.scss 1:1  root stylesheet
 
-<===>
-================================================================================
 <===> empty_comma/input.scss
 @use 'plain'
 <===> empty_comma/plain.css
@@ -31,3 +29,4 @@ Error: Expected expression.
   '
   plain.css 2:7   @use
   input.scss 1:1  root stylesheet
+

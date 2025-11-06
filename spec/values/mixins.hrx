@@ -12,8 +12,6 @@ Error: get-mixin("a") isn't a valid CSS value.
   '
   input.scss 4:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/subtraction/input.scss
 @use "sass:meta";
 @mixin a() {}
@@ -28,8 +26,6 @@ Error: get-mixin("a") isn't a valid CSS value.
   '
   input.scss 4:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/multiplication/input.scss
 @use "sass:meta";
 @mixin a() {}
@@ -60,8 +56,6 @@ Error: get-mixin("a") isn't a valid CSS value.
   '
   input.scss 4:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/modulo/input.scss
 @use "sass:meta";
 @mixin a() {}

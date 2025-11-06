@@ -254,8 +254,6 @@ Error: Missing argument $color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:color";
 a {b: color.grayscale(red, 1)}
@@ -272,8 +270,6 @@ Error: Only 1 argument allowed, but 2 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/type/input.scss
 @use "sass:color";
 a {b: color.grayscale(c)}
@@ -286,8 +282,6 @@ Error: $color: c is not a color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/with_module/type/input.scss
 @use "sass:color";
 a {b: color.grayscale(var(--c))}
@@ -299,3 +293,4 @@ Error: $color: var(--c) is not a color.
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+

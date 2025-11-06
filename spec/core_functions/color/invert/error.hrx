@@ -14,8 +14,6 @@ Error: Missing argument $color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> too_many_args/input.scss
 @use "sass:color";
 a {b: color.invert(turquoise, 0%, hsl, 1)}
@@ -32,8 +30,6 @@ Error: Only 3 arguments allowed, but 4 were passed.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> global/number_with_weight/input.scss
 a {b: invert(1, 50%)}
 
@@ -69,8 +65,6 @@ Error: $color: c is not a color.
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> missing/legacy/same/implicit/input.scss
 a {b: invert(rgb(none 10 20))}
 
@@ -93,8 +87,6 @@ Error: $red: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> missing/legacy/same/explicit/input.scss
 a {b: invert(hsl(0 40% none), $space: hsl)}
 
@@ -117,8 +109,6 @@ Error: $lightness: Because the CSS working group is still deciding on the best b
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> missing/legacy/same/hwb_hue/input.scss
 a {b: invert(hwb(none 10% 20%), $space: hwb)}
 
@@ -141,8 +131,6 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> missing/legacy/analogous/input.scss
 a {b: invert(rgb(10 none 20), $space: xyz)}
 
@@ -165,8 +153,6 @@ Error: $y: Because the CSS working group is still deciding on the best behavior,
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> missing/legacy/powerless/input.scss
 a {b: invert(grey, $space: hsl)}
 
@@ -189,8 +175,6 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> missing/modern/same/input.scss
 a {b: invert(color(srgb none 0.1 0.2), $space: srgb)}
 
@@ -213,8 +197,6 @@ Error: $red: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> missing/modern/analogous/input.scss
 a {b: invert(color(rec2020 0.1 none 0.2), $space: xyz)}
 
@@ -237,8 +219,6 @@ Error: $y: Because the CSS working group is still deciding on the best behavior,
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> missing/modern/powerless/input.scss
 a {b: invert(color(rec2020 0.4 0.4 0.4), $space: lch)}
 
@@ -261,8 +241,6 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 1:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/color/input.scss
 @use "sass:color";
 a {b: color.invert(c)}
@@ -275,8 +253,6 @@ Error: $color: c is not a color.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/weight/input.scss
 @use "sass:color";
 a {b: color.invert(red, c)}
@@ -289,8 +265,6 @@ Error: $weight: c is not a number.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> type/space/input.scss
 @use "sass:color";
 a {b: color.invert(red, 10%, 1)}
@@ -303,8 +277,6 @@ Error: $space: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> space/quoted/input.scss
 @use "sass:color";
 a {b: color.invert(red, 10%, "lch")}
@@ -317,8 +289,6 @@ Error: $space: Expected "lch" to be an unquoted string.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> space/unknown/input.scss
 @use "sass:color";
 a {b: color.invert(red, 10%, c)}
@@ -331,8 +301,6 @@ Error: $space: Unknown color space "c".
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> space/missing/default_weight/input.scss
 @use "sass:color";
 a {b: color.invert(lab(50% -10 10))}
@@ -345,8 +313,6 @@ Error: $color: To use color.invert() with non-legacy color lab(50% -10 10), you 
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> space/missing/zero_weight/input.scss
 @use "sass:color";
 a {b: color.invert(lab(50% -10 10), 0%)}
@@ -359,8 +325,6 @@ Error: $color: To use color.invert() with non-legacy color lab(50% -10 10), you 
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> bounds/too_low/input.scss
 @use "sass:color";
 a {b: color.invert(red, -0.001%)}
