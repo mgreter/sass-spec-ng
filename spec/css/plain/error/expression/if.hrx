@@ -15,6 +15,20 @@ Error: sass() conditions aren't allowed in plain CSS
 
 
 
+<===> sass/direct/error-libsass
+Error: sass() conditions aren't allowed in plain CSS
+  ,
+1 | a {b: if(sass(true): c)}
+  |          ^^^^^^^^^^
+  '
+  plain.css 1:10  @use
+  ,
+1 | @use "plain";
+  | ^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+<===>
+================================================================================
 <===> sass/not/input.scss
 @use "plain";
 
@@ -32,6 +46,20 @@ Error: sass() conditions aren't allowed in plain CSS
 
 
 
+<===> sass/not/error-libsass
+Error: sass() conditions aren't allowed in plain CSS
+  ,
+1 | a {b: if(not sass(true): c)}
+  |              ^^^^^^^^^^
+  '
+  plain.css 1:14  @use
+  ,
+1 | @use "plain";
+  | ^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+<===>
+================================================================================
 <===> sass/and/input.scss
 @use "plain";
 
@@ -49,6 +77,20 @@ Error: sass() conditions aren't allowed in plain CSS
 
 
 
+<===> sass/and/error-libsass
+Error: sass() conditions aren't allowed in plain CSS
+  ,
+1 | a {b: if(sass(true) and css(): c)}
+  |          ^^^^^^^^^^
+  '
+  plain.css 1:10  @use
+  ,
+1 | @use "plain";
+  | ^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+<===>
+================================================================================
 <===> sass/or/input.scss
 @use "plain";
 
@@ -66,6 +108,20 @@ Error: sass() conditions aren't allowed in plain CSS
 
 
 
+<===> sass/or/error-libsass
+Error: sass() conditions aren't allowed in plain CSS
+  ,
+1 | a {b: if(sass(true) or css(): c)}
+  |          ^^^^^^^^^^
+  '
+  plain.css 1:10  @use
+  ,
+1 | @use "plain";
+  | ^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+<===>
+================================================================================
 <===> sass/paren/input.scss
 @use "plain";
 
@@ -83,6 +139,20 @@ Error: sass() conditions aren't allowed in plain CSS
 
 
 
+<===> sass/paren/error-libsass
+Error: sass() conditions aren't allowed in plain CSS
+  ,
+1 | a {b: if((sass(true)): c)}
+  |           ^^^^^^^^^^
+  '
+  plain.css 1:11  @use
+  ,
+1 | @use "plain";
+  | ^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+<===>
+================================================================================
 <===> interp/direct/input.scss
 @use "plain";
 
@@ -100,6 +170,20 @@ Error: Interpolation isn't allowed in plain CSS.
 
 
 
+<===> interp/direct/error-libsass
+Error: Interpolation isn't allowed in plain CSS.
+  ,
+1 | a {b: if(#{css()}: c)}
+  |          ^^^^^^^^
+  '
+  plain.css 1:10  @use
+  ,
+1 | @use "plain";
+  | ^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+<===>
+================================================================================
 <===> interp/not/input.scss
 @use "plain";
 
@@ -117,6 +201,20 @@ Error: Interpolation isn't allowed in plain CSS.
 
 
 
+<===> interp/not/error-libsass
+Error: Interpolation isn't allowed in plain CSS.
+  ,
+1 | a {b: if(not #{css()}: c)}
+  |              ^^^^^^^^
+  '
+  plain.css 1:14  @use
+  ,
+1 | @use "plain";
+  | ^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+<===>
+================================================================================
 <===> interp/and/input.scss
 @use "plain";
 
@@ -134,6 +232,20 @@ Error: Interpolation isn't allowed in plain CSS.
 
 
 
+<===> interp/and/error-libsass
+Error: Interpolation isn't allowed in plain CSS.
+  ,
+1 | a {b: if(#{css(1)} and css(2): c)}
+  |          ^^^^^^^^^
+  '
+  plain.css 1:10  @use
+  ,
+1 | @use "plain";
+  | ^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+<===>
+================================================================================
 <===> interp/or/input.scss
 @use "plain";
 
@@ -151,6 +263,20 @@ Error: Interpolation isn't allowed in plain CSS.
 
 
 
+<===> interp/or/error-libsass
+Error: Interpolation isn't allowed in plain CSS.
+  ,
+1 | a {b: if(#{css(1)} or css(2): c)}
+  |          ^^^^^^^^^
+  '
+  plain.css 1:10  @use
+  ,
+1 | @use "plain";
+  | ^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+<===>
+================================================================================
 <===> interp/paren/input.scss
 @use "plain";
 
@@ -164,4 +290,16 @@ Error: Interpolation isn't allowed in plain CSS.
   |           ^^^^^^^^
   '
   plain.css 1:11  @use
+  input.scss 1:1  root stylesheet
+<===> interp/paren/error-libsass
+Error: Interpolation isn't allowed in plain CSS.
+  ,
+1 | a {b: if((#{css()}): c)}
+  |           ^^^^^^^^
+  '
+  plain.css 1:11  @use
+  ,
+1 | @use "plain";
+  | ^^^^^^^^^^^^
+  '
   input.scss 1:1  root stylesheet

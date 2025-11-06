@@ -28,3 +28,10 @@ Error: Expected identifier.
   '
   input.scss 2:7  root stylesheet
 
+<===> error-libsass
+Error: Expected identifier.
+  ,
+2 |   &.#ff0 {
+  |     ^
+  '
+  input.scss 2:5  root stylesheet
