@@ -15,6 +15,16 @@ Error: Missing argument.
   '
   input.scss 1:7  root stylesheet
 
+<===> too_few_args/error-libsass
+Error: Missing argument $number.
+  ,
+1 | a {b: round()}
+  |       ^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> too_many_args/input.scss
 a {b: round(1, 2, 3, 4)}
 
@@ -148,6 +158,16 @@ Error: Only 1 argument allowed, but 2 were passed.
   '
   input.scss 1:7  root stylesheet
 
+<===> two_argument/x_type/error-libsass
+Error: Only 1 argument allowed, but 2 were passed.
+  ,
+1 | a {b: round(0, "0")}
+  |       ^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> two_argument/y_type/input.scss
 a {b: round("0", 0)}
 
@@ -163,6 +183,16 @@ Error: Only 1 argument allowed, but 2 were passed.
   '
   input.scss 1:7  root stylesheet
 
+<===> two_argument/y_type/error-libsass
+Error: Only 1 argument allowed, but 2 were passed.
+  ,
+1 | a {b: round("0", 0)}
+  |       ^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> two_argument/sass_script/input.scss
 a {b: round(7 % 3, 1)}
 
@@ -178,6 +208,16 @@ Error: Only 1 argument allowed, but 2 were passed.
   '
   input.scss 1:7  root stylesheet
 
+<===> two_argument/sass_script/error-libsass
+Error: Only 1 argument allowed, but 2 were passed.
+  ,
+1 | a {b: round(7 % 3, 1)}
+  |       ^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> three_argument/strategy/operation/input.scss
 a {
   e: round(10px + 2px, 8px, 9px);

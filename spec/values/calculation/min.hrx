@@ -17,6 +17,16 @@ Error: Missing argument.
 
 
 
+<===> error/syntax/no_args/error-libsass
+Error: min() must have at least one argument.
+  ,
+1 | a {b: min()}
+  |       ^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> error/syntax/invalid_arg/input.scss
 a {b: min($)}
 

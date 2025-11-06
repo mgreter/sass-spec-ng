@@ -149,6 +149,21 @@ Error: Missing argument $a.
   input.scss 5:4  a()
   input.scss 5:4  root stylesheet
 
+<===> error/wrong_named_arg/error-libsass
+Error: Missing argument $a.
+  ,
+5 | a {@include meta.apply(meta.get-mixin("a"), $b: c)}
+  |    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 5:4  apply()
+  ,
+5 | a {@include meta.apply(meta.get-mixin("a"), $b: c)}
+  |    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 5:4  root stylesheet
+
+<===>
+================================================================================
 <===> error/use_as_function/input.scss
 @use "sass:meta";
 
@@ -184,6 +199,16 @@ Error: Missing argument $mixin.
   '
   input.scss 3:4  root stylesheet
 
+<===> error/no_args/error-libsass
+Error: Missing argument $mixin.
+  ,
+3 | a {@include meta.apply()}
+  |    ^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:4  root stylesheet
+
+<===>
+================================================================================
 <===> error/wrong_arg_type/input.scss
 @use "sass:meta";
 
@@ -217,6 +242,21 @@ Error: Only 0 arguments allowed, but 1 was passed.
   input.scss 6:4  a()
   input.scss 6:4  root stylesheet
 
+<===> error/too_many_args/error-libsass
+Error: Only 0 arguments allowed, but 1 was passed.
+  ,
+6 | a {@include meta.apply($a, 2px)}
+  |    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 6:4  apply()
+  ,
+6 | a {@include meta.apply($a, 2px)}
+  |    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 6:4  root stylesheet
+
+<===>
+================================================================================
 <===> error/missing_mixin_args/input.scss
 @use "sass:meta";
 
@@ -237,6 +277,21 @@ Error: Missing argument $a.
   input.scss 6:4  a()
   input.scss 6:4  root stylesheet
 
+<===> error/missing_mixin_args/error-libsass
+Error: Missing argument $a.
+  ,
+6 | a {@include meta.apply($a)}
+  |    ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 6:4  apply()
+  ,
+6 | a {@include meta.apply($a)}
+  |    ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 6:4  root stylesheet
+
+<===>
+================================================================================
 <===> error/too_many_args_mixin_accepts_args/input.scss
 @use "sass:meta";
 
@@ -257,3 +312,15 @@ Error: Only 1 argument allowed, but 2 were passed.
   input.scss 6:4  a()
   input.scss 6:4  root stylesheet
 
+<===> error/too_many_args_mixin_accepts_args/error-libsass
+Error: Only 1 argument allowed, but 2 were passed.
+  ,
+6 | a {@include meta.apply($a, 2px, 3px)}
+  |    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 6:4  apply()
+  ,
+6 | a {@include meta.apply($a, 2px, 3px)}
+  |    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 6:4  root stylesheet

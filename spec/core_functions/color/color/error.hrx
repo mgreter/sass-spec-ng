@@ -133,6 +133,21 @@ Error: $description: Only 2 slash-separated elements allowed, but 3 were passed.
   '
   input.scss 2:7  root stylesheet
 
+<===> list/slash/three/error-libsass
+Error: $description: Only 2 slash-separated elements allowed, but 3 were passed.
+  ,
+2 | a {b: color(list.slash(srgb 0.1, 0.2, 0.3))}
+  |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:13  color()
+  ,
+2 | a {b: color(list.slash(srgb 0.1, 0.2, 0.3))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> list/slash/one/input.scss
 @use 'sass:list';
 $single-arg-slash-separated: list.append((), srgb 0.1 0.2 0.3, $separator: slash);
@@ -146,6 +161,21 @@ Error: $description: Only 2 slash-separated elements allowed, but 1 was passed.
   '
   input.scss 3:7  root stylesheet
 
+<===> list/slash/one/error-libsass
+Error: $description: Only 2 slash-separated elements allowed, but 1 was passed.
+  ,
+2 | $single-arg-slash-separated: list.append((), srgb 0.1 0.2 0.3, $separator: slash);
+  |                                          ^^
+  '
+  input.scss 2:42  color()
+  ,
+3 | a {b: color($single-arg-slash-separated)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:7   root stylesheet
+
+<===>
+================================================================================
 <===> list/after_space/input.scss
 a {b: color(srgb (0.1 0.2 0.3))}
 
@@ -216,6 +246,16 @@ Error: Missing argument $description.
   '
   input.scss 1:7  root stylesheet
 
+<===> too_few_args/none/error-libsass
+Error: Missing argument $description.
+  ,
+1 | a {b: color()}
+  |       ^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> too_many_args/input.scss
 a {b: color(srgb 0.1 0.2 0.3 0.4)}
 

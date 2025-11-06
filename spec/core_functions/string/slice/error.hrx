@@ -112,6 +112,16 @@ Error: Missing argument $start-at.
   '
   input.scss 2:7  root stylesheet
 
+<===> too_few_args/error-libsass
+Error: Missing argument $start-at.
+  ,
+2 | a {b: string.slice("cde")}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> too_many_args/input.scss
 @use "sass:string";
 a {b: string.slice("cde", 1, 2, 3)}
@@ -128,3 +138,10 @@ Error: Only 3 arguments allowed, but 4 were passed.
   '
   input.scss 2:7  root stylesheet
 
+<===> too_many_args/error-libsass
+Error: Only 3 arguments allowed, but 4 were passed.
+  ,
+2 | a {b: string.slice("cde", 1, 2, 3)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet

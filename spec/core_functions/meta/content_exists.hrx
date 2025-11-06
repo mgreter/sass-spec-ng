@@ -137,6 +137,21 @@ Error: Only 0 arguments allowed, but 1 was passed.
   input.scss 3:9  a()
   input.scss 5:1  root stylesheet
 
+<===> error/too_many_args/error-libsass
+Error: Only 0 arguments allowed, but 1 was passed.
+  ,
+3 |   b {c: meta.content-exists(1)}
+  |         ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:9  a()
+  ,
+5 | @include a;
+  | ^^^^^^^^^^
+  '
+  input.scss 5:1  root stylesheet
+
+<===>
+================================================================================
 <===> error/outside_mixin/input.scss
 @use "sass:meta";
 a {b: meta.content-exists()}
