@@ -323,6 +323,21 @@ Error: $amount: Expected -0.001 to be within 0 and 1.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/bounds/too_low/error-libsass
+Error: $amount: Expected -0.001 to be within 0 and 1.
+  ,
+1 | a {b: fade-in(red, -0.001)}
+  |                    ^^^^^^
+  '
+  input.scss 1:20  fade-in()
+  ,
+1 | a {b: fade-in(red, -0.001)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/bounds/too_high/input.scss
 a {b: fade-in(red, 1.001)}
 
@@ -345,6 +360,21 @@ Error: $amount: Expected 1.001 to be within 0 and 1.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/bounds/too_high/error-libsass
+Error: $amount: Expected 1.001 to be within 0 and 1.
+  ,
+1 | a {b: fade-in(red, 1.001)}
+  |                    ^^^^^
+  '
+  input.scss 1:20  fade-in()
+  ,
+1 | a {b: fade-in(red, 1.001)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/bounds/unit/input.scss
 // This test covers sass/dart-sass#1745, but should be removed once units are
 // fully forbidden (sass/sass#3374).
@@ -369,6 +399,21 @@ Error: $amount: Expected 50% to be within 0 and 1.
   '
   input.scss 3:7  root stylesheet
 
+<===> error/bounds/unit/error-libsass
+Error: $amount: Expected 50% to be within 0 and 1.
+  ,
+3 | a {b: fade-in(red, 50%)}
+  |                    ^^^
+  '
+  input.scss 3:20  fade-in()
+  ,
+3 | a {b: fade-in(red, 50%)}
+  |       ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/non_legacy/input.scss
 a {b: fade-in(color(srgb 1 1 1 / 0.1), 0.1)}
 

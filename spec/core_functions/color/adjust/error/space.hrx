@@ -10,6 +10,21 @@ Error: $space: Unknown color space "c".
   '
   input.scss 2:7  root stylesheet
 
+<===> unknown/error-libsass
+Error: $space: Unknown color space "c".
+  ,
+2 | a {b: color.adjust(red, $space: c)}
+  |                                 ^
+  '
+  input.scss 2:33  adjust()
+  ,
+2 | a {b: color.adjust(red, $space: c)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> quoted/input.scss
 @use "sass:color";
 a {b: color.adjust(red, $space: "lab")}

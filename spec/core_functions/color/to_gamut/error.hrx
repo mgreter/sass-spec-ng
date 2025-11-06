@@ -34,6 +34,21 @@ Error: $space: Unknown color space "c".
   '
   input.scss 2:7  root stylesheet
 
+<===> space/unknown/error-libsass
+Error: $space: Unknown color space "c".
+  ,
+2 | a {b: color.to-gamut(pink, $space: c, $method: local-minde)}
+  |                                    ^
+  '
+  input.scss 2:36  to-gamut()
+  ,
+2 | a {b: color.to-gamut(pink, $space: c, $method: local-minde)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> space/quoted/input.scss
 @use "sass:color";
 a {b: color.to-gamut(pink, $space: "rgb", $method: local-minde)}
@@ -70,6 +85,16 @@ Error: Unknown gamut map method "c".
   '
   input.scss 2:7  root stylesheet
 
+<===> method/unknown/error-libsass
+Error: $method: Unknown gamut map method "c".
+  ,
+2 | a {b: color.to-gamut(pink, $method: c)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> method/quoted/input.scss
 @use "sass:color";
 a {b: color.to-gamut(pink, $method: "clip")}
@@ -96,6 +121,18 @@ $method: local-minde
   '
   input.scss 2:7  root stylesheet
 
+<===> method/absent/error-libsass
+Error: $method: color.to-gamut() requires a $method argument for forwards-compatibility with changes in the CSS spec.
+Suggestion:
+$method: local-minde
+  ,
+2 | a {b: color.to-gamut(pink)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> method/null/input.scss
 @use "sass:color";
 a {b: color.to-gamut(pink, $method: null)}
@@ -110,6 +147,18 @@ $method: local-minde
   '
   input.scss 2:7  root stylesheet
 
+<===> method/null/error-libsass
+Error: $method: color.to-gamut() requires a $method argument for forwards-compatibility with changes in the CSS spec.
+Suggestion:
+$method: local-minde
+  ,
+2 | a {b: color.to-gamut(pink, $method: null)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> too_few_args/input.scss
 @use "sass:color";
 a {b: color.to-gamut()}

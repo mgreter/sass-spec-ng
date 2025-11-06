@@ -107,6 +107,16 @@ Error: $red: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 1:7  root stylesheet
 
+<===> missing/legacy/same/implicit/error-libsass
+Error: $red: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support
+modifying missing channels (color: rgb(none 10 20)).
+  ,
+1 | a {b: invert(rgb(none 10 20))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+<===>
+================================================================================
 <===> missing/legacy/same/explicit/input.scss
 a {b: invert(hsl(0 40% none), $space: hsl)}
 
@@ -129,6 +139,16 @@ Error: $lightness: Because the CSS working group is still deciding on the best b
   '
   input.scss 1:7  root stylesheet
 
+<===> missing/legacy/same/explicit/error-libsass
+Error: $lightness: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support
+modifying missing channels (color: hsl(0deg 40% none)).
+  ,
+1 | a {b: invert(hsl(0 40% none), $space: hsl)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+<===>
+================================================================================
 <===> missing/legacy/same/hwb_hue/input.scss
 a {b: invert(hwb(none 10% 20%), $space: hwb)}
 
@@ -151,6 +171,16 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 1:7  root stylesheet
 
+<===> missing/legacy/same/hwb_hue/error-libsass
+Error: $hue: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support
+modifying missing channels (color: hwb(none 10% 20%)).
+  ,
+1 | a {b: invert(hwb(none 10% 20%), $space: hwb)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+<===>
+================================================================================
 <===> missing/legacy/analogous/input.scss
 a {b: invert(rgb(10 none 20), $space: xyz)}
 
@@ -173,6 +203,16 @@ Error: $y: Because the CSS working group is still deciding on the best behavior,
   '
   input.scss 1:7  root stylesheet
 
+<===> missing/legacy/analogous/error-libsass
+Error: $y: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support modifying
+missing channels (color: color(xyz 0.0025142545 none 0.0067080366)).
+  ,
+1 | a {b: invert(rgb(10 none 20), $space: xyz)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+<===>
+================================================================================
 <===> missing/legacy/powerless/input.scss
 a {b: invert(grey, $space: hsl)}
 
@@ -195,6 +235,16 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 1:7  root stylesheet
 
+<===> missing/legacy/powerless/error-libsass
+Error: $hue: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support
+modifying missing channels (color: hsl(none 0% 50.1960784314%)).
+  ,
+1 | a {b: invert(grey, $space: hsl)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+<===>
+================================================================================
 <===> missing/modern/same/input.scss
 a {b: invert(color(srgb none 0.1 0.2), $space: srgb)}
 
@@ -217,6 +267,16 @@ Error: $red: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 1:7  root stylesheet
 
+<===> missing/modern/same/error-libsass
+Error: $red: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support
+modifying missing channels (color: color(srgb none 0.1 0.2)).
+  ,
+1 | a {b: invert(color(srgb none 0.1 0.2), $space: srgb)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+<===>
+================================================================================
 <===> missing/modern/analogous/input.scss
 a {b: invert(color(rec2020 0.1 none 0.2), $space: xyz)}
 
@@ -239,6 +299,16 @@ Error: $y: Because the CSS working group is still deciding on the best behavior,
   '
   input.scss 1:7  root stylesheet
 
+<===> missing/modern/analogous/error-libsass
+Error: $y: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support modifying
+missing channels (color: color(xyz 0.0060843403 none 0.022293654)).
+  ,
+1 | a {b: invert(color(rec2020 0.1 none 0.2), $space: xyz)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+<===>
+================================================================================
 <===> missing/modern/powerless/input.scss
 a {b: invert(color(rec2020 0.4 0.4 0.4), $space: lch)}
 
@@ -261,6 +331,16 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   '
   input.scss 1:7  root stylesheet
 
+<===> missing/modern/powerless/error-libsass
+Error: $hue: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support
+modifying missing channels (color: lch(39.7321737367% 0 none)).
+  ,
+1 | a {b: invert(color(rec2020 0.4 0.4 0.4), $space: lch)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+<===>
+================================================================================
 <===> type/color/input.scss
 @use "sass:color";
 a {b: color.invert(c)}
@@ -321,6 +401,21 @@ Error: $space: Unknown color space "c".
   '
   input.scss 2:7  root stylesheet
 
+<===> space/unknown/error-libsass
+Error: $space: Unknown color space "c".
+  ,
+2 | a {b: color.invert(red, 10%, c)}
+  |                              ^
+  '
+  input.scss 2:30  invert()
+  ,
+2 | a {b: color.invert(red, 10%, c)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> space/missing/default_weight/input.scss
 @use "sass:color";
 a {b: color.invert(lab(50% -10 10))}

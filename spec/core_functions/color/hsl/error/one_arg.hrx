@@ -11,6 +11,21 @@ Error: $channels: Color component list may not be empty.
   '
   input.scss 2:6  root stylesheet
 
+<===> list/empty/error-libsass
+Error: $channels: Color component list may not be empty.
+  ,
+2 |   b: hsl(());
+  |          ^^
+  '
+  input.scss 2:10  hsl()
+  ,
+2 |   b: hsl(());
+  |      ^^^^^^^
+  '
+  input.scss 2:6   root stylesheet
+
+<===>
+================================================================================
 <===> list/comma_separated/input.scss
 a {
   b: hsl((0, 100%, 50%));
@@ -50,6 +65,21 @@ Error: $channels: The hsl color space has 3 channels but 0 has 1.
   '
   input.scss 2:6  root stylesheet
 
+<===> list/one_element/error-libsass
+Error: $channels: The hsl color space has 3 channels but 0 has 1.
+  ,
+2 |   b: hsl(0);
+  |          ^
+  '
+  input.scss 2:10  hsl()
+  ,
+2 |   b: hsl(0);
+  |      ^^^^^^
+  '
+  input.scss 2:6   root stylesheet
+
+<===>
+================================================================================
 <===> list/two_elements/input.scss
 a {
   b: hsl(0 100%);
@@ -63,6 +93,21 @@ Error: $channels: The hsl color space has 3 channels but (0 100%) has 2.
   '
   input.scss 2:6  root stylesheet
 
+<===> list/two_elements/error-libsass
+Error: $channels: The hsl color space has 3 channels but (0 100%) has 2.
+  ,
+2 |   b: hsl(0 100%);
+  |          ^^^^^^
+  '
+  input.scss 2:10  hsl()
+  ,
+2 |   b: hsl(0 100%);
+  |      ^^^^^^^^^^^
+  '
+  input.scss 2:6   root stylesheet
+
+<===>
+================================================================================
 <===> list/four_elements/input.scss
 a {
   b: hsl(0 100% 50% 0.4);
@@ -76,6 +121,21 @@ Error: $channels: The hsl color space has 3 channels but (0 100% 50% 0.4) has 4.
   '
   input.scss 2:6  root stylesheet
 
+<===> list/four_elements/error-libsass
+Error: $channels: The hsl color space has 3 channels but (0 100% 50% 0.4) has 4.
+  ,
+2 |   b: hsl(0 100% 50% 0.4);
+  |          ^^^^^^^^^^^^^^
+  '
+  input.scss 2:10  hsl()
+  ,
+2 |   b: hsl(0 100% 50% 0.4);
+  |      ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:6   root stylesheet
+
+<===>
+================================================================================
 <===> type/hue/input.scss
 a {
   b: hsl("foo" 100% 50%);
@@ -89,6 +149,21 @@ Error: $channels: Expected hue channel to be a number, was "foo".
   '
   input.scss 2:6  root stylesheet
 
+<===> type/hue/error-libsass
+Error: $channels: Expected hue channel to be a number, was "foo".
+  ,
+2 |   b: hsl("foo" 100% 50%);
+  |          ^^^^^
+  '
+  input.scss 2:10  hsl()
+  ,
+2 |   b: hsl("foo" 100% 50%);
+  |      ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:6   root stylesheet
+
+<===>
+================================================================================
 <===> type/saturation/input.scss
 a {
   b: hsl(0 "foo" 50%);
@@ -102,6 +177,21 @@ Error: $channels: Expected saturation channel to be a number, was "foo".
   '
   input.scss 2:6  root stylesheet
 
+<===> type/saturation/error-libsass
+Error: $channels: Expected saturation channel to be a number, was "foo".
+  ,
+2 |   b: hsl(0 "foo" 50%);
+  |            ^^^^^
+  '
+  input.scss 2:12  hsl()
+  ,
+2 |   b: hsl(0 "foo" 50%);
+  |      ^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:6   root stylesheet
+
+<===>
+================================================================================
 <===> type/lightness/input.scss
 a {
   b: hsl(0 100% "foo");
@@ -115,6 +205,21 @@ Error: $channels: Expected lightness channel to be a number, was "foo".
   '
   input.scss 2:6  root stylesheet
 
+<===> type/lightness/error-libsass
+Error: $channels: Expected lightness channel to be a number, was "foo".
+  ,
+2 |   b: hsl(0 100% "foo");
+  |                 ^^^^^
+  '
+  input.scss 2:17  hsl()
+  ,
+2 |   b: hsl(0 100% "foo");
+  |      ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:6   root stylesheet
+
+<===>
+================================================================================
 <===> quoted_var_slash/input.scss
 a {
   b: hsl(0 100% "var(--foo) / 0.4");
@@ -128,6 +233,21 @@ Error: $channels: Expected lightness channel to be a number, was "var(--foo) / 0
   '
   input.scss 2:6  root stylesheet
 
+<===> quoted_var_slash/error-libsass
+Error: $channels: Expected lightness channel to be a number, was "var(--foo) / 0.4".
+  ,
+2 |   b: hsl(0 100% "var(--foo) / 0.4");
+  |                 ^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:17  hsl()
+  ,
+2 |   b: hsl(0 100% "var(--foo) / 0.4");
+  |      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:6   root stylesheet
+
+<===>
+================================================================================
 <===> slash_list/too_few_elements/input.scss
 @use "sass:list";
 a {b: hsl(list.append((), 0 100% 100%, $separator: slash))}
@@ -194,6 +314,21 @@ Error: $channels: Color component list may not be empty.
   '
   input.scss 2:7  root stylesheet
 
+<===> slash_list/channels/empty/error-libsass
+Error: $channels: Color component list may not be empty.
+  ,
+2 | a {b: hsl(list.slash((), 1))}
+  |                      ^^
+  '
+  input.scss 2:22  hsl()
+  ,
+2 | a {b: hsl(list.slash((), 1))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> slash_list/channels/comma_separated/input.scss
 @use "sass:list";
 a {b: hsl(list.slash((0, 100%, 50%), 1))}
@@ -230,6 +365,21 @@ Error: $channels: The hsl color space has 3 channels but (0 / 1) has 1.
   '
   input.scss 2:7  root stylesheet
 
+<===> slash_list/channels/one_element/error-libsass
+Error: $channels: The hsl color space has 3 channels but (0 / 1) has 1.
+  ,
+2 | a {b: hsl(list.slash(0, 1))}
+  |                      ^
+  '
+  input.scss 2:22  hsl()
+  ,
+2 | a {b: hsl(list.slash(0, 1))}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> slash_list/channels/two_elements/input.scss
 @use "sass:list";
 a {b: hsl(list.slash(0 100%, 1))}
@@ -242,6 +392,21 @@ Error: $channels: The hsl color space has 3 channels but (0 100% / 1) has 2.
   '
   input.scss 2:7  root stylesheet
 
+<===> slash_list/channels/two_elements/error-libsass
+Error: $channels: The hsl color space has 3 channels but (0 100% / 1) has 2.
+  ,
+2 | a {b: hsl(list.slash(0 100%, 1))}
+  |                      ^^^^^^
+  '
+  input.scss 2:22  hsl()
+  ,
+2 | a {b: hsl(list.slash(0 100%, 1))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> slash_list/channels/four_elements/input.scss
 @use "sass:list";
 a {b: hsl(list.slash(0 100% 50% 0.4, 1))}
@@ -254,3 +419,15 @@ Error: $channels: The hsl color space has 3 channels but (0 100% 50% 0.4 / 1) ha
   '
   input.scss 2:7  root stylesheet
 
+<===> slash_list/channels/four_elements/error-libsass
+Error: $channels: The hsl color space has 3 channels but (0 100% 50% 0.4 / 1) has 4.
+  ,
+2 | a {b: hsl(list.slash(0 100% 50% 0.4, 1))}
+  |                      ^^^^^^^^^^^^^^
+  '
+  input.scss 2:22  hsl()
+  ,
+2 | a {b: hsl(list.slash(0 100% 50% 0.4, 1))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
