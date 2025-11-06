@@ -331,6 +331,21 @@ Error: Declarations may only be used within style rules.
   _upstream.scss 1:12  a()
   input.scss 2:1       root stylesheet
 
+<===> top_level_include_declaration/upstream_mixin/error-libsass
+Error: Declarations may only be used within style rules.
+  ,
+1 | @mixin a { b: c }
+  |            ^^^^
+  '
+  _upstream.scss 1:12  a()
+  ,
+2 | @include upstream.a;
+  | ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1       root stylesheet
+
+<===>
+================================================================================
 <===> top_level_include_declaration/input_mixin/input.scss
 @use 'upstream';
 @mixin a { b: c }
@@ -348,3 +363,15 @@ Error: Declarations may only be used within style rules.
   input.scss 2:12  a()
   input.scss 3:1   root stylesheet
 
+<===> top_level_include_declaration/input_mixin/error-libsass
+Error: Declarations may only be used within style rules.
+  ,
+2 | @mixin a { b: c }
+  |            ^^^^
+  '
+  input.scss 2:12  a()
+  ,
+3 | @include a;
+  | ^^^^^^^^^^
+  '
+  input.scss 3:1   root stylesheet

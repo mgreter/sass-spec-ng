@@ -276,6 +276,15 @@ Error: expected "]".
   '
   input.scss 2:6  root stylesheet
 
+<===> error/modifier/unicode/error-libsass
+Error: expected "]".
+  ,
+2 | [a=b ?] {c: d}
+  |      ^
+  '
+  input.scss 2:6  root stylesheet
+<===>
+================================================================================
 <===> error/indented/unclosed_with_escape/input.sass
 // Regression test for sass/dart-sass#2874. It's important that this not have a
 // trailing newline.

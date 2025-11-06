@@ -80,6 +80,16 @@ Error: expected ":".
   '
   input.sass 2:6  root stylesheet
 
+<===> error/supports/condition_function/before_paren/sass/error-libsass
+Error: expected ":".
+  ,
+2 |   (b))
+  |      ^
+  '
+  input.sass 2:6  root stylesheet
+
+<===>
+================================================================================
 <===> error/media/before/sass/input.sass
 @import url("a.css") 
   print

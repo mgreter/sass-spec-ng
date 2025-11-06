@@ -335,6 +335,20 @@ Error: Expected expression.
 
 
 
+<===> multi_configuration/use_and_load/load_first/error-libsass
+Error: Expected expression.
+  ,
+2 | $_: @include meta.load-css("other", $with: (a: b));
+  |     ^
+  '
+  _loads.scss 2:5  @use
+  ,
+3 | @use "loads";
+  | ^^^^^^^^^^^^
+  '
+  input.scss 3:1   root stylesheet
+<===>
+================================================================================
 <===> multi_configuration/use_and_load/unconfigured_first/input.scss
 @use "sass:meta";
 @use "other";
