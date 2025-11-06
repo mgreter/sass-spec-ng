@@ -144,6 +144,16 @@ Error: Missing argument.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/too_few_args/error-libsass
+Error: Missing argument $number.
+  ,
+1 | a {b: asin()}
+  |       ^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> error/too_many_args/input.scss
 a {b: asin(0, 0)}
 

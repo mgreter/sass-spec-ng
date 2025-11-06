@@ -144,6 +144,21 @@ Error: $channels: Only 2 slash-separated elements allowed, but 3 were passed.
   '
   input.scss 2:7  root stylesheet
 
+<===> list/slash/three/error-libsass
+Error: $channels: Only 2 slash-separated elements allowed, but 3 were passed.
+  ,
+2 | a {b: lch(list.slash(1%, 2, 3deg))}
+  |           ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:11  lch()
+  ,
+2 | a {b: lch(list.slash(1%, 2, 3deg))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> list/slash/one/input.scss
 @use 'sass:list';
 $single-arg-slash-separated: list.append((), 1% 2 3deg, $separator: slash);
@@ -157,6 +172,21 @@ Error: $channels: Only 2 slash-separated elements allowed, but 1 was passed.
   '
   input.scss 3:7  root stylesheet
 
+<===> list/slash/one/error-libsass
+Error: $channels: Only 2 slash-separated elements allowed, but 1 was passed.
+  ,
+2 | $single-arg-slash-separated: list.append((), 1% 2 3deg, $separator: slash);
+  |                                          ^^
+  '
+  input.scss 2:42  lch()
+  ,
+3 | a {b: lch($single-arg-slash-separated)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:7   root stylesheet
+
+<===>
+================================================================================
 <===> list/empty/input.scss
 a {b: lch(())}
 
@@ -218,6 +248,16 @@ Error: Missing argument $channels.
   '
   input.scss 1:7  root stylesheet
 
+<===> too_few_args/error-libsass
+Error: Missing argument $channels.
+  ,
+1 | a {b: lch()}
+  |       ^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> too_many_args/input.scss
 a {b: lch(1%, 2, 3deg, 0.4)}
 
@@ -233,3 +273,10 @@ Error: Only 1 argument allowed, but 4 were passed.
   '
   input.scss 1:7  root stylesheet
 
+<===> too_many_args/error-libsass
+Error: Only 1 argument allowed, but 4 were passed.
+  ,
+1 | a {b: lch(1%, 2, 3deg, 0.4)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet

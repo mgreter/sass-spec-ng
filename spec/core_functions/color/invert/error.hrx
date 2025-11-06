@@ -14,6 +14,16 @@ Error: Missing argument $color.
   '
   input.scss 2:7  root stylesheet
 
+<===> too_few_args/error-libsass
+Error: Missing argument $color.
+  ,
+2 | a {b: color.invert()}
+  |       ^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> too_many_args/input.scss
 @use "sass:color";
 a {b: color.invert(turquoise, 0%, hsl, 1)}
@@ -30,6 +40,16 @@ Error: Only 3 arguments allowed, but 4 were passed.
   '
   input.scss 2:7  root stylesheet
 
+<===> too_many_args/error-libsass
+Error: Only 3 arguments allowed, but 4 were passed.
+  ,
+2 | a {b: color.invert(turquoise, 0%, hsl, 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> global/number_with_weight/input.scss
 a {b: invert(1, 50%)}
 
@@ -313,6 +333,21 @@ Error: $color: To use color.invert() with non-legacy color lab(50% -10 10), you 
   '
   input.scss 2:7  root stylesheet
 
+<===> space/missing/default_weight/error-libsass
+Error: $color: To use color.invert() with non-legacy color lab(50% -10 10), you must provide a $space.
+  ,
+2 | a {b: color.invert(lab(50% -10 10))}
+  |                    ^^^^^^^^^^^^^^^
+  '
+  input.scss 2:20  invert()
+  ,
+2 | a {b: color.invert(lab(50% -10 10))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> space/missing/zero_weight/input.scss
 @use "sass:color";
 a {b: color.invert(lab(50% -10 10), 0%)}
@@ -325,6 +360,21 @@ Error: $color: To use color.invert() with non-legacy color lab(50% -10 10), you 
   '
   input.scss 2:7  root stylesheet
 
+<===> space/missing/zero_weight/error-libsass
+Error: $color: To use color.invert() with non-legacy color lab(50% -10 10), you must provide a $space.
+  ,
+2 | a {b: color.invert(lab(50% -10 10), 0%)}
+  |                    ^^^^^^^^^^^^^^^
+  '
+  input.scss 2:20  invert()
+  ,
+2 | a {b: color.invert(lab(50% -10 10), 0%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> bounds/too_low/input.scss
 @use "sass:color";
 a {b: color.invert(red, -0.001%)}

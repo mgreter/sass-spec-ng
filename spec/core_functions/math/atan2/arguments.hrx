@@ -100,6 +100,16 @@ Error: Missing argument $y.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/zero_args/error-libsass
+Error: Missing argument $y.
+  ,
+2 | a {b: math.atan2()}
+  |       ^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> error/one_arg/input.scss
 @use "sass:math";
 a {b: math.atan2(0)}
@@ -116,6 +126,16 @@ Error: Missing argument $x.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/one_arg/error-libsass
+Error: Missing argument $x.
+  ,
+2 | a {b: math.atan2(0)}
+  |       ^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:math";
 a {b: math.atan2(0, 0, 0)}
@@ -132,3 +152,10 @@ Error: Only 2 arguments allowed, but 3 were passed.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/too_many_args/error-libsass
+Error: Only 2 arguments allowed, but 3 were passed.
+  ,
+2 | a {b: math.atan2(0, 0, 0)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet

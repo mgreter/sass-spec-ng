@@ -140,6 +140,21 @@ Error: $channels: Only 2 slash-separated elements allowed, but 1 was passed.
   '
   input.scss 2:7  root stylesheet
 
+<===> slash_list/too_few_elements/error-libsass
+Error: $channels: Only 2 slash-separated elements allowed, but 1 was passed.
+  ,
+2 | a {b: hsl(list.append((), 0 100% 100%, $separator: slash))}
+  |                       ^^
+  '
+  input.scss 2:23  hsl()
+  ,
+2 | a {b: hsl(list.append((), 0 100% 100%, $separator: slash))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> slash_list/too_many_elements/input.scss
 @use "sass:list";
 a {b: hsl(list.slash(0 100% 100%, 0.4, 1))}
@@ -152,6 +167,21 @@ Error: $channels: Only 2 slash-separated elements allowed, but 3 were passed.
   '
   input.scss 2:7  root stylesheet
 
+<===> slash_list/too_many_elements/error-libsass
+Error: $channels: Only 2 slash-separated elements allowed, but 3 were passed.
+  ,
+2 | a {b: hsl(list.slash(0 100% 100%, 0.4, 1))}
+  |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:11  hsl()
+  ,
+2 | a {b: hsl(list.slash(0 100% 100%, 0.4, 1))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> slash_list/channels/empty/input.scss
 @use "sass:list";
 a {b: hsl(list.slash((), 1))}

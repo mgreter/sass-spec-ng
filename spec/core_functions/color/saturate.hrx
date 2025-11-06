@@ -301,6 +301,16 @@ Error: Missing argument $amount.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/too_few_args/error-libsass
+Error: Missing argument $amount.
+  ,
+1 | a {b: saturate()}
+  |       ^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> error/too_many_args/input.scss
 a {b: saturate(plum, 1%, 2)}
 
@@ -316,6 +326,16 @@ Error: Only 2 arguments allowed, but 3 were passed.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/too_many_args/error-libsass
+Error: Only 2 arguments allowed, but 3 were passed.
+  ,
+1 | a {b: saturate(plum, 1%, 2)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> error/one_arg/type/input.scss
 a {b: saturate(red)}
 
@@ -343,6 +363,16 @@ Error: Missing argument $amount.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/with_module/one_arg/type/error-libsass
+Error: Missing argument $amount.
+  ,
+2 | a {b: color.saturate(var(--c))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> error/two_args/type/color/input.scss
 a {b: saturate(1, 2)}
 

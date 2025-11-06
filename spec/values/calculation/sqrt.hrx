@@ -113,6 +113,16 @@ Error: Missing argument.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/syntax/too_few_args/error-libsass
+Error: Missing argument $number.
+  ,
+1 | a {b: sqrt()}
+  |       ^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> error/syntax/invalid_arg/input.scss
 a {b: sqrt($)}
 

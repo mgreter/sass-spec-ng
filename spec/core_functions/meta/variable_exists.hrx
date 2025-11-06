@@ -311,6 +311,16 @@ Error: Missing argument $name.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/argument/too_few/error-libsass
+Error: Missing argument $name.
+  ,
+2 | a {b: meta.variable-exists()}
+  |       ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> error/argument/too_many/input.scss
 @use "sass:meta";
 a {b: meta.variable-exists(foo, bar)}
@@ -327,6 +337,16 @@ Error: Only 1 argument allowed, but 2 were passed.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/argument/too_many/error-libsass
+Error: Only 1 argument allowed, but 2 were passed.
+  ,
+2 | a {b: meta.variable-exists(foo, bar)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> conflict/input.scss
 @use "sass:meta";
 @use "other1" as *;

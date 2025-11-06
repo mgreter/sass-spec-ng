@@ -14,3 +14,10 @@ Error: Missing argument $url.
   '
   input.scss 2:1  root stylesheet
 
+<===> error-libsass
+Error: Missing argument $url.
+  ,
+2 | @include meta.load-css();
+  | ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet

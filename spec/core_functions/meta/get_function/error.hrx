@@ -54,6 +54,16 @@ Error: Missing argument $name.
   '
   input.scss 1:7  root stylesheet
 
+<===> argument/too_few/error-libsass
+Error: Missing argument $name.
+  ,
+1 | a {b: get-function()}
+  |       ^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> argument/too_many/input.scss
 a {b: get-function(c, true, d, e)}
 
@@ -69,6 +79,16 @@ Error: Only 3 arguments allowed, but 4 were passed.
   '
   input.scss 1:7  root stylesheet
 
+<===> argument/too_many/error-libsass
+Error: Only 3 arguments allowed, but 4 were passed.
+  ,
+1 | a {b: get-function(c, true, d, e)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> non_existent/input.scss
 @use "sass:meta";
 a {b: meta.get-function(does-not-exist)}

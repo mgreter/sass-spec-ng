@@ -13,6 +13,16 @@ Error: Only 4 arguments allowed, but 5 were passed.
   '
   input.scss 1:7  root stylesheet
 
+<===> too_many_args/error-libsass
+Error: Only 4 arguments allowed, but 5 were passed.
+  ,
+1 | a {b: mix(red, blue, 30%, lch, 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> too_few_args/input.scss
 a {b: mix(red)}
 
@@ -28,6 +38,16 @@ Error: Missing argument $color2.
   '
   input.scss 1:7  root stylesheet
 
+<===> too_few_args/error-libsass
+Error: Missing argument $color2.
+  ,
+1 | a {b: mix(red)}
+  |       ^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> null_method/non_legacy/color1/input.scss
 a {b: mix(lch(20% -20 0), red)}
 
@@ -50,6 +70,21 @@ Error: $color1: To use color.mix() with non-legacy color lch(20% 0 0deg), you mu
   '
   input.scss 1:7  root stylesheet
 
+<===> null_method/non_legacy/color1/error-libsass
+Error: $color1: To use color.mix() with non-legacy color lch(20% 0 0deg), you must provide a $method.
+  ,
+1 | a {b: mix(lch(20% -20 0), red)}
+  |           ^^^^^^^^^^^^^^
+  '
+  input.scss 1:11  mix()
+  ,
+1 | a {b: mix(lch(20% -20 0), red)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> null_method/non_legacy/color2/input.scss
 a {b: mix(red, lch(20% -20 0))}
 
@@ -72,6 +107,21 @@ Error: $color2: To use color.mix() with non-legacy color lch(20% 0 0deg), you mu
   '
   input.scss 1:7  root stylesheet
 
+<===> null_method/non_legacy/color2/error-libsass
+Error: $color2: To use color.mix() with non-legacy color lch(20% 0 0deg), you must provide a $method.
+  ,
+1 | a {b: mix(red, lch(20% -20 0))}
+  |                ^^^^^^^^^^^^^^
+  '
+  input.scss 1:16  mix()
+  ,
+1 | a {b: mix(red, lch(20% -20 0))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> color_interpolation_method/input.scss
 a {b: mix(red, blue, $method: brighter)}
 
@@ -127,6 +177,16 @@ Error: Positional arguments must come before keyword arguments.
   '
   input.scss 1:36  root stylesheet
 
+<===> interpolation_list/separator/error-libsass
+Error: Positional arguments must come before keyword arguments.
+  ,
+1 | a {b: mix(red, blue, $method: hsl, longer hue)}
+  |                                    ^
+  '
+  input.scss 1:36  root stylesheet
+
+<===>
+================================================================================
 <===> interpolation_list/slash/input.scss
 a {b: mix(red, blue, $method: hsl/longer/hue)}
 

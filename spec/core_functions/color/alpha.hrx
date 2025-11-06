@@ -306,6 +306,16 @@ Error: () isn't a valid CSS value.
 
 
 
+<===> error/too_few_args/error-libsass
+Error: Missing argument $color.
+  ,
+2 | a {b: color.alpha()}
+  |       ^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> error/too_many_args/input.scss
 a {b: alpha(red, green)}
 
@@ -317,6 +327,21 @@ Error: Only 1 argument allowed, but 2 were passed.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/too_many_args/error-libsass
+Error: Only 1 argument allowed, but 2 were passed.
+  ,
+1 | a {b: alpha(red, green)}
+  |       ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  alpha()
+  ,
+1 | a {b: alpha(red, green)}
+  |       ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> error/type/input.scss
 @use "sass:color";
 a {b: color.alpha(1)}

@@ -126,6 +126,16 @@ Error: Missing argument $color.
   '
   input.scss 2:7  root stylesheet
 
+<===> too_few_args/error-libsass
+Error: Missing argument $color.
+  ,
+2 | a {b: color.to-gamut()}
+  |       ^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> too_many_args/input.scss
 @use "sass:color";
 a {b: color.to-gamut(red, rgb, clip, c)}
@@ -142,3 +152,10 @@ Error: Only 3 arguments allowed, but 4 were passed.
   '
   input.scss 2:7  root stylesheet
 
+<===> too_many_args/error-libsass
+Error: Only 3 arguments allowed, but 4 were passed.
+  ,
+2 | a {b: color.to-gamut(red, rgb, clip, c)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
