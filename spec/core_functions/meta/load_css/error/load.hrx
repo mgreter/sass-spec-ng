@@ -35,6 +35,20 @@ Error: Module loop: input.scss is already being loaded.
   _other.scss 2:1  load-css()
   input.scss 2:1   root stylesheet
 
+<===> loop/error-libsass
+Error: Module loop: input.scss is already being loaded.
+  ,
+2 | @include meta.load-css("input");
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _other.scss 2:1  load-css()
+  ,
+2 | @include meta.load-css("other");
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1   root stylesheet
+<===>
+================================================================================
 <===> top_level_include_declaration/input.scss
 @use "sass:meta";
 @include meta.load-css("upstream");

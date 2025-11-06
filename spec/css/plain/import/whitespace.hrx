@@ -30,6 +30,15 @@ Error: This file is already being loaded.
 
 
 
+<===> error/after_import/sass/error-libsass
+Error: This file is already being loaded.
+  ,
+1 | @import
+  |        ^
+  '
+  input.sass 1:8  root stylesheet
+<===>
+================================================================================
 <===> error/after_import_indented/sass/input.sass
 @import 
   "a"

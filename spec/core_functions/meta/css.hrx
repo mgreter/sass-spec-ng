@@ -141,6 +141,20 @@ Error: $module: 1 is neither a string nor a module reference.
 
 
 
+<===> error/argument/type/error-libsass
+Error: $module: 1 is neither a string nor a module reference.
+  ,
+2 | @include meta.css(1);
+  |                   ^
+  '
+  input.scss 2:19  css()
+  ,
+2 | @include meta.css(1);
+  | ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1   root stylesheet
+<===>
+================================================================================
 <===> error/argument/too_few/input.scss
 @use "sass:meta";
 @include meta.css();

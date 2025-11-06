@@ -45,6 +45,20 @@ Error: Module loop: this module is already being loaded.
   other.scss 1:1  @forward
   input.scss 1:1  root stylesheet
 
+<===> loop/forward_to_forward/error-libsass
+Error: Module loop: this module is already being loaded.
+  ,
+1 | @forward "input";
+  | ^^^^^^^^^^^^^^^^
+  '
+  other.scss 1:1  @forward
+  ,
+1 | @forward "other";
+  | ^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+<===>
+================================================================================
 <===> loop/forward_to_use/input.scss
 @forward "other";
 
@@ -60,6 +74,20 @@ Error: Module loop: this module is already being loaded.
   other.scss 1:1  @forward
   input.scss 1:1  root stylesheet
 
+<===> loop/forward_to_use/error-libsass
+Error: Module loop: this module is already being loaded.
+  ,
+1 | @use "input";
+  | ^^^^^^^^^^^^
+  '
+  other.scss 1:1  @forward
+  ,
+1 | @forward "other";
+  | ^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+<===>
+================================================================================
 <===> loop/forward_to_import/input.scss
 @forward "other";
 
@@ -86,3 +114,15 @@ Error: This file is already being loaded.
   other.scss 1:9  @forward
   input.scss 1:1  root stylesheet
 
+<===> loop/forward_to_import/error-libsass
+Error: This file is already being loaded.
+  ,
+1 | @import "input";
+  |         ^^^^^^^
+  '
+  other.scss 1:9  @forward
+  ,
+1 | @forward "other";
+  | ^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet

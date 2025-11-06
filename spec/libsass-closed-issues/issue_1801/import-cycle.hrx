@@ -54,3 +54,20 @@ Error: This file is already being loaded.
   _alpha.scss 1:9  @import
   input.scss 1:9   root stylesheet
 
+<===> error-libsass
+Error: This file is already being loaded.
+  ,
+1 | @import 'alpha';
+  |         ^^^^^^^
+  '
+  _beta.scss 1:9   @import
+  ,
+1 | @import 'beta';
+  |         ^^^^^^
+  '
+  _alpha.scss 1:9  @import
+  ,
+1 | @import 'alpha';
+  |         ^^^^^^^
+  '
+  input.scss 1:9   root stylesheet
