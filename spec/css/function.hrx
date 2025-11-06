@@ -235,6 +235,17 @@ Error: Nothing may be indented beneath a @function result.
 
 
 
+<===> error/lowercase/result/nested/error-libsass
+Error: Nothing may be indented beneath a @function result.
+  ,
+2 |     result:
+  | /-----------^
+3 | |     b: c
+  | \----^
+  '
+  input.sass 2:10  root stylesheet
+<===>
+================================================================================
 <===> error/uppercase/result/nested/input.sass
 @FUNCTION --a()
   result:
@@ -250,6 +261,17 @@ Error: Nothing may be indented beneath a @function result.
 
 
 
+<===> error/uppercase/result/nested/error-libsass
+Error: Nothing may be indented beneath a @function result.
+  ,
+2 |     result:
+  | /-----------^
+3 | |     b: c
+  | \----^
+  '
+  input.sass 2:10  root stylesheet
+<===>
+================================================================================
 <===> error/interpolated/result/characters/input.scss
 @#{function} --a() {
   result: {}#&%^*;
@@ -280,6 +302,17 @@ Error: Nothing may be indented beneath a @function result.
 
 
 
+<===> error/result/uppercase/nested/error-libsass
+Error: Nothing may be indented beneath a @function result.
+  ,
+2 |     RESULT:
+  | /-----------^
+3 | |     b: c
+  | \----^
+  '
+  input.sass 2:10  root stylesheet
+<===>
+================================================================================
 <===> error/result/interpolated/characters/input.scss
 @function --a() {
   #{result}: {}#&%^*;

@@ -60,6 +60,18 @@ Error: Nothing may be indented beneath a variable declaration.
 
 
 
+<===> error/binary/before_indent/error-libsass
+Error: Nothing may be indented beneath a variable declaration.
+  ,
+1 |   $a: b
+  | /-------^
+2 | |   + c
+  | \--^
+  '
+  input.sass 1:6  root stylesheet
+
+<===>
+================================================================================
 <===> error/unary/before/input.sass
 $a:
 not c

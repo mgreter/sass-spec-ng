@@ -147,3 +147,12 @@ Error: Nothing may be indented beneath a @extend rule.
   '
   input.sass 6:5  root stylesheet
 
+<===> error/after_arg_indented/sass/error-libsass
+Error: Nothing may be indented beneath a @extend rule.
+  ,
+5 |       a
+  | /-------^
+6 | |     b
+  | \----^
+  '
+  input.sass 5:6  root stylesheet
