@@ -44,6 +44,18 @@ Error: Nothing may be indented beneath a @import rule.
 
 
 
+<===> error/after_import_indented/sass/error-libsass
+Error: Nothing may be indented beneath a @import rule.
+  ,
+1 |   @import
+  | /---------^
+2 | |   "a"
+  | \--^
+  '
+  input.sass 1:8  root stylesheet
+
+<===>
+================================================================================
 <===> error/after_identifier/sass/input.sass
 @import "a"
   b
@@ -56,6 +68,18 @@ Error: Nothing may be indented beneath a @import rule.
   '
   input.sass 2:3  root stylesheet
 
+<===> error/after_identifier/sass/error-libsass
+Error: Nothing may be indented beneath a @import rule.
+  ,
+1 |   @import "a"
+  | /-------------^
+2 | |   b
+  | \--^
+  '
+  input.sass 1:12  root stylesheet
+
+<===>
+================================================================================
 <===> error/supports/declaration/followed_by_import_arg/after_comma/sass/input.sass
 @import "a" supports(b: c),
   "d.css"
@@ -68,6 +92,18 @@ Error: Nothing may be indented beneath a @import rule.
   '
   input.sass 2:3  root stylesheet
 
+<===> error/supports/declaration/followed_by_import_arg/after_comma/sass/error-libsass
+Error: Nothing may be indented beneath a @import rule.
+  ,
+1 |   @import "a" supports(b: c),
+  | /-----------------------------^
+2 | |   "d.css"
+  | \--^
+  '
+  input.sass 1:28  root stylesheet
+
+<===>
+================================================================================
 <===> error/supports/condition_function/before_paren/sass/input.sass
 @import "a.css" supports(a
   (b))
@@ -104,6 +140,18 @@ Error: Nothing may be indented beneath a @import rule.
 
 
 
+<===> error/media/before/sass/error-libsass
+Error: Nothing may be indented beneath a @import rule.
+  ,
+1 |   @import url("a.css")
+  | /----------------------^
+2 | |   print
+  | \--^
+  '
+  input.sass 1:21  root stylesheet
+
+<===>
+================================================================================
 <===> supports/declaration/prop/after_open/scss/input.scss
 @import "a.css" supports(
   a: b)
