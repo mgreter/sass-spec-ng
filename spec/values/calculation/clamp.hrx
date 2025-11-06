@@ -102,6 +102,25 @@ Error: 1s and 2px are incompatible.
   '
   input.scss 1:13  root stylesheet
 
+<===> error/known_incompatible/first/error-libsass
+Error: 1s and 2px are incompatible.
+  ,
+1 | a {b: clamp(1s, 2px, 3px)}
+  |                 ^^^
+  '
+  input.scss 1:17  clamp()
+  ,
+1 | a {b: clamp(1s, 2px, 3px)}
+  |             ^^
+  '
+  input.scss 1:13  clamp()
+  ,
+1 | a {b: clamp(1s, 2px, 3px)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+<===>
+================================================================================
 <===> error/known_incompatible/second/input.scss
 a {b: clamp(1px, 2s, 3px)}
 
@@ -114,6 +133,25 @@ Error: 1px and 2s are incompatible.
   '
   input.scss 1:13  root stylesheet
 
+<===> error/known_incompatible/second/error-libsass
+Error: 1px and 2s are incompatible.
+  ,
+1 | a {b: clamp(1px, 2s, 3px)}
+  |                  ^^
+  '
+  input.scss 1:18  clamp()
+  ,
+1 | a {b: clamp(1px, 2s, 3px)}
+  |             ^^^
+  '
+  input.scss 1:13  clamp()
+  ,
+1 | a {b: clamp(1px, 2s, 3px)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+<===>
+================================================================================
 <===> error/known_incompatible/third/input.scss
 a {b: clamp(1px, 2px, 3s)}
 
@@ -126,6 +164,25 @@ Error: 1px and 3s are incompatible.
   '
   input.scss 1:13  root stylesheet
 
+<===> error/known_incompatible/third/error-libsass
+Error: 1px and 3s are incompatible.
+  ,
+1 | a {b: clamp(1px, 2px, 3s)}
+  |                       ^^
+  '
+  input.scss 1:23  clamp()
+  ,
+1 | a {b: clamp(1px, 2px, 3s)}
+  |             ^^^
+  '
+  input.scss 1:13  clamp()
+  ,
+1 | a {b: clamp(1px, 2px, 3s)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+<===>
+================================================================================
 <===> error/complex_unit/input.scss
 a {b: clamp(1px*1px, 2%*2%, 3px*3px)}
 
@@ -137,6 +194,21 @@ Error: Number calc(1px * 1px) isn't compatible with CSS calculations.
   '
   input.scss 1:13  root stylesheet
 
+<===> error/complex_unit/error-libsass
+Error: Number calc(1px * 1px) isn't compatible with CSS calculations.
+  ,
+1 | a {b: clamp(1px*1px, 2%*2%, 3px*3px)}
+  |             ^^^^^^^
+  '
+  input.scss 1:13  clamp()
+  ,
+1 | a {b: clamp(1px*1px, 2%*2%, 3px*3px)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> simplified/lower_bound/far_below/input.scss
 a {b: clamp(1px, 0px, 3px)}
 

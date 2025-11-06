@@ -125,6 +125,36 @@ Error: 1px and 1em have incompatible units.
   _midstream.scss 1:31  @use
   input.scss 1:1        root stylesheet
 
+<===> invalid_expression/error/error-libsass
+Error: 1px and 1em have incompatible units.
+  ,
+1 | @forward "upstream" with ($a: 1px + 1em);
+  |                                     ^^^
+  '
+  _midstream.scss 1:37  @forward
+  ,
+1 | @forward "upstream" with ($a: 1px + 1em);
+  |                               ^^^
+  '
+  _midstream.scss 1:31  @forward
+  ,
+1 | @forward "upstream" with ($a: 1px + 1em);
+  |                               ^^^^^^^^^
+  '
+  _midstream.scss 1:31  @forward
+  ,
+1 | @forward "upstream" with ($a: 1px + 1em);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _midstream.scss 1:1   @use
+  ,
+1 | @use "midstream";
+  | ^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1        root stylesheet
+
+<===>
+================================================================================
 <===> invalid_expression/variable_defined_later/input.scss
 @use "midstream";
 

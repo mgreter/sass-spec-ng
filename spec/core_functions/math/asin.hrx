@@ -132,6 +132,21 @@ Error: $number: Expected 1px to have no units.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/units/error-libsass
+Error: $number: Expected 1px to have no units.
+  ,
+2 | a {b: math.asin(1px)}
+  |                 ^^^
+  '
+  input.scss 2:17  asin()
+  ,
+2 | a {b: math.asin(1px)}
+  |       ^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/zero_args/input.scss
 @use "sass:math";
 a {b: math.asin()}
