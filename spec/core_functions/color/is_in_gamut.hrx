@@ -353,6 +353,21 @@ Error: $space: Unknown color space "c".
   '
   input.scss 2:7  root stylesheet
 
+<===> error/space_unknown/error-libsass
+Error: $space: Unknown color space "c".
+  ,
+2 | a {b: color.is-in-gamut(rgb(0 255 0), c)}
+  |                                       ^
+  '
+  input.scss 2:39  is-in-gamut()
+  ,
+2 | a {b: color.is-in-gamut(rgb(0 255 0), c)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/invalid_character_start/input.scss
 @use "sass:color";
 a {b: color.is-in-gamut(rgb(0 255 0), .hsl)}

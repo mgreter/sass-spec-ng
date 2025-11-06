@@ -50,3 +50,15 @@ Error: $alpha: Expected 0.5px to have unit "%" or no units.
   '
   input.scss 2:6  root stylesheet
 
+<===> alpha/unit/error-libsass
+Error: $alpha: Expected 0.5px to have unit "%" or no units.
+  ,
+2 |   b: hsl(0, 0%, 0%, 0.5px);
+  |                     ^^^^^
+  '
+  input.scss 2:21  hsl()
+  ,
+2 |   b: hsl(0, 0%, 0%, 0.5px);
+  |      ^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:6   root stylesheet

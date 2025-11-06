@@ -28,6 +28,16 @@ More info: https://sass-lang.com/documentation/functions/color#adjust-hue
   '
   input.scss 2:7  root stylesheet
 
+<===> adjust_hue/error-libsass
+Error: The function adjust-hue() isn't in the sass:color module.
+  ,
+2 | a {b: color.adjust-hue(#abcdef, 10)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> lighten/input.scss
 @use "sass:color";
 a {b: color.lighten(#abcdef, 10%)}
@@ -44,6 +54,16 @@ More info: https://sass-lang.com/documentation/functions/color#lighten
   '
   input.scss 2:7  root stylesheet
 
+<===> lighten/error-libsass
+Error: The function lighten() isn't in the sass:color module.
+  ,
+2 | a {b: color.lighten(#abcdef, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> darken/input.scss
 @use "sass:color";
 a {b: color.darken(#abcdef, 10%)}
@@ -60,6 +80,16 @@ More info: https://sass-lang.com/documentation/functions/color#darken
   '
   input.scss 2:7  root stylesheet
 
+<===> darken/error-libsass
+Error: The function darken() isn't in the sass:color module.
+  ,
+2 | a {b: color.darken(#abcdef, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> saturate/input.scss
 @use "sass:color";
 a {b: color.saturate(#abcdef, 10%)}
@@ -76,6 +106,16 @@ More info: https://sass-lang.com/documentation/functions/color#saturate
   '
   input.scss 2:7  root stylesheet
 
+<===> saturate/error-libsass
+Error: The function saturate() isn't in the sass:color module.
+  ,
+2 | a {b: color.saturate(#abcdef, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> desaturate/input.scss
 @use "sass:color";
 a {b: color.desaturate(#abcdef, 10%)}
@@ -92,6 +132,16 @@ More info: https://sass-lang.com/documentation/functions/color#desaturate
   '
   input.scss 2:7  root stylesheet
 
+<===> desaturate/error-libsass
+Error: The function desaturate() isn't in the sass:color module.
+  ,
+2 | a {b: color.desaturate(#abcdef, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> opacify/input.scss
 @use "sass:color";
 a {b: color.opacify(#abcdef, 0.5)}

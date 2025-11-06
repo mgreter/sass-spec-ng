@@ -20,6 +20,21 @@ Error: $amount: Expected -0.001 to be within 0 and 100.
   '
   input.scss 1:7  root stylesheet
 
+<===> too_low/lighten/error-libsass
+Error: $amount: Expected -0.001 to be within 0 and 100.
+  ,
+1 | a {b: lighten(red, -0.001)}
+  |                    ^^^^^^
+  '
+  input.scss 1:20  lighten()
+  ,
+1 | a {b: lighten(red, -0.001)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> too_low/darken/input.scss
 a {b: darken(red, -0.001)}
 
@@ -42,6 +57,21 @@ Error: $amount: Expected -0.001 to be within 0 and 100.
   '
   input.scss 1:7  root stylesheet
 
+<===> too_low/darken/error-libsass
+Error: $amount: Expected -0.001 to be within 0 and 100.
+  ,
+1 | a {b: darken(red, -0.001)}
+  |                   ^^^^^^
+  '
+  input.scss 1:19  darken()
+  ,
+1 | a {b: darken(red, -0.001)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> too_low/saturate/input.scss
 a {b: saturate(red, -0.001)}
 
@@ -64,6 +94,21 @@ Error: $amount: Expected -0.001 to be within 0 and 100.
   '
   input.scss 1:7  root stylesheet
 
+<===> too_low/saturate/error-libsass
+Error: $amount: Expected -0.001 to be within 0 and 100.
+  ,
+1 | a {b: saturate(red, -0.001)}
+  |                     ^^^^^^
+  '
+  input.scss 1:21  saturate()
+  ,
+1 | a {b: saturate(red, -0.001)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> too_low/desaturate/input.scss
 a {b: desaturate(red, -0.001)}
 
@@ -86,6 +131,21 @@ Error: $amount: Expected -0.001 to be within 0 and 100.
   '
   input.scss 1:7  root stylesheet
 
+<===> too_low/desaturate/error-libsass
+Error: $amount: Expected -0.001 to be within 0 and 100.
+  ,
+1 | a {b: desaturate(red, -0.001)}
+  |                       ^^^^^^
+  '
+  input.scss 1:23  desaturate()
+  ,
+1 | a {b: desaturate(red, -0.001)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> too_low/fade_in/input.scss
 a {b: fade-in(red, -0.001)}
 
@@ -108,6 +168,21 @@ Error: $amount: Expected -0.001 to be within 0 and 1.
   '
   input.scss 1:7  root stylesheet
 
+<===> too_low/fade_in/error-libsass
+Error: $amount: Expected -0.001 to be within 0 and 1.
+  ,
+1 | a {b: fade-in(red, -0.001)}
+  |                    ^^^^^^
+  '
+  input.scss 1:20  fade-in()
+  ,
+1 | a {b: fade-in(red, -0.001)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> too_low/fade_out/input.scss
 a {b: fade-out(red, -0.001)}
 
@@ -130,3 +205,15 @@ Error: $amount: Expected -0.001 to be within 0 and 1.
   '
   input.scss 1:7  root stylesheet
 
+<===> too_low/fade_out/error-libsass
+Error: $amount: Expected -0.001 to be within 0 and 1.
+  ,
+1 | a {b: fade-out(red, -0.001)}
+  |                     ^^^^^^
+  '
+  input.scss 1:21  fade-out()
+  ,
+1 | a {b: fade-out(red, -0.001)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet

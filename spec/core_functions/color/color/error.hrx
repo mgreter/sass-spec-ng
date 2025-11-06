@@ -9,6 +9,21 @@ Error: $red: Expected 0.1px to have unit "%" or no units.
   '
   input.scss 1:7  root stylesheet
 
+<===> unit/red/error-libsass
+Error: $red: Expected 0.1px to have unit "%" or no units.
+  ,
+1 | a {b: color(srgb 0.1px 0.2 0.3)}
+  |                  ^^^^^
+  '
+  input.scss 1:18  color()
+  ,
+1 | a {b: color(srgb 0.1px 0.2 0.3)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> unit/green/input.scss
 a {b: color(srgb 0.1 0.2px 0.3)}
 
@@ -20,6 +35,21 @@ Error: $green: Expected 0.2px to have unit "%" or no units.
   '
   input.scss 1:7  root stylesheet
 
+<===> unit/green/error-libsass
+Error: $green: Expected 0.2px to have unit "%" or no units.
+  ,
+1 | a {b: color(srgb 0.1 0.2px 0.3)}
+  |                      ^^^^^
+  '
+  input.scss 1:22  color()
+  ,
+1 | a {b: color(srgb 0.1 0.2px 0.3)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> unit/blue/input.scss
 a {b: color(srgb 0.1 0.2 0.3px)}
 
@@ -31,6 +61,21 @@ Error: $blue: Expected 0.3px to have unit "%" or no units.
   '
   input.scss 1:7  root stylesheet
 
+<===> unit/blue/error-libsass
+Error: $blue: Expected 0.3px to have unit "%" or no units.
+  ,
+1 | a {b: color(srgb 0.1 0.2 0.3px)}
+  |                          ^^^^^
+  '
+  input.scss 1:26  color()
+  ,
+1 | a {b: color(srgb 0.1 0.2 0.3px)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> unit/alpha/slash/input.scss
 a {b: color(srgb 0.1 0.2 0.3/0.4px)}
 
@@ -42,6 +87,21 @@ Error: $alpha: Expected 0.4px to have unit "%" or no units.
   '
   input.scss 1:7  root stylesheet
 
+<===> unit/alpha/slash/error-libsass
+Error: $alpha: Expected 0.4px to have unit "%" or no units.
+  ,
+1 | a {b: color(srgb 0.1 0.2 0.3/0.4px)}
+  |                              ^^^^^
+  '
+  input.scss 1:30  color()
+  ,
+1 | a {b: color(srgb 0.1 0.2 0.3/0.4px)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> unit/alpha/slash_list/input.scss
 @use 'sass:list';
 a {b: color(list.slash(srgb 0.1 0.2 0.3, 0.4px))}
@@ -54,6 +114,21 @@ Error: $alpha: Expected 0.4px to have unit "%" or no units.
   '
   input.scss 2:7  root stylesheet
 
+<===> unit/alpha/slash_list/error-libsass
+Error: $alpha: Expected 0.4px to have unit "%" or no units.
+  ,
+2 | a {b: color(list.slash(srgb 0.1 0.2 0.3, 0.4px))}
+  |                                          ^^^^^
+  '
+  input.scss 2:42  color()
+  ,
+2 | a {b: color(list.slash(srgb 0.1 0.2 0.3, 0.4px))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> type/red/input.scss
 a {b: color(srgb c 0.2 0.3)}
 
@@ -65,6 +140,21 @@ Error: $description: Expected red channel to be a number, was c.
   '
   input.scss 1:7  root stylesheet
 
+<===> type/red/error-libsass
+Error: $description: Expected red channel to be a number, was c.
+  ,
+1 | a {b: color(srgb c 0.2 0.3)}
+  |                  ^
+  '
+  input.scss 1:18  color()
+  ,
+1 | a {b: color(srgb c 0.2 0.3)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> type/green/input.scss
 a {b: color(srgb 0.1 c 0.3)}
 
@@ -76,6 +166,21 @@ Error: $description: Expected green channel to be a number, was c.
   '
   input.scss 1:7  root stylesheet
 
+<===> type/green/error-libsass
+Error: $description: Expected green channel to be a number, was c.
+  ,
+1 | a {b: color(srgb 0.1 c 0.3)}
+  |                      ^
+  '
+  input.scss 1:22  color()
+  ,
+1 | a {b: color(srgb 0.1 c 0.3)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> type/blue/input.scss
 a {b: color(srgb 0.1 0.2 c)}
 
@@ -87,6 +192,21 @@ Error: $description: Expected blue channel to be a number, was c.
   '
   input.scss 1:7  root stylesheet
 
+<===> type/blue/error-libsass
+Error: $description: Expected blue channel to be a number, was c.
+  ,
+1 | a {b: color(srgb 0.1 0.2 c)}
+  |                          ^
+  '
+  input.scss 1:26  color()
+  ,
+1 | a {b: color(srgb 0.1 0.2 c)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> type/alpha/slash_list/input.scss
 @use 'sass:list';
 a {b: color(list.slash(srgb 0.1 0.2 0.3, c))}
@@ -187,6 +307,21 @@ Error: $description: Expected red channel to be a number, was (0.1 0.2 0.3).
   '
   input.scss 1:7  root stylesheet
 
+<===> list/after_space/error-libsass
+Error: $description: Expected red channel to be a number, was (0.1 0.2 0.3).
+  ,
+1 | a {b: color(srgb (0.1 0.2 0.3))}
+  |                   ^^^^^^^^^^^
+  '
+  input.scss 1:19  color()
+  ,
+1 | a {b: color(srgb (0.1 0.2 0.3))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> list/too_few_channels/input.scss
 a {b: color(srgb 0.1 0.2)}
 
@@ -198,6 +333,21 @@ Error: $description: The srgb color space has 3 channels but (srgb 0.1 0.2) has 
   '
   input.scss 1:7  root stylesheet
 
+<===> list/too_few_channels/error-libsass
+Error: $description: The srgb color space has 3 channels but (srgb 0.1 0.2) has 2.
+  ,
+1 | a {b: color(srgb 0.1 0.2)}
+  |             ^^^^^^^^^^^^
+  '
+  input.scss 1:13  color()
+  ,
+1 | a {b: color(srgb 0.1 0.2)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> list/too_many_channels/input.scss
 a {b: color(srgb 0.1 0.2 0.3 0.4)}
 
@@ -209,6 +359,21 @@ Error: $description: The srgb color space has 3 channels but (srgb 0.1 0.2 0.3 0
   '
   input.scss 1:7  root stylesheet
 
+<===> list/too_many_channels/error-libsass
+Error: $description: The srgb color space has 3 channels but (srgb 0.1 0.2 0.3 0.4) has 4.
+  ,
+1 | a {b: color(srgb 0.1 0.2 0.3 0.4)}
+  |             ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:13  color()
+  ,
+1 | a {b: color(srgb 0.1 0.2 0.3 0.4)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> too_few_args/no_channels/input.scss
 a {b: color(srgb)}
 
@@ -220,6 +385,21 @@ Error: $description: The srgb color space has 3 channels but srgb has 0.
   '
   input.scss 1:7  root stylesheet
 
+<===> too_few_args/no_channels/error-libsass
+Error: $description: The srgb color space has 3 channels but srgb has 0.
+  ,
+1 | a {b: color(srgb)}
+  |             ^^^^
+  '
+  input.scss 1:13  color()
+  ,
+1 | a {b: color(srgb)}
+  |       ^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> too_few_args/no_space/input.scss
 a {b: color(1 2 3)}
 
@@ -267,6 +447,21 @@ Error: $description: The srgb color space has 3 channels but (srgb 0.1 0.2 0.3 0
   '
   input.scss 1:7  root stylesheet
 
+<===> too_many_args/error-libsass
+Error: $description: The srgb color space has 3 channels but (srgb 0.1 0.2 0.3 0.4) has 4.
+  ,
+1 | a {b: color(srgb 0.1 0.2 0.3 0.4)}
+  |             ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:13  color()
+  ,
+1 | a {b: color(srgb 0.1 0.2 0.3 0.4)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> unknown_space/input.scss
 a {b: color(foo 1 2 3)}
 
@@ -278,6 +473,21 @@ Error: $description: Unknown color space "foo".
   '
   input.scss 1:7  root stylesheet
 
+<===> unknown_space/error-libsass
+Error: $description: Unknown color space "foo".
+  ,
+1 | a {b: color(foo 1 2 3)}
+  |             ^^^
+  '
+  input.scss 1:13  color()
+  ,
+1 | a {b: color(foo 1 2 3)}
+  |       ^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> relative_color/quoted/alpha/input.scss
 a {b: color("from" #aaa srgb r g b / 25%)}
 
@@ -311,6 +521,21 @@ Error: $description: Unknown color space "c".
   '
   input.scss 1:7  root stylesheet
 
+<===> relative_color/wrong_keyword/alpha/error-libsass
+Error: $description: Unknown color space "c".
+  ,
+1 | a {b: color(c #aaa srgb r g b / 25%)}
+  |             ^
+  '
+  input.scss 1:13  color()
+  ,
+1 | a {b: color(c #aaa srgb r g b / 25%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> relative_color/wrong_keyword/no_alpha/input.scss
 a {b: color(c #aaa srgb r g b)}
 
@@ -322,3 +547,15 @@ Error: $description: Unknown color space "c".
   '
   input.scss 1:7  root stylesheet
 
+<===> relative_color/wrong_keyword/no_alpha/error-libsass
+Error: $description: Unknown color space "c".
+  ,
+1 | a {b: color(c #aaa srgb r g b)}
+  |             ^
+  '
+  input.scss 1:13  color()
+  ,
+1 | a {b: color(c #aaa srgb r g b)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet

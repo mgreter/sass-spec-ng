@@ -10,6 +10,21 @@ Error: $red: Expected 1 to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
+<===> none/red/error-libsass
+Error: $red: Expected 1 to have unit "%".
+  ,
+2 | a {b: color.scale(color(display-p3 0.2 0.5 0.7), $red: 1)}
+  |                                                        ^
+  '
+  input.scss 2:56  scale()
+  ,
+2 | a {b: color.scale(color(display-p3 0.2 0.5 0.7), $red: 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> none/green/input.scss
 @use "sass:color";
 a {b: color.scale(color(display-p3 0.2 0.5 0.7), $green: 1)}
@@ -22,6 +37,21 @@ Error: $green: Expected 1 to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
+<===> none/green/error-libsass
+Error: $green: Expected 1 to have unit "%".
+  ,
+2 | a {b: color.scale(color(display-p3 0.2 0.5 0.7), $green: 1)}
+  |                                                          ^
+  '
+  input.scss 2:58  scale()
+  ,
+2 | a {b: color.scale(color(display-p3 0.2 0.5 0.7), $green: 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> none/blue/input.scss
 @use "sass:color";
 a {b: color.scale(color(display-p3 0.2 0.5 0.7), $blue: 1)}
@@ -34,6 +64,21 @@ Error: $blue: Expected 1 to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
+<===> none/blue/error-libsass
+Error: $blue: Expected 1 to have unit "%".
+  ,
+2 | a {b: color.scale(color(display-p3 0.2 0.5 0.7), $blue: 1)}
+  |                                                         ^
+  '
+  input.scss 2:57  scale()
+  ,
+2 | a {b: color.scale(color(display-p3 0.2 0.5 0.7), $blue: 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> wrong/red/input.scss
 @use "sass:color";
 a {b: color.scale(color(display-p3 0.2 0.5 0.7), $red: 1px)}
@@ -46,6 +91,21 @@ Error: $red: Expected 1px to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
+<===> wrong/red/error-libsass
+Error: $red: Expected 1px to have unit "%".
+  ,
+2 | a {b: color.scale(color(display-p3 0.2 0.5 0.7), $red: 1px)}
+  |                                                        ^^^
+  '
+  input.scss 2:56  scale()
+  ,
+2 | a {b: color.scale(color(display-p3 0.2 0.5 0.7), $red: 1px)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> wrong/green/input.scss
 @use "sass:color";
 a {b: color.scale(color(display-p3 0.2 0.5 0.7), $green: 1px)}
@@ -58,6 +118,21 @@ Error: $green: Expected 1px to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
+<===> wrong/green/error-libsass
+Error: $green: Expected 1px to have unit "%".
+  ,
+2 | a {b: color.scale(color(display-p3 0.2 0.5 0.7), $green: 1px)}
+  |                                                          ^^^
+  '
+  input.scss 2:58  scale()
+  ,
+2 | a {b: color.scale(color(display-p3 0.2 0.5 0.7), $green: 1px)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> wrong/blue/input.scss
 @use "sass:color";
 a {b: color.scale(color(display-p3 0.2 0.5 0.7), $blue: 1px)}
@@ -70,3 +145,15 @@ Error: $blue: Expected 1px to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
+<===> wrong/blue/error-libsass
+Error: $blue: Expected 1px to have unit "%".
+  ,
+2 | a {b: color.scale(color(display-p3 0.2 0.5 0.7), $blue: 1px)}
+  |                                                         ^^^
+  '
+  input.scss 2:57  scale()
+  ,
+2 | a {b: color.scale(color(display-p3 0.2 0.5 0.7), $blue: 1px)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet

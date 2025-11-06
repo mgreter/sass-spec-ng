@@ -358,6 +358,21 @@ Error: $amount: Expected -0.001 to be within 0 and 100.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/bounds/too_low/error-libsass
+Error: $amount: Expected -0.001 to be within 0 and 100.
+  ,
+1 | a {b: lighten(red, -0.001)}
+  |                    ^^^^^^
+  '
+  input.scss 1:20  lighten()
+  ,
+1 | a {b: lighten(red, -0.001)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/bounds/too_high/input.scss
 a {b: lighten(red, 100.001)}
 
@@ -380,6 +395,21 @@ Error: $amount: Expected 100.001 to be within 0 and 100.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/bounds/too_high/error-libsass
+Error: $amount: Expected 100.001 to be within 0 and 100.
+  ,
+1 | a {b: lighten(red, 100.001)}
+  |                    ^^^^^^^
+  '
+  input.scss 1:20  lighten()
+  ,
+1 | a {b: lighten(red, 100.001)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/non_legacy/input.scss
 a {b: lighten(color(srgb 0 0 0), 10%)}
 

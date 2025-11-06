@@ -362,6 +362,26 @@ Error: $channels: The rgb color space has 3 channels but 1 has 1.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/invalid_args/error-libsass
+Error: $channels: The rgb color space has 3 channels but 1 has 1.
+  ,
+2 | a {b: meta.call(meta.get-function("rgb"), 1)}
+  |                                           ^
+  '
+  input.scss 2:43  rgb()
+  ,
+2 | a {b: meta.call(meta.get-function("rgb"), 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   call()
+  ,
+2 | a {b: meta.call(meta.get-function("rgb"), 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/if_args/input.scss
 @use "sass:meta";
 // The if() function has a special behavior to avoid evaluating the

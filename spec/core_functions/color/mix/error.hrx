@@ -144,6 +144,21 @@ Error: $method: Unknown color space "brighter".
   '
   input.scss 1:7  root stylesheet
 
+<===> color_interpolation_method/error-libsass
+Error: $method: Unknown color space "brighter".
+  ,
+1 | a {b: mix(red, blue, $method: brighter)}
+  |                               ^^^^^^^^
+  '
+  input.scss 1:31  mix()
+  ,
+1 | a {b: mix(red, blue, $method: brighter)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> interpolation/number/input.scss
 a {b: mix(red, blue, $method: hsl 1)}
 
@@ -209,6 +224,21 @@ Error: $method: Unknown color space "hsl/longer/hue".
   '
   input.scss 1:7  root stylesheet
 
+<===> interpolation_list/slash/error-libsass
+Error: $method: Unknown color space "hsl/longer/hue".
+  ,
+1 | a {b: mix(red, blue, $method: hsl/longer/hue)}
+  |                               ^^^^^^^^^^^^^^
+  '
+  input.scss 1:31  mix()
+  ,
+1 | a {b: mix(red, blue, $method: hsl/longer/hue)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> interpolation_list/quoted/input.scss
 a {b: mix(red, blue, $method: "hsl longer hue")}
 
@@ -355,6 +385,16 @@ Error: $method: Hue interpolation method "HueInterpolationMethod.longer hue" may
 
 
 
+<===> rectangular_space_with_method/error-libsass
+Error: $method: Hue interpolation method "longer hue" may not be set for rectangular color space srgb.
+  ,
+1 | a {b: mix(red, blue, $method: srgb longer hue)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
 <===> missing_hue_string/input.scss
 a {b: mix(red, blue, $method: lch decreasing)}
 
@@ -489,6 +529,21 @@ Error: $weight: Expected -0.001% to be within 0% and 100%.
   '
   input.scss 1:7  root stylesheet
 
+<===> bounds/too_low/error-libsass
+Error: $weight: Expected -0.001% to be within 0% and 100%.
+  ,
+1 | a {b: mix(red, blue, -0.001%)}
+  |                      ^^^^^^^
+  '
+  input.scss 1:22  mix()
+  ,
+1 | a {b: mix(red, blue, -0.001%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> bounds/too_high/input.scss
 a {b: mix(red, blue, 100.001%)}
 
@@ -511,3 +566,15 @@ Error: $weight: Expected 100.001% to be within 0% and 100%.
   '
   input.scss 1:7  root stylesheet
 
+<===> bounds/too_high/error-libsass
+Error: $weight: Expected 100.001% to be within 0% and 100%.
+  ,
+1 | a {b: mix(red, blue, 100.001%)}
+  |                      ^^^^^^^^
+  '
+  input.scss 1:22  mix()
+  ,
+1 | a {b: mix(red, blue, 100.001%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet

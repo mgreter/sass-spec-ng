@@ -98,6 +98,21 @@ Error: $channel: Expected hue to be a quoted string.
   '
   input.scss 2:7  root stylesheet
 
+<===> channel/unquoted/error-libsass
+Error: $channel: Expected hue to be a quoted string.
+  ,
+2 | a {b: color.is-powerless(hsl(0deg 0% 0%), hue)}
+  |                                           ^^^
+  '
+  input.scss 2:43  is-powerless()
+  ,
+2 | a {b: color.is-powerless(hsl(0deg 0% 0%), hue)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> channel/unknown/input.scss
 @use "sass:color";
 a {b: color.is-powerless(black, "c")}
@@ -164,3 +179,15 @@ Error: $space: Unknown color space "c".
   '
   input.scss 2:7  root stylesheet
 
+<===> space/unknown/error-libsass
+Error: $space: Unknown color space "c".
+  ,
+2 | a {b: color.is-powerless(black, "red", $space: c)}
+  |                                                ^
+  '
+  input.scss 2:48  is-powerless()
+  ,
+2 | a {b: color.is-powerless(black, "red", $space: c)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet

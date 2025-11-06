@@ -10,6 +10,21 @@ Error: $x: Expected 0.5px to have unit "%" or no units.
   '
   input.scss 2:7  root stylesheet
 
+<===> red/error-libsass
+Error: $x: Expected 0.5px to have unit "%" or no units.
+  ,
+2 | a {b: color.change(color(xyz 0.2 0.5 0.7), $x: 0.5px)}
+  |                                                ^^^^^
+  '
+  input.scss 2:48  change-color()
+  ,
+2 | a {b: color.change(color(xyz 0.2 0.5 0.7), $x: 0.5px)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> green/input.scss
 @use "sass:color";
 a {b: color.change(color(xyz 0.2 0.5 0.7), $y: 0.5px)}
@@ -22,6 +37,21 @@ Error: $y: Expected 0.5px to have unit "%" or no units.
   '
   input.scss 2:7  root stylesheet
 
+<===> green/error-libsass
+Error: $y: Expected 0.5px to have unit "%" or no units.
+  ,
+2 | a {b: color.change(color(xyz 0.2 0.5 0.7), $y: 0.5px)}
+  |                                                ^^^^^
+  '
+  input.scss 2:48  change-color()
+  ,
+2 | a {b: color.change(color(xyz 0.2 0.5 0.7), $y: 0.5px)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> blue/input.scss
 @use "sass:color";
 a {b: color.change(color(xyz 0.2 0.5 0.7), $z: 0.5px)}
@@ -34,3 +64,15 @@ Error: $z: Expected 0.5px to have unit "%" or no units.
   '
   input.scss 2:7  root stylesheet
 
+<===> blue/error-libsass
+Error: $z: Expected 0.5px to have unit "%" or no units.
+  ,
+2 | a {b: color.change(color(xyz 0.2 0.5 0.7), $z: 0.5px)}
+  |                                                ^^^^^
+  '
+  input.scss 2:48  change-color()
+  ,
+2 | a {b: color.change(color(xyz 0.2 0.5 0.7), $z: 0.5px)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
