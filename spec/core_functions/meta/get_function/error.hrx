@@ -124,6 +124,21 @@ Error: Function not found: d
   '
   input.scss 4:16  root stylesheet
 
+<===> through_forward/show/error-libsass
+Error: Function not found: d
+  ,
+4 |   b: meta.call(meta.get-function(d));
+  |                ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 4:16  call()
+  ,
+4 |   b: meta.call(meta.get-function(d));
+  |      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 4:6   root stylesheet
+
+<===>
+================================================================================
 <===> through_forward/hide/input.scss
 @use "sass:meta";
 @use "midstream" as *;
@@ -145,6 +160,21 @@ Error: Function not found: c
   '
   input.scss 4:16  root stylesheet
 
+<===> through_forward/hide/error-libsass
+Error: Function not found: c
+  ,
+4 |   b: meta.call(meta.get-function(c));
+  |                ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 4:16  call()
+  ,
+4 |   b: meta.call(meta.get-function(c));
+  |      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 4:6   root stylesheet
+
+<===>
+================================================================================
 <===> division/input.scss
 @use "sass:meta";
 a {b: meta.get-function(rgb) / meta.get-function(lighten)}
@@ -157,6 +187,16 @@ Error: get-function("rgb") isn't a valid CSS value.
   '
   input.scss 2:7  root stylesheet
 
+<===> division/error-libsass
+Error: get-function("rgb") isn't a valid CSS value.
+  ,
+2 | a {b: meta.get-function(rgb) / meta.get-function(lighten)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
 <===> function_exists/input.scss
 @use "sass:meta";
 

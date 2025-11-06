@@ -129,6 +129,21 @@ Error: Mixin not found: d
   '
   input.scss 4:23  root stylesheet
 
+<===> through_forward/show/error-libsass
+Error: Mixin not found: d
+  ,
+4 |   @include meta.apply(meta.get-mixin(d));
+  |                       ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 4:23  apply()
+  ,
+4 |   @include meta.apply(meta.get-mixin(d));
+  |   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 4:3   root stylesheet
+
+<===>
+================================================================================
 <===> through_forward/hide/input.scss
 @use "sass:meta";
 @use "midstream" as *;
@@ -150,6 +165,21 @@ Error: Mixin not found: c
   '
   input.scss 4:23  root stylesheet
 
+<===> through_forward/hide/error-libsass
+Error: Mixin not found: c
+  ,
+4 |   @include meta.apply(meta.get-mixin(c));
+  |                       ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 4:23  apply()
+  ,
+4 |   @include meta.apply(meta.get-mixin(c));
+  |   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 4:3   root stylesheet
+
+<===>
+================================================================================
 <===> conflict/input.scss
 @use "sass:meta";
 @use "other1" as *;

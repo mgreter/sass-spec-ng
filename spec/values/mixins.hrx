@@ -12,6 +12,16 @@ Error: get-mixin("a") isn't a valid CSS value.
   '
   input.scss 4:7  root stylesheet
 
+<===> error/addition/error-libsass
+Error: get-mixin("a") isn't a valid CSS value.
+  ,
+4 | a {b: meta.get-mixin(a) + meta.get-mixin(b)}
+  |       ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 4:7  root stylesheet
+
+<===>
+================================================================================
 <===> error/subtraction/input.scss
 @use "sass:meta";
 @mixin a() {}
@@ -26,6 +36,16 @@ Error: get-mixin("a") isn't a valid CSS value.
   '
   input.scss 4:7  root stylesheet
 
+<===> error/subtraction/error-libsass
+Error: get-mixin("a") isn't a valid CSS value.
+  ,
+4 | a {b: meta.get-mixin(a) - meta.get-mixin(b)}
+  |       ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 4:7  root stylesheet
+
+<===>
+================================================================================
 <===> error/multiplication/input.scss
 @use "sass:meta";
 @mixin a() {}
@@ -56,6 +76,16 @@ Error: get-mixin("a") isn't a valid CSS value.
   '
   input.scss 4:7  root stylesheet
 
+<===> error/division/error-libsass
+Error: get-mixin("a") isn't a valid CSS value.
+  ,
+4 | a {b: meta.get-mixin(a) / meta.get-mixin(b)}
+  |       ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 4:7  root stylesheet
+
+<===>
+================================================================================
 <===> error/modulo/input.scss
 @use "sass:meta";
 @mixin a() {}
