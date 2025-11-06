@@ -15,6 +15,25 @@ Error: $selector: Parent selectors aren't allowed here.
   '
   input.scss 2:7  root stylesheet
 
+<===> parent/error-libsass
+Error: $selector: Parent selectors aren't allowed here.
+  ,
+2 | a {b: selector.parse(&)}
+  |                      ^
+  '
+  input.scss 2:22  selector-parse()
+  ,
+2 | a {b: selector.parse("&")}
+  |                      ^^^
+  '
+  input.scss 2:22  selector-parse()
+  ,
+2 | a {b: selector.parse("&")}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+<===>
+================================================================================
 <===> parse/invalid/input.scss
 @use "sass:selector";
 a {b: selector.parse("[c")}
@@ -32,6 +51,25 @@ Error: $selector: expected more input.
   '
   input.scss 2:7  root stylesheet
 
+<===> parse/invalid/error-libsass
+Error: $selector: expected more input.
+  ,
+2 | a {b: selector.parse([c)}
+  |                        ^
+  '
+  input.scss 2:24  selector-parse()
+  ,
+2 | a {b: selector.parse("[c")}
+  |                      ^^^^
+  '
+  input.scss 2:22  selector-parse()
+  ,
+2 | a {b: selector.parse("[c")}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+<===>
+================================================================================
 <===> parse/extra/input.scss
 @use "sass:selector";
 a {b: selector.parse("c {")}
@@ -49,6 +87,25 @@ Error: $selector: expected selector.
   '
   input.scss 2:7  root stylesheet
 
+<===> parse/extra/error-libsass
+Error: $selector: expected selector.
+  ,
+2 | a {b: selector.parse(c {)}
+  |                        ^
+  '
+  input.scss 2:24  selector-parse()
+  ,
+2 | a {b: selector.parse("c {")}
+  |                      ^^^^^
+  '
+  input.scss 2:22  selector-parse()
+  ,
+2 | a {b: selector.parse("c {")}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+<===>
+================================================================================
 <===> too_nested/input.scss
 @use "sass:list";
 @use "sass:selector";
@@ -63,6 +120,22 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 3:7  root stylesheet
 
+<===> too_nested/error-libsass
+Error: $selector: (c,) is not a valid selector: it must be a string,
+a list of strings, or a list of lists of strings.
+  ,
+3 | a {b: selector.parse((list.append((), list.append((), c)),))}
+  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:22  selector-parse()
+  ,
+3 | a {b: selector.parse((list.append((), list.append((), c)),))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:7   root stylesheet
+
+<===>
+================================================================================
 <===> inner_comma/input.scss
 @use "sass:selector";
 a {b: selector.parse(((c,),))}
@@ -76,6 +149,22 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 2:7  root stylesheet
 
+<===> inner_comma/error-libsass
+Error: $selector: ((c,),) is not a valid selector: it must be a string,
+a list of strings, or a list of lists of strings.
+  ,
+2 | a {b: selector.parse(((c,),))}
+  |                      ^^^^^^^
+  '
+  input.scss 2:22  selector-parse()
+  ,
+2 | a {b: selector.parse(((c,),))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> outer_space/input.scss
 @use "sass:list";
 @use "sass:selector";
@@ -90,6 +179,22 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 3:7  root stylesheet
 
+<===> outer_space/error-libsass
+Error: $selector: (c) is not a valid selector: it must be a string,
+a list of strings, or a list of lists of strings.
+  ,
+3 | a {b: selector.parse(list.append((), list.append((), c)))}
+  |                                  ^^
+  '
+  input.scss 3:34  selector-parse()
+  ,
+3 | a {b: selector.parse(list.append((), list.append((), c)))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:7   root stylesheet
+
+<===>
+================================================================================
 <===> slash_list/top_level/input.scss
 @use "sass:selector";
 @use "sass:list";
@@ -104,6 +209,22 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 3:7  root stylesheet
 
+<===> slash_list/top_level/error-libsass
+Error: $selector: (c d / e f) is not a valid selector: it must be a string,
+a list of strings, or a list of lists of strings.
+  ,
+3 | a {b: selector.parse(list.slash(c d, e f))}
+  |                      ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:22  selector-parse()
+  ,
+3 | a {b: selector.parse(list.slash(c d, e f))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:7   root stylesheet
+
+<===>
+================================================================================
 <===> slash_list/in_comma_list/input.scss
 @use "sass:selector";
 @use "sass:list";
@@ -118,6 +239,22 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 3:7  root stylesheet
 
+<===> slash_list/in_comma_list/error-libsass
+Error: $selector: (c / d, e / f) is not a valid selector: it must be a string,
+a list of strings, or a list of lists of strings.
+  ,
+3 | a {b: selector.parse((list.slash(c, d), list.slash(e, f)))}
+  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:22  selector-parse()
+  ,
+3 | a {b: selector.parse((list.slash(c, d), list.slash(e, f)))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:7   root stylesheet
+
+<===>
+================================================================================
 <===> type/input.scss
 @use "sass:selector";
 a {b: selector.parse(1)}
@@ -131,6 +268,22 @@ a list of strings, or a list of lists of strings.
   '
   input.scss 2:7  root stylesheet
 
+<===> type/error-libsass
+Error: $selector: 1 is not a valid selector: it must be a string,
+a list of strings, or a list of lists of strings.
+  ,
+2 | a {b: selector.parse(1)}
+  |                      ^
+  '
+  input.scss 2:22  selector-parse()
+  ,
+2 | a {b: selector.parse(1)}
+  |       ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> wrong_name/input.scss
 @use "sass:selector";
 a {b: selector.selector-parse(".c.d")}
