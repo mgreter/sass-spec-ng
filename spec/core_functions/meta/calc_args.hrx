@@ -218,3 +218,15 @@ Error: $calc: 1 is not a calculation.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/invalid_args/error-libsass
+Error: $calc: 1 is not a calculation.
+  ,
+2 | a {b: meta.calc-args(1)}
+  |                      ^
+  '
+  input.scss 2:22  calc-args()
+  ,
+2 | a {b: meta.calc-args(1)}
+  |       ^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet

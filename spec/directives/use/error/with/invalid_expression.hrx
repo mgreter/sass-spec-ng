@@ -52,6 +52,21 @@ Error: Undefined variable.
   '
   input.scss 1:24  root stylesheet
 
+<===> variable_defined_later/error-libsass
+Error: Undefined variable.
+  ,
+1 | @use "other" with ($a: $b);
+  |                        ^^
+  '
+  input.scss 1:24  @use
+  ,
+1 | @use "other" with ($a: $b);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet
+
+<===>
+================================================================================
 <===> module_loaded_later/input.scss
 @use "configured" with ($a: other.$b);
 @use "other";

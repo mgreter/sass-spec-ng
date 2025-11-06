@@ -32,6 +32,21 @@ Error: $y: "0" is not a number.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/y_type/error-libsass
+Error: $y: "0" is not a number.
+  ,
+2 | a {b: math.atan2("0", 0)}
+  |                  ^^^
+  '
+  input.scss 2:18  atan2()
+  ,
+2 | a {b: math.atan2("0", 0)}
+  |       ^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/x_type/input.scss
 @use "sass:math";
 a {b: math.atan2(0, "0")}
@@ -44,6 +59,21 @@ Error: $x: "0" is not a number.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/x_type/error-libsass
+Error: $x: "0" is not a number.
+  ,
+2 | a {b: math.atan2(0, "0")}
+  |                     ^^^
+  '
+  input.scss 2:21  atan2()
+  ,
+2 | a {b: math.atan2(0, "0")}
+  |       ^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/incompatible_units/input.scss
 @use "sass:math";
 a {b: math.atan2(1px, 1deg)}

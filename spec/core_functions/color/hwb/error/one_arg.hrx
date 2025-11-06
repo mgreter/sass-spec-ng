@@ -37,6 +37,21 @@ Error: $channels: Expected a space- or slash-separated list, was (0, 30%, 40%)
   '
   input.scss 2:7  root stylesheet
 
+<===> list/comma_separated/error-libsass
+Error: $channels: Expected a space- or slash-separated list, was (0, 30%, 40%)
+  ,
+2 | a {b: color.hwb((0, 30%, 40%))}
+  |                 ^^^^^^^^^^^^^
+  '
+  input.scss 2:17  hwb()
+  ,
+2 | a {b: color.hwb((0, 30%, 40%))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> list/bracketed/input.scss
 @use "sass:color";
 a {b: color.hwb([0 30% 40%])}
@@ -49,6 +64,21 @@ Error: $channels: Expected an unbracketed list, was [0 30% 40%]
   '
   input.scss 2:7  root stylesheet
 
+<===> list/bracketed/error-libsass
+Error: $channels: Expected an unbracketed list, was [0 30% 40%]
+  ,
+2 | a {b: color.hwb([0 30% 40%])}
+  |                 ^^^^^^^^^^^
+  '
+  input.scss 2:17  hwb()
+  ,
+2 | a {b: color.hwb([0 30% 40%])}
+  |       ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> list/one_element/input.scss
 @use "sass:color";
 a {b: color.hwb(0)}

@@ -341,6 +341,21 @@ Error: $color: 1 is not a color.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/type/error-libsass
+Error: $color: 1 is not a color.
+  ,
+2 | a {b: color.is-in-gamut(1)}
+  |                         ^
+  '
+  input.scss 2:25  is-in-gamut()
+  ,
+2 | a {b: color.is-in-gamut(1)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/space_unknown/input.scss
 @use "sass:color";
 a {b: color.is-in-gamut(rgb(0 255 0), c)}
@@ -408,3 +423,15 @@ Error: $space: Expected "hsl" to be an unquoted string.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/quoted/error-libsass
+Error: $space: Expected "hsl" to be an unquoted string.
+  ,
+2 | a {b: color.is-in-gamut(rgb(0 255 0), "hsl")}
+  |                                       ^^^^^
+  '
+  input.scss 2:39  is-in-gamut()
+  ,
+2 | a {b: color.is-in-gamut(rgb(0 255 0), "hsl")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet

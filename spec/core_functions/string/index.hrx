@@ -129,6 +129,21 @@ Error: $string: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/type/string/error-libsass
+Error: $string: 1 is not a string.
+  ,
+2 | a {b: string.index(1, "c")}
+  |                    ^
+  '
+  input.scss 2:20  str-index()
+  ,
+2 | a {b: string.index(1, "c")}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/type/substring/input.scss
 @use "sass:string";
 a {b: string.index("c", 1)}
@@ -141,6 +156,21 @@ Error: $substring: 1 is not a string.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/type/substring/error-libsass
+Error: $substring: 1 is not a string.
+  ,
+2 | a {b: string.index("c", 1)}
+  |                         ^
+  '
+  input.scss 2:25  str-index()
+  ,
+2 | a {b: string.index("c", 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/too_few_args/input.scss
 @use "sass:string";
 a {b: string.index("c")}

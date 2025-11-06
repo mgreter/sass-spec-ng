@@ -181,6 +181,21 @@ Error: $method: 1 is not a string.
   '
   input.scss 1:7  root stylesheet
 
+<===> interpolation/number/error-libsass
+Error: $method: 1 is not a string.
+  ,
+1 | a {b: mix(red, blue, $method: hsl 1)}
+  |                                   ^
+  '
+  input.scss 1:35  mix()
+  ,
+1 | a {b: mix(red, blue, $method: hsl 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> interpolation_list/separator/input.scss
 a {b: mix(red, blue, $method: hsl, longer hue)}
 
@@ -261,6 +276,21 @@ Error: $method: Expected "hsl longer hue" to be an unquoted string.
   '
   input.scss 1:7  root stylesheet
 
+<===> interpolation_list/quoted/error-libsass
+Error: $method: Expected "hsl longer hue" to be an unquoted string.
+  ,
+1 | a {b: mix(red, blue, $method: "hsl longer hue")}
+  |                               ^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:31  mix()
+  ,
+1 | a {b: mix(red, blue, $method: "hsl longer hue")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> invalid_method/wrong_hue_keyword/input.scss
 a {b: mix(red, blue, $method: hsl longer shade)}
 
@@ -441,6 +471,21 @@ Error: $method: (decreasing hue) is not a string.
   '
   input.scss 1:7  root stylesheet
 
+<===> parentheses/error-libsass
+Error: $method: (decreasing hue) is not a string.
+  ,
+1 | a {b: mix(red, blue, $method: lch (decreasing hue))}
+  |                                    ^^^^^^^^^^^^^^
+  '
+  input.scss 1:36  mix()
+  ,
+1 | a {b: mix(red, blue, $method: lch (decreasing hue))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> type/color1/input.scss
 a {b: mix(1, blue)}
 
@@ -463,6 +508,21 @@ Error: $color1: 1 is not a color.
   '
   input.scss 1:7  root stylesheet
 
+<===> type/color1/error-libsass
+Error: $color1: 1 is not a color.
+  ,
+1 | a {b: mix(1, blue)}
+  |           ^
+  '
+  input.scss 1:11  mix()
+  ,
+1 | a {b: mix(1, blue)}
+  |       ^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> type/color2/input.scss
 a {b: mix(red, 1)}
 
@@ -485,6 +545,21 @@ Error: $color2: 1 is not a color.
   '
   input.scss 1:7  root stylesheet
 
+<===> type/color2/error-libsass
+Error: $color2: 1 is not a color.
+  ,
+1 | a {b: mix(red, 1)}
+  |                ^
+  '
+  input.scss 1:16  mix()
+  ,
+1 | a {b: mix(red, 1)}
+  |       ^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> type/weight/input.scss
 a {b: mix(red, blue, green)}
 
@@ -507,6 +582,21 @@ Error: $weight: green is not a number.
   '
   input.scss 1:7  root stylesheet
 
+<===> type/weight/error-libsass
+Error: $weight: green is not a number.
+  ,
+1 | a {b: mix(red, blue, green)}
+  |                      ^^^^^
+  '
+  input.scss 1:22  mix()
+  ,
+1 | a {b: mix(red, blue, green)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> bounds/too_low/input.scss
 a {b: mix(red, blue, -0.001%)}
 

@@ -314,6 +314,21 @@ Error: $color: 1 is not a color.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/type/color/error-libsass
+Error: $color: 1 is not a color.
+  ,
+1 | a {b: lighten(1, 2)}
+  |               ^
+  '
+  input.scss 1:15  lighten()
+  ,
+1 | a {b: lighten(1, 2)}
+  |       ^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/type/lightness/input.scss
 a {b: lighten(red, blue)}
 
@@ -336,6 +351,21 @@ Error: $amount: blue is not a number.
   '
   input.scss 1:7  root stylesheet
 
+<===> error/type/lightness/error-libsass
+Error: $amount: blue is not a number.
+  ,
+1 | a {b: lighten(red, blue)}
+  |                    ^^^^
+  '
+  input.scss 1:20  lighten()
+  ,
+1 | a {b: lighten(red, blue)}
+  |       ^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/bounds/too_low/input.scss
 a {b: lighten(red, -0.001)}
 

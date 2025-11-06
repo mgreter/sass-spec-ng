@@ -84,6 +84,21 @@ Error: $map: 1 is not a map.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/type/error-libsass
+Error: $map: 1 is not a map.
+  ,
+2 | a {b: map.values(1)}
+  |                  ^
+  '
+  input.scss 2:18  map-values()
+  ,
+2 | a {b: map.values(1)}
+  |       ^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/too_few_args/input.scss
 @use "sass:map";
 a {b: map.values()}

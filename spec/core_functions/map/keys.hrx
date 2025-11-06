@@ -70,6 +70,21 @@ Error: $map: 1 is not a map.
   '
   input.scss 2:7  root stylesheet
 
+<===> error/type/error-libsass
+Error: $map: 1 is not a map.
+  ,
+2 | a {b: map.keys(1)}
+  |                ^
+  '
+  input.scss 2:16  map-keys()
+  ,
+2 | a {b: map.keys(1)}
+  |       ^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
+<===>
+================================================================================
 <===> error/wrong_name/input.scss
 @use "sass:map";
 a {b: map.map-keys((c: d))}
