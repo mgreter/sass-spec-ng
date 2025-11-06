@@ -250,6 +250,13 @@ Error: This mixin is available from multiple global modules.
     '
   input.scss 5:7  root stylesheet
 
+<===> conflict/error-libsass
+Error: This mixin is available from multiple global modules.
+  ,
+5 | a {b: meta.get-mixin(member)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 5:7  root stylesheet
 <===>
 ================================================================================
 <===> escape/unquoted/non_normalized/input.scss
