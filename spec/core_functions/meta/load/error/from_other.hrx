@@ -14,8 +14,6 @@ Error: Expected expression.
   _other.scss 1:7  load()
   input.scss 2:5   root stylesheet
 
-
-
 <===> syntax/error-libsass
 Error: Expected expression.
   ,

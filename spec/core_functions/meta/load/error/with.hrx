@@ -13,8 +13,6 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:5  root stylesheet
 
-
-
 <===> undefined/error-libsass
 Error: $a was not declared with !default in the @used module.
   ,
@@ -43,8 +41,6 @@ Error: $a was not declared with !default in the @used module.
   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:5  root stylesheet
-
-
 
 <===> not_default/error-libsass
 Error: $a was not declared with !default in the @used module.
@@ -79,8 +75,6 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:5  root stylesheet
 
-
-
 <===> namespace/error-libsass
 Error: $a was not declared with !default in the @used module.
   ,
@@ -109,8 +103,6 @@ Error: $a was not declared with !default in the @used module.
   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:5  root stylesheet
-
-
 
 <===> nested/error-libsass
 Error: $a was not declared with !default in the @used module.
@@ -155,8 +147,6 @@ Error: This variable is available from multiple global modules.
     '
   _midstream.scss 4:1  load()
   input.scss 2:5       root stylesheet
-
-
 
 <===> conflict/error-libsass
 Error: This variable is available from multiple global modules.
@@ -310,8 +300,6 @@ Error: _other.scss was already loaded, so it can't be configured using "with".
   '
   input.scss 3:5  root stylesheet
 
-
-
 <===> multi_configuration/double_load/both_configured/error-libsass
 Error: _other.scss was already loaded, so it can't be configured using "with".
   ,
@@ -338,8 +326,6 @@ Error: _other.scss was already loaded, so it can't be configured using "with".
   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ new load
   '
   input.scss 3:5  root stylesheet
-
-
 
 <===> multi_configuration/double_load/unconfigured_first/error-libsass
 Error: _other.scss was already loaded, so it can't be configured using "with".
@@ -378,8 +364,6 @@ Error: This module was already loaded, so it can't be configured using "with".
   '
   _midstream.scss 1:1  load()
   input.scss 3:5       root stylesheet
-
-
 
 <===> multi_configuration/double_load/through_forward/error-libsass
 Error: This module was already loaded, so it can't be configured using "with".
@@ -434,8 +418,6 @@ Error: Expected expression.
   '
   _loads.scss 2:5  @use
   input.scss 3:1   root stylesheet
-
-
 
 <===> multi_configuration/use_and_load/load_first/error-libsass
 Error: Expected expression.
@@ -511,8 +493,6 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:5  root stylesheet
 
-
-
 <===> through_forward/show/error-libsass
 Error: $a was not declared with !default in the @used module.
   ,
@@ -545,8 +525,6 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:5  root stylesheet
 
-
-
 <===> through_forward/hide/error-libsass
 Error: $a was not declared with !default in the @used module.
   ,
@@ -578,8 +556,6 @@ Error: $a was not declared with !default in the @used module.
   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:5  root stylesheet
-
-
 
 <===> through_forward/as/error-libsass
 Error: $a was not declared with !default in the @used module.
