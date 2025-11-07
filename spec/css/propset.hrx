@@ -119,6 +119,8 @@ Error: Declarations whose names begin with "--" may not be nested.
   '
   input.scss 1:10  root stylesheet
 
+<===>
+================================================================================
 <===> error/custom_property/nested/simple/input.scss
 a { b: { --d: {e: f} } }
 

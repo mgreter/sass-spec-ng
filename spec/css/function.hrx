@@ -233,8 +233,6 @@ Error: Nothing may be indented beneath a @function result.
   '
   input.sass 3:5  root stylesheet
 
-
-
 <===> error/lowercase/result/nested/error-libsass
 Error: Nothing may be indented beneath a @function result.
   ,
@@ -258,8 +256,6 @@ Error: Nothing may be indented beneath a @function result.
   |     ^
   '
   input.sass 3:5  root stylesheet
-
-
 
 <===> error/uppercase/result/nested/error-libsass
 Error: Nothing may be indented beneath a @function result.
@@ -299,8 +295,6 @@ Error: Nothing may be indented beneath a @function result.
   |     ^
   '
   input.sass 3:5  root stylesheet
-
-
 
 <===> error/result/uppercase/nested/error-libsass
 Error: Nothing may be indented beneath a @function result.
