@@ -10,8 +10,6 @@ Error: $red: Expected 0.5px to have unit "%" or no units.
   '
   input.scss 2:7  root stylesheet
 
-
-
 <===> red/error-libsass
 Error: $red: Expected 0.5px to have unit "%" or no units.
   ,
@@ -37,8 +35,6 @@ Error: $green: Expected 0.5px to have unit "%" or no units.
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
-
-
 
 <===> green/error-libsass
 Error: $green: Expected 0.5px to have unit "%" or no units.

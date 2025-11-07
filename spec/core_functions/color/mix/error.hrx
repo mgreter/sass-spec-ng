@@ -413,8 +413,6 @@ Error: $method: Hue interpolation method "HueInterpolationMethod.longer hue" may
   '
   input.scss 1:7  root stylesheet
 
-
-
 <===> rectangular_space_with_method/error-libsass
 Error: $method: Hue interpolation method "longer hue" may not be set for rectangular color space srgb.
   ,
