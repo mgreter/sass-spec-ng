@@ -180,6 +180,8 @@ Error: Module loop: this module is already being loaded.
   '
   input.scss 1:1  root stylesheet
 
+<===>
+================================================================================
 <===> loop/use_to_use/input.scss
 @use "other";
 
