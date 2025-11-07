@@ -86,6 +86,8 @@ Error: $x: 1deg and $y: 1px have incompatible units.
   '
   input.scss 2:7  root stylesheet
 
+<===>
+================================================================================
 <===> error/unitless_y/input.scss
 @use "sass:math";
 a {b: math.atan2(1, 1px)}
