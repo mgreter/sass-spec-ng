@@ -139,8 +139,6 @@ Error: $module: 1 is neither a string nor a module reference.
   '
   input.scss 2:1  root stylesheet
 
-
-
 <===> error/argument/type/error-libsass
 Error: $module: 1 is neither a string nor a module reference.
   ,
@@ -170,8 +168,6 @@ Error: Missing argument $module.
   |        ============ declaration
   '
   input.scss 2:1  root stylesheet
-
-
 
 <===> error/argument/too_few/error-libsass
 Error: Missing argument $module.

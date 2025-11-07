@@ -10,8 +10,6 @@ Error: $name: 12px is not a string.
   '
   input.scss 2:7  root stylesheet
 
-
-
 <===> argument/type/name/error-libsass
 Error: $name: 12px is not a string.
   ,
@@ -37,8 +35,6 @@ Error: $module: 1 is neither a string nor a module reference.
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
-
-
 
 <===> argument/type/module/error-libsass
 Error: $module: 1 is neither a string nor a module reference.
@@ -70,8 +66,6 @@ Error: Missing argument $name.
   '
   input.scss 2:7  root stylesheet
 
-
-
 <===> argument/too_few/error-libsass
 Error: Missing argument $name.
   ,
@@ -96,8 +90,6 @@ Error: Only 2 arguments allowed, but 3 were passed.
   |           ===================================== declaration
   '
   input.scss 2:7  root stylesheet
-
-
 
 <===> argument/too_many/error-libsass
 Error: Only 2 arguments allowed, but 3 were passed.
@@ -133,9 +125,6 @@ Error: This function is available from multiple global modules.
     |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^ function use
     '
   input.scss 5:7  root stylesheet
-
-
-
 
 
 <===> conflict/error-libsass

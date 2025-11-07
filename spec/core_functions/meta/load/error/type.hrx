@@ -10,8 +10,6 @@ Error: $url: 1 is not a string.
   '
   input.scss 2:5  root stylesheet
 
-
-
 <===> url/error-libsass
 Error: $url: 1 is not a string.
   ,
@@ -37,8 +35,6 @@ Error: $with: 1 is not a map.
   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:5  root stylesheet
-
-
 
 <===> with/map/error-libsass
 Error: $with: 1 is not a map.
