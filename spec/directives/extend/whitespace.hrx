@@ -30,7 +30,7 @@ d {
 <===>
 ================================================================================
 <===> before_optional/scss/input.scss
-a {@extend b 
+a {@extend b
   !optional}
 
 <===> before_optional/scss/output.css
@@ -130,6 +130,8 @@ Error: unrecognized syntax
   '
   input.sass 3:3  root stylesheet
 
+<===>
+================================================================================
 <===> error/after_arg_indented/sass/input.sass
 a
   b: c

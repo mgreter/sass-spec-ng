@@ -10,8 +10,6 @@ Error: Duplicate parameter.
   '
   input.scss 1:10  root stylesheet
 
-
-
 <===> duplicate_parameter/non_rest/error-libsass
 Error: Duplicate parameter.
   ,

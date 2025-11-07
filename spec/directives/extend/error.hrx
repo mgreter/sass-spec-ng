@@ -70,8 +70,6 @@ Error: You may not @extend selectors across media queries.
     '
   input.scss 2:6  root stylesheet
 
-
-
 <===> cross_media/before/extend_in_media/error-libsass
 Error: You may not @extend selectors across media queries.
   ,
@@ -110,8 +108,6 @@ Error: You may not @extend selectors across media queries.
     '
   input.scss 2:6  root stylesheet
 
-
-
 <===> cross_media/before/both_in_media/error-libsass
 Error: You may not @extend selectors across media queries.
   ,
@@ -145,8 +141,6 @@ Error: You may not @extend selectors across media queries.
     |      ^^^^^^^^^ extension
     '
   input.scss 4:6  root stylesheet
-
-
 
 <===> cross_media/after/extend_in_media/error-libsass
 Error: You may not @extend selectors across media queries.
@@ -185,8 +179,6 @@ Error: You may not @extend selectors across media queries.
     |      ^^^^^^^^^ extension
     '
   input.scss 6:6  root stylesheet
-
-
 
 <===> cross_media/after/both_in_media/error-libsass
 Error: You may not @extend selectors across media queries.
