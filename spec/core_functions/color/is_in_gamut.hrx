@@ -299,10 +299,6 @@ Error: Missing argument $color.
 
 <===>
 ================================================================================
-<===> error/too_few_args/error 
-
-<===>
-================================================================================
 <===> error/too_many_args/input.scss
 @use "sass:color";
 a {b: color.is-in-gamut(rgb(0 255 0), hwb, c)}

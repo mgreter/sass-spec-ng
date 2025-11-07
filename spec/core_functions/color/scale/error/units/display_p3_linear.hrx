@@ -10,8 +10,6 @@ Error: $red: Expected 1 to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-
-
 <===> none/red/error-libsass
 Error: $red: Expected 1 to have unit "%".
   ,
@@ -37,8 +35,6 @@ Error: $green: Expected 1 to have unit "%".
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
-
-
 
 <===> none/green/error-libsass
 Error: $green: Expected 1 to have unit "%".
@@ -66,8 +62,6 @@ Error: $blue: Expected 1 to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-
-
 <===> none/blue/error-libsass
 Error: $blue: Expected 1 to have unit "%".
   ,
@@ -94,8 +88,6 @@ Error: $red: Expected 1px to have unit "%".
   '
   input.scss 2:7  root stylesheet
 
-
-
 <===> wrong/red/error-libsass
 Error: $red: Expected 1px to have unit "%".
   ,
@@ -121,8 +113,6 @@ Error: $green: Expected 1px to have unit "%".
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
-
-
 
 <===> wrong/green/error-libsass
 Error: $green: Expected 1px to have unit "%".
