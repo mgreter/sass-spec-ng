@@ -14,8 +14,6 @@ Error: Missing argument $\$.
   input.scss 3:7  a()
   input.scss 3:7  root stylesheet
 
-
-
 <===> keyword/escape/rest/unquoted/non_normalized/error-libsass
 Error: Missing argument $\$.
   ,
@@ -40,8 +38,6 @@ Error: Missing argument $b-c.
   '
   input.scss 3:7  a()
   input.scss 3:7  root stylesheet
-
-
 
 <===> keyword/escape/rest/unquoted/dash_insensitive/error-libsass
 Error: Missing argument $b-c.
@@ -68,8 +64,6 @@ Error: Missing argument $\$.
   input.scss 3:7  a()
   input.scss 3:7  root stylesheet
 
-
-
 <===> keyword/escape/rest/unquoted/semantic/error-libsass
 Error: Missing argument $\$.
   ,
@@ -94,8 +88,6 @@ Error: Missing argument $\$.
   input.scss 2:7  a()
   input.scss 2:7  root stylesheet
 
-
-
 <===> keyword/escape/rest/quoted/non_normalized/error-libsass
 Error: Missing argument $\$.
   ,
@@ -119,8 +111,6 @@ Error: Missing argument $b-c.
   '
   input.scss 2:7  a()
   input.scss 2:7  root stylesheet
-
-
 
 <===> keyword/escape/rest/quoted/dash_insensitive/error-libsass
 Error: Missing argument $b-c.
