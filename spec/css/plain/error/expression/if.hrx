@@ -13,8 +13,6 @@ Error: sass() conditions aren't allowed in plain CSS
   plain.css 1:10  @use
   input.scss 1:1  root stylesheet
 
-
-
 <===> sass/direct/error-libsass
 Error: sass() conditions aren't allowed in plain CSS
   ,
@@ -43,8 +41,6 @@ Error: sass() conditions aren't allowed in plain CSS
   '
   plain.css 1:14  @use
   input.scss 1:1  root stylesheet
-
-
 
 <===> sass/not/error-libsass
 Error: sass() conditions aren't allowed in plain CSS
@@ -75,8 +71,6 @@ Error: sass() conditions aren't allowed in plain CSS
   plain.css 1:10  @use
   input.scss 1:1  root stylesheet
 
-
-
 <===> sass/and/error-libsass
 Error: sass() conditions aren't allowed in plain CSS
   ,
@@ -105,8 +99,6 @@ Error: sass() conditions aren't allowed in plain CSS
   '
   plain.css 1:10  @use
   input.scss 1:1  root stylesheet
-
-
 
 <===> sass/or/error-libsass
 Error: sass() conditions aren't allowed in plain CSS
@@ -137,8 +129,6 @@ Error: sass() conditions aren't allowed in plain CSS
   plain.css 1:11  @use
   input.scss 1:1  root stylesheet
 
-
-
 <===> sass/paren/error-libsass
 Error: sass() conditions aren't allowed in plain CSS
   ,
@@ -167,8 +157,6 @@ Error: Interpolation isn't allowed in plain CSS.
   '
   plain.css 1:10  @use
   input.scss 1:1  root stylesheet
-
-
 
 <===> interp/direct/error-libsass
 Error: Interpolation isn't allowed in plain CSS.
@@ -199,8 +187,6 @@ Error: Interpolation isn't allowed in plain CSS.
   plain.css 1:14  @use
   input.scss 1:1  root stylesheet
 
-
-
 <===> interp/not/error-libsass
 Error: Interpolation isn't allowed in plain CSS.
   ,
@@ -230,8 +216,6 @@ Error: Interpolation isn't allowed in plain CSS.
   plain.css 1:10  @use
   input.scss 1:1  root stylesheet
 
-
-
 <===> interp/and/error-libsass
 Error: Interpolation isn't allowed in plain CSS.
   ,
@@ -260,8 +244,6 @@ Error: Interpolation isn't allowed in plain CSS.
   '
   plain.css 1:10  @use
   input.scss 1:1  root stylesheet
-
-
 
 <===> interp/or/error-libsass
 Error: Interpolation isn't allowed in plain CSS.

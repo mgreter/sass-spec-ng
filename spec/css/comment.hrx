@@ -61,7 +61,8 @@ should include their own tests for CR LF newlines.
 <===>
 ================================================================================
 <===> converts_newlines/scss/cr/input.scss
-/* foo * bar */
+/* foo
+ * bar */
 
 <===> converts_newlines/scss/cr/output.css
 /* foo
@@ -80,7 +81,8 @@ should include their own tests for CR LF newlines.
 ================================================================================
 <===> converts_newlines/sass/cr/input.sass
 /*
-  foo  bar
+  foo
+  bar
 
 <===> converts_newlines/sass/cr/output.css
 /* foo
@@ -146,7 +148,7 @@ a {
 ================================================================================
 <===> block/loud/sass/trailing_whitespace/input.sass
 // Regression test for sass/dart-sass#2381
-/* */ 
+/* */
 
 <===> block/loud/sass/trailing_whitespace/output.css
 /* */
@@ -171,6 +173,7 @@ a {
 ================================================================================
 <===> block/loud/sass/end_of_file/input.sass
 /* */
+
 <===> block/loud/sass/end_of_file/output.css
 /* */
 
@@ -266,6 +269,11 @@ a {
   b: c;
 }
 
+<===> sourcemap/between_loads/output-libsass.css
+a {
+  b: c;
+}
+
 <===>
 ================================================================================
 <===> sourcemap/sourceurl/input.scss
@@ -345,8 +353,6 @@ Error: Unexpected text after end of comment
   | ===== comment
   '
   input.sass 1:7  root stylesheet
-
-
 
 <===> error/loud/sass/content_after_close/single_line/error-libsass
 Error: Unexpected text after end of comment
