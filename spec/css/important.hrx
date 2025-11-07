@@ -24,6 +24,7 @@ a {
 // Regression test for sass/dart-sass#1049. The lack of a trailing newline is
 // necessary for the regression test.
 a {b: !
+
 <===> error/syntax/eof_after_bang/error
 Error: Expected "important".
   ,
@@ -32,6 +33,8 @@ Error: Expected "important".
   '
   input.scss 3:8  root stylesheet
 
+<===>
+================================================================================
 <===> error/syntax/sass/multiline/after_prop/input.sass
 a
   b: c
