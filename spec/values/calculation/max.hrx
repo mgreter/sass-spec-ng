@@ -15,8 +15,6 @@ Error: Missing argument.
   '
   input.scss 1:7  root stylesheet
 
-
-
 <===> error/syntax/no_args/error-libsass
 Error: max() must have at least one argument.
   ,
@@ -467,7 +465,7 @@ See https://sass-lang.com/d/import
 <===>
 ================================================================================
 <===> math/slash_as_division/input.scss
-b { 
+b {
   a: 2px / max(1.5);
 }
 
