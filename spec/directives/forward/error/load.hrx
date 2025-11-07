@@ -30,6 +30,8 @@ Error: Module loop: this module is already being loaded.
   '
   input.scss 1:1  root stylesheet
 
+<===>
+================================================================================
 <===> loop/forward_to_forward/input.scss
 @forward "other";
 
