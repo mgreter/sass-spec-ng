@@ -14,8 +14,6 @@ Error: $\24 was not declared with !default in the @used module.
   '
   input.scss 2:1  root stylesheet
 
-
-
 <===> non_normalized/error-libsass
 Error: $\24 was not declared with !default in the @used module.
   ,
@@ -45,8 +43,6 @@ Error: $a\5f b was not declared with !default in the @used module.
   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:1  root stylesheet
-
-
 
 <===> dash_insensitive/error-libsass
 Error: $a\5f b was not declared with !default in the @used module.

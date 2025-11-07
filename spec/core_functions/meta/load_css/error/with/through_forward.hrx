@@ -16,8 +16,6 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:1  root stylesheet
 
-
-
 <===> show/error-libsass
 Error: $a was not declared with !default in the @used module.
   ,
@@ -50,8 +48,6 @@ Error: $a was not declared with !default in the @used module.
   '
   input.scss 2:1  root stylesheet
 
-
-
 <===> hide/error-libsass
 Error: $a was not declared with !default in the @used module.
   ,
@@ -83,8 +79,6 @@ Error: $a was not declared with !default in the @used module.
   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:1  root stylesheet
-
-
 
 <===> as/error-libsass
 Error: $a was not declared with !default in the @used module.
