@@ -43,6 +43,8 @@ export class ExecutableCompiler extends Compiler {
         cwd: path,
         encoding: 'utf-8',
         stdio: ['ignore', 'pipe', 'pipe'],
+        // Stress cases can generate output larger than spawnSync's default buffer.
+        maxBuffer: 32 * 1024 * 1024,
       },
     );
     if (error) {
