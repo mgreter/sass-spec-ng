@@ -84,7 +84,7 @@ export default class TestCase {
       if (this.impl === 'dart-sass') {
         cmdArgs.push('--style', outputStyle);
       } else if (this.impl === 'libsass') {
-        cmdArgs.push('-t', outputStyle);
+        cmdArgs.push('--style', outputStyle);
       }
     }
     if (precision) {
