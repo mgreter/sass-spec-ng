@@ -58,7 +58,7 @@ a {
 <===>
 ================================================================================
 <===> unusual_newlines/cr/input.sass
-a  b: c  d: e
+a  b: c  d: e
 <===> unusual_newlines/cr/output.css
 a {
   b: c;
@@ -89,3 +89,11 @@ Error: Inconsistent indentation, expected 4 spaces.
   | ^
   '
   input.sass 3:1  root stylesheet
+
+<===> error/inconsistent/error-libsass
+Error: Inconsistent indentation, expected 4 spaces.
+  ,
+3 |  d: e
+  |  ^
+  '
+  input.sass 3:2  root stylesheet
