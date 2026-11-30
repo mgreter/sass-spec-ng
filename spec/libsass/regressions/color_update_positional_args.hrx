@@ -17,6 +17,13 @@ Error: Only one positional argument is allowed. All other arguments must be pass
 
 <===>
 ================================================================================
+<===> adjust/error-libsass
+Error: Only one positional argument is allowed. All other arguments must be passed by name.
+  ,
+2 | a {b: color.adjust(red, 10, $lightness: 5%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
 <===> change/input.scss
 @use "sass:color";
 a {b: color.change(red, 10, $red: 1)}
@@ -30,6 +37,13 @@ Error: Only one positional argument is allowed. All other arguments must be pass
 
 <===>
 ================================================================================
+<===> change/error-libsass
+Error: Only one positional argument is allowed. All other arguments must be passed by name.
+  ,
+2 | a {b: color.change(red, 10, $red: 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
 <===> scale/input.scss
 @use "sass:color";
 a {b: color.scale(red, 10, $lightness: 5%)}

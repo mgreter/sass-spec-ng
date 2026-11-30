@@ -21,6 +21,11 @@ a {
   b: 4;
 }
 
+<===> forward_prefix/assign/output-libsass.css
+a {
+  b: 4;
+}
+
 <===> forward_prefix/assign/warning
 DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
 
@@ -35,6 +40,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> forward_prefix/assign/warning-libsass
 <===> forward_prefix/config/input.scss
 $p-a: 5;
 @import "pc";
@@ -44,6 +50,11 @@ b {c: $a}
 <===> forward_prefix/config/_pc.scss
 @forward "c" as p-*;
 <===> forward_prefix/config/output.css
+b {
+  c: 5;
+}
+
+<===> forward_prefix/config/output-libsass.css
 b {
   c: 5;
 }
@@ -62,6 +73,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> forward_prefix/config/warning-libsass
 <===> forward_prefix/double/input.scss
 @import "d";
 a {b: $q-p-a; c: q-p-fx()}
@@ -74,6 +86,12 @@ $a: 0 !default;
 @function fx() {@return fx}
 @mixin mx {m: x}
 <===> forward_prefix/double/output.css
+a {
+  b: 0;
+  c: fx;
+}
+
+<===> forward_prefix/double/output-libsass.css
 a {
   b: 0;
   c: fx;
@@ -93,6 +111,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> forward_prefix/double/warning-libsass
 <===> forward_prefix/function/input.scss
 @import "p";
 a {b: p-fx()}
@@ -103,6 +122,11 @@ $a: 0 !default;
 @function fx() {@return fx}
 @mixin mx {m: x}
 <===> forward_prefix/function/output.css
+a {
+  b: fx;
+}
+
+<===> forward_prefix/function/output-libsass.css
 a {
   b: fx;
 }
@@ -121,6 +145,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> forward_prefix/function/warning-libsass
 <===> forward_prefix/hide/input.scss
 @import "h";
 a {b: $p-a; c: p-fx()}
@@ -131,6 +156,12 @@ $a: 0 !default;
 @function fx() {@return fx}
 @mixin mx {m: x}
 <===> forward_prefix/hide/output.css
+a {
+  b: 0;
+  c: p-fx();
+}
+
+<===> forward_prefix/hide/output-libsass.css
 a {
   b: 0;
   c: p-fx();
@@ -150,6 +181,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> forward_prefix/hide/warning-libsass
 <===> forward_prefix/mixin/input.scss
 @import "p";
 a {@include p-mx}
@@ -160,6 +192,11 @@ $a: 0 !default;
 @function fx() {@return fx}
 @mixin mx {m: x}
 <===> forward_prefix/mixin/output.css
+a {
+  m: x;
+}
+
+<===> forward_prefix/mixin/output-libsass.css
 a {
   m: x;
 }
@@ -178,6 +215,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> forward_prefix/mixin/warning-libsass
 <===> forward_prefix/nested/input.scss
 a {@import "p"; b: $p-a}
 <===> forward_prefix/nested/_p.scss
@@ -187,6 +225,11 @@ $a: 0 !default;
 @function fx() {@return fx}
 @mixin mx {m: x}
 <===> forward_prefix/nested/output.css
+a {
+  b: 0;
+}
+
+<===> forward_prefix/nested/output-libsass.css
 a {
   b: 0;
 }
@@ -205,6 +248,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> forward_prefix/nested/warning-libsass
 <===> forward_prefix/variable/input.scss
 @import "p";
 a {b: $p-a}
@@ -215,6 +259,11 @@ $a: 0 !default;
 @function fx() {@return fx}
 @mixin mx {m: x}
 <===> forward_prefix/variable/output.css
+a {
+  b: 0;
+}
+
+<===> forward_prefix/variable/output-libsass.css
 a {
   b: 0;
 }
@@ -233,6 +282,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> forward_prefix/variable/warning-libsass
 <===> forward_prefix/unprefixed/input.scss
 @import "p";
 a {b: $a}
@@ -263,6 +313,13 @@ Error: Undefined variable.
 <===>
 ================================================================================
 
+<===> forward_prefix/unprefixed/error-libsass
+Error: Undefined variable.
+  ,
+2 | a {b: $a}
+  |       ^^
+  '
+  input.scss 2:7  root stylesheet
 <===> use_in_import/alias/input.scss
 @import "v";
 <===> use_in_import/alias/_v.scss
@@ -273,6 +330,12 @@ $a: 0 !default;
 @function fx() {@return fx}
 @mixin mx {m: x}
 <===> use_in_import/alias/output.css
+b {
+  c: 0;
+  m: x;
+}
+
+<===> use_in_import/alias/output-libsass.css
 b {
   c: 0;
   m: x;
@@ -292,6 +355,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> use_in_import/alias/warning-libsass
 <===> use_in_import/members/input.scss
 @import "u";
 a {@include mu; c: fu()}
@@ -305,6 +369,13 @@ $a: 0 !default;
 @function fx() {@return fx}
 @mixin mx {m: x}
 <===> use_in_import/members/output.css
+a {
+  m: 0;
+  m: x;
+  c: 0;
+}
+
+<===> use_in_import/members/output-libsass.css
 a {
   m: 0;
   m: x;
@@ -325,6 +396,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> use_in_import/members/warning-libsass
 <===> use_in_import/nested/input.scss
 a {@import "v"}
 <===> use_in_import/nested/_v.scss
@@ -335,6 +407,11 @@ $a: 0 !default;
 @function fx() {@return fx}
 @mixin mx {m: x}
 <===> use_in_import/nested/output.css
+a b {
+  c: 0;
+}
+
+<===> use_in_import/nested/output-libsass.css
 a b {
   c: 0;
 }
@@ -353,6 +430,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> use_in_import/nested/warning-libsass
 <===> use_in_import/twice/input.scss
 @import "u";
 @import "u";
@@ -367,6 +445,11 @@ $a: 0 !default;
 @function fx() {@return fx}
 @mixin mx {m: x}
 <===> use_in_import/twice/output.css
+a {
+  b: 0;
+}
+
+<===> use_in_import/twice/output-libsass.css
 a {
   b: 0;
 }
@@ -395,6 +478,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> use_in_import/twice/warning-libsass
 <===> use_in_import/variable/input.scss
 @import "u";
 a {b: $z}
@@ -408,6 +492,11 @@ $a: 0 !default;
 @function fx() {@return fx}
 @mixin mx {m: x}
 <===> use_in_import/variable/output.css
+a {
+  b: 0;
+}
+
+<===> use_in_import/variable/output-libsass.css
 a {
   b: 0;
 }
@@ -426,6 +515,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> use_in_import/variable/warning-libsass
 <===> use_in_import/not_exposed/input.scss
 @import "u";
 a {@include x.mx}
@@ -459,6 +549,14 @@ Error: There is no module with namespace "x".
 <===>
 ================================================================================
 
+<===> use_in_import/not_exposed/error-libsass
+Error: There is no module with namespace "x".
+  ,
+2 | a {@include x.mx}
+  |    ^^^^^^^^^^^^^
+  '
+  input.scss 2:4  root stylesheet
+
 <===> forward_show/hidden/input.scss
 @import "s";
 a {@include mx}
@@ -486,3 +584,10 @@ Error: Undefined mixin.
   '
   input.scss 2:4  root stylesheet
 
+<===> forward_show/hidden/error-libsass
+Error: Undefined mixin.
+  ,
+2 | a {@include mx}
+  |    ^^^^^^^^^^^
+  '
+  input.scss 2:4  root stylesheet

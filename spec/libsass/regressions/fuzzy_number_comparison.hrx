@@ -60,6 +60,33 @@ a {
   index: 2;
 }
 
+<===> comparisons/output-libsass.css
+a {
+  le: true;
+  gt: false;
+  lt: false;
+  ge: true;
+  eq1: false;
+  eq2: false;
+  eq3: false;
+  lt2: true;
+  lt3: true;
+  units1: false;
+  units2: true;
+  inf: true;
+  neginf: true;
+  zero: true;
+  tiny: true;
+  tiny2: false;
+  tiny3: true;
+  half: true;
+  map: a;
+  map2: x;
+  min: 1px;
+  max: 0.3;
+  index: 2;
+}
+
 <===> comparisons/warning
 DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
 Use list.index instead.
@@ -72,6 +99,21 @@ More info and automated migrator: https://sass-lang.com/d/import
    '
     input.scss 26:10  root stylesheet
 
+<===> comparisons/warning-libsass
+DEPRECATION WARNING on line 26, column 10 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use list.index instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   ,
+26 |   index: index(1 2 3, 2.000000000001);
+   |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   '
+    input.scss 26:10  root stylesheet
+
+<===>
+================================================================================
 <===> round/input.scss
 @use "sass:math";
 a {

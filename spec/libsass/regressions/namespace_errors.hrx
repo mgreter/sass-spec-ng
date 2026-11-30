@@ -16,6 +16,13 @@ Error: Interpolation isn't allowed in namespaces.
 
 <===>
 ================================================================================
+<===> interp_mid/error-libsass
+Error: Interpolation isn't allowed in namespaces.
+  ,
+1 | a {b: x#{1}.$x}
+  |       ^^^^^
+  '
+  input.scss 1:7  root stylesheet
 <===> interp_var/input.scss
 a {b: #{"m"}.$x}
 <===> interp_var/error
@@ -28,6 +35,13 @@ Error: Interpolation isn't allowed in namespaces.
 
 <===>
 ================================================================================
+<===> interp_var/error-libsass
+Error: Interpolation isn't allowed in namespaces.
+  ,
+1 | a {b: #{"m"}.$x}
+  |       ^^^^^^
+  '
+  input.scss 1:7  root stylesheet
 <===> use_digit/input.scss
 @use "a/1foo";
 a {b: 1foo.$x}
@@ -43,6 +57,15 @@ Recommendation: add an "as" clause to define an explicit namespace.
 
 <===>
 ================================================================================
+<===> use_digit/error-libsass
+Error: The default namespace "1foo" is not a valid Sass identifier.
+
+Recommendation: add an "as" clause to define an explicit namespace.
+  ,
+1 | @use "a/1foo";
+  | ^^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
 <===> use_dir/input.scss
 @use "dir/";
 a {b: c}

@@ -149,6 +149,13 @@ a {
   b: false;
 }
 
+<===> number_units_below/output-libsass.css
+a {
+  b: false;
+}
+
+<===>
+================================================================================
 <===> deep_value_released/input.scss
 // Deeply nested values are released without overflowing the stack
 $l: 1;

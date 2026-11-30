@@ -25,6 +25,20 @@ a {
   nan-by-neg-zero: calc(NaN);
 }
 
+<===> negative_zero/output-libsass.css
+a {
+  pos-by-pos-zero: calc(infinity);
+  pos-by-neg-zero: calc(-infinity);
+  neg-by-pos-zero: calc(-infinity);
+  neg-by-neg-zero: calc(infinity);
+  zero-by-pos-zero: calc(NaN);
+  zero-by-neg-zero: calc(NaN);
+  neg-zero-by-neg-zero: calc(NaN);
+  nan-by-neg-zero: calc(NaN);
+}
+
+<===>
+================================================================================
 <===> negative_zero_with_unit/input.scss
 @use "sass:math";
 $nz: -1 * 0;

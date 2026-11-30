@@ -16,6 +16,17 @@ url(), private use characters and attribute values with backslashes.
   c: d;
 }
 
+<===> an_plus_b/output-libsass.css
+:nth-child(odd) {
+  a: b;
+}
+
+:nth-child(even) {
+  c: d;
+}
+
+<===>
+================================================================================
 <===> attribute/input.scss
 [a="\\b"] {c: d}
 [e="\66"] {g: h}
@@ -28,6 +39,17 @@ url(), private use characters and attribute values with backslashes.
   g: h;
 }
 
+<===> attribute/output-libsass.css
+[a="\\b"] {
+  c: d;
+}
+
+[e=f] {
+  g: h;
+}
+
+<===>
+================================================================================
 <===> important/input.scss
 a {
   b: c !\49 MPORTANT;
@@ -39,6 +61,14 @@ a {
   d: e !important;
 }
 
+<===> important/output-libsass.css
+a {
+  b: c !important;
+  d: e !important;
+}
+
+<===>
+================================================================================
 <===> invalid/ie_hack/input.scss
 a {
   b: 7ch\0;
@@ -53,6 +83,16 @@ a {
   d: \0 ;
 }
 
+<===> invalid/ie_hack/output-libsass.css
+@charset "UTF-8";
+a {
+  b: 7ch�;
+  c: 1px\9 ;
+  d: \0 ;
+}
+
+<===>
+================================================================================
 <===> invalid/selector/input.scss
 .a\0 b {c: d}
 .e\D800 {f: g}
@@ -66,6 +106,18 @@ a {
   f: g;
 }
 
+<===> invalid/selector/output-libsass.css
+@charset "UTF-8";
+.a�b {
+  c: d;
+}
+
+.e� {
+  f: g;
+}
+
+<===>
+================================================================================
 <===> private_use/bmp_before_hex/input.scss
 a {
   b: "\E000 a";
@@ -79,6 +131,15 @@ a {
   d: "\e000g";
 }
 
+<===> private_use/bmp_before_hex/output-libsass.css
+a {
+  b: "\e000 a";
+  c: \e000 a;
+  d: "\e000g";
+}
+
+<===>
+================================================================================
 <===> private_use/supplementary/input.scss
 a {
   b: "\F0000 1";
@@ -90,6 +151,14 @@ a {
   c: "\10fffd";
 }
 
+<===> private_use/supplementary/output-libsass.css
+a {
+  b: "\f0000 1";
+  c: "\10fffd";
+}
+
+<===>
+================================================================================
 <===> url/custom_property/input.scss
 a {--b: \75 rl(c)}
 <===> url/custom_property/output.css
@@ -97,6 +166,13 @@ a {
   --b: \75 rl(c);
 }
 
+<===> url/custom_property/output-libsass.css
+a {
+  --b: \75 rl(c);
+}
+
+<===>
+================================================================================
 <===> url/value/input.scss
 a {b: \75 rl(c)}
 <===> url/value/output.css
@@ -104,6 +180,13 @@ a {
   b: url(c);
 }
 
+<===> url/value/output-libsass.css
+a {
+  b: url(c);
+}
+
+<===>
+================================================================================
 <===> error/get_mixin/unquoted/input.scss
 @use 'sass:meta';
 a {b: meta.get-mixin(c\64)}
@@ -117,6 +200,13 @@ Error: Mixin not found: cd
 
 <===>
 ================================================================================
+<===> error/get_mixin/unquoted/error-libsass
+Error: Mixin not found: cd
+  ,
+2 | a {b: meta.get-mixin(c\64)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
 <===> error/keyframes/span/input.scss
 @keyframes a {
   1x%   {b: c}
@@ -131,6 +221,13 @@ Error: expected "%".
 
 <===>
 ================================================================================
+<===> error/keyframes/span/error-libsass
+Error: expected "%".
+  ,
+2 |   1x%   {b: c}
+  |    ^
+  '
+  input.scss 2:4  root stylesheet
 <===> error/indented_unclosed_attribute/input.sass
 // Regression test for a crash when reporting a warning for a selector that
 // ends at a newline in the indented syntax.

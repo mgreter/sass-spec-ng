@@ -17,6 +17,13 @@ dart-sass 1.93.1.
   x: 1;
 }
 
+<===> combinator/after_attribute/output-libsass.css
+[data-x="a b"] > e {
+  x: 1;
+}
+
+<===>
+================================================================================
 <===> combinator/descendant/options.yml
 :output_style: compressed
 
@@ -27,6 +34,13 @@ dart-sass 1.93.1.
   x: 1;
 }
 
+<===> combinator/descendant/output-libsass.css
+.l .m > .n + .o ~ .p {
+  x: 1;
+}
+
+<===>
+================================================================================
 <===> combinator/in_pseudo/options.yml
 :output_style: compressed
 
@@ -37,6 +51,13 @@ a b:not(c > d) {
   x: 1;
 }
 
+<===> combinator/in_pseudo/output-libsass.css
+a b:not(c > d) {
+  x: 1;
+}
+
+<===>
+================================================================================
 <===> combinator/nested/options.yml
 :output_style: compressed
 
@@ -61,6 +82,20 @@ a + c ~ d {
   x: 3;
 }
 
+<===> combinator/nested/output-libsass.css
+a > b {
+  x: 1;
+}
+a + c ~ d {
+  x: 2;
+}
+
+.h > .i, .h ~ .j {
+  x: 3;
+}
+
+<===>
+================================================================================
 <===> combinator/simple/options.yml
 :output_style: compressed
 
@@ -81,6 +116,21 @@ li > ol, li > ul {
   x: 3;
 }
 
+<===> combinator/simple/output-libsass.css
+a > b {
+  x: 1;
+}
+
+a + b, c ~ d {
+  x: 2;
+}
+
+li > ol, li > ul {
+  x: 3;
+}
+
+<===>
+================================================================================
 <===> import/media/options.yml
 :output_style: compressed
 
@@ -89,6 +139,11 @@ li > ol, li > ul {
 <===> import/media/output.css
 @import "baz.css" screen;
 
+<===> import/media/output-libsass.css
+@import "baz.css" screen;
+
+<===>
+================================================================================
 <===> import/string/options.yml
 :output_style: compressed
 
@@ -97,6 +152,11 @@ li > ol, li > ul {
 <===> import/string/output.css
 @import "bar.css";
 
+<===> import/string/output-libsass.css
+@import "bar.css";
+
+<===>
+================================================================================
 <===> import/url/options.yml
 :output_style: compressed
 
@@ -105,6 +165,11 @@ li > ol, li > ul {
 <===> import/url/output.css
 @import url(foo.css);
 
+<===> import/url/output-libsass.css
+@import url(foo.css);
+
+<===>
+================================================================================
 <===> import/url_quoted/options.yml
 :output_style: compressed
 
@@ -113,6 +178,11 @@ li > ol, li > ul {
 <===> import/url_quoted/output.css
 @import url("qux.css") print and (min-width: 1px);
 
+<===> import/url_quoted/output-libsass.css
+@import url("qux.css") print and (min-width: 1px);
+
+<===>
+================================================================================
 <===> media/condition/options.yml
 :output_style: compressed
 
@@ -125,6 +195,15 @@ li > ol, li > ul {
   }
 }
 
+<===> media/condition/output-libsass.css
+@media (min-width: 1px), print {
+  a {
+    x: 1;
+  }
+}
+
+<===>
+================================================================================
 <===> media/conditions/options.yml
 :output_style: compressed
 
@@ -143,6 +222,20 @@ li > ol, li > ul {
   }
 }
 
+<===> media/conditions/output-libsass.css
+@media (min-width: 1px) and (max-width: 2px) {
+  a {
+    x: 1;
+  }
+}
+@media (min-width: 1px) or (max-width: 2px) {
+  b {
+    x: 2;
+  }
+}
+
+<===>
+================================================================================
 <===> media/not/options.yml
 :output_style: compressed
 
@@ -161,6 +254,20 @@ li > ol, li > ul {
   }
 }
 
+<===> media/not/output-libsass.css
+@media not screen and (color) {
+  a {
+    x: 1;
+  }
+}
+@media not (color) {
+  b {
+    x: 2;
+  }
+}
+
+<===>
+================================================================================
 <===> media/type/options.yml
 :output_style: compressed
 
@@ -173,6 +280,15 @@ li > ol, li > ul {
   }
 }
 
+<===> media/type/output-libsass.css
+@media only screen {
+  a {
+    x: 1;
+  }
+}
+
+<===>
+================================================================================
 <===> media/type_and_conditions/options.yml
 :output_style: compressed
 
@@ -185,6 +301,15 @@ li > ol, li > ul {
   }
 }
 
+<===> media/type_and_conditions/output-libsass.css
+@media screen and (max-width: 999px) and (-ms-high-contrast: active) {
+  a {
+    x: 1;
+  }
+}
+
+<===>
+================================================================================
 <===> supports/not/options.yml
 :output_style: compressed
 
@@ -197,6 +322,15 @@ li > ol, li > ul {
   }
 }
 
+<===> supports/not/output-libsass.css
+@supports not (display: grid) {
+  a {
+    x: 1;
+  }
+}
+
+<===>
+================================================================================
 <===> supports/parenthesis/options.yml
 :output_style: compressed
 
@@ -215,3 +349,14 @@ li > ol, li > ul {
   }
 }
 
+<===> supports/parenthesis/output-libsass.css
+@supports (display: grid) {
+  a {
+    x: 1;
+  }
+}
+@supports (display: grid) and (gap: 1px) {
+  b {
+    x: 2;
+  }
+}

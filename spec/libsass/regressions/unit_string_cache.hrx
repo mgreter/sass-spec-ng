@@ -15,6 +15,14 @@ a {
   c: "px*em";
 }
 
+<===> inspect_then_unit/output-libsass.css
+a {
+  b: calc(infinity * 1px * 1em);
+  c: "px*em";
+}
+
+<===>
+================================================================================
 <===> unit_then_inspect/input.scss
 @use 'sass:math';
 @use 'sass:meta';
@@ -29,6 +37,14 @@ a {
   b: calc(infinity * 1px * 1em);
 }
 
+<===> unit_then_inspect/output-libsass.css
+a {
+  c: "px*em";
+  b: calc(infinity * 1px * 1em);
+}
+
+<===>
+================================================================================
 <===> denominator/input.scss
 @use 'sass:math';
 @use 'sass:meta';

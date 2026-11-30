@@ -19,6 +19,14 @@ b {
   d: 1;
 }
 
+<===> consumed_before_forward/output-libsass.css
+b {
+  c: 0;
+  d: 1;
+}
+
+<===>
+================================================================================
 <===> diamond_same_config/input.scss
 @use "a" with ($x: 1);
 b {c: a.$x}
@@ -34,6 +42,13 @@ b {
   c: 1;
 }
 
+<===> diamond_same_config/output-libsass.css
+b {
+  c: 1;
+}
+
+<===>
+================================================================================
 <===> hidden_through_forward/input.scss
 @use "up";
 @use "mid" with ($y: 1);
@@ -50,6 +65,14 @@ b {
   d: 1;
 }
 
+<===> hidden_through_forward/output-libsass.css
+b {
+  c: 0;
+  d: 1;
+}
+
+<===>
+================================================================================
 <===> unrelated_variables/input.scss
 @use "up";
 @use "mid" with ($y: 1);
@@ -65,6 +88,14 @@ b {
   d: 1;
 }
 
+<===> unrelated_variables/output-libsass.css
+b {
+  c: 0;
+  d: 1;
+}
+
+<===>
+================================================================================
 <===> use_without_with/input.scss
 @use "up";
 @use "mid" with ($y: 1);

@@ -16,6 +16,14 @@ a {
   c: 6;
 }
 
+<===> calc/arguments/output-libsass.css
+a {
+  b: 6px;
+  c: 6;
+}
+
+<===>
+================================================================================
 <===> calc/in_mixin/input.scss
 @function calc($a) {@return 7}
 @mixin m {b: calc(1)}
@@ -25,6 +33,13 @@ a {
   b: 7;
 }
 
+<===> calc/in_mixin/output-libsass.css
+a {
+  b: 7;
+}
+
+<===>
+================================================================================
 <===> calc/other_module/input.scss
 @use 'other';
 a {
@@ -39,6 +54,14 @@ a {
   c: 5;
 }
 
+<===> calc/other_module/output-libsass.css
+a {
+  b: 3px;
+  c: 5;
+}
+
+<===>
+================================================================================
 <===> calc/uppercase/input.scss
 @function calc($a) {@return 1}
 a {b: CALC(1px + 2px)}
@@ -47,6 +70,13 @@ a {
   b: 3px;
 }
 
+<===> calc/uppercase/output-libsass.css
+a {
+  b: 3px;
+}
+
+<===>
+================================================================================
 <===> clamp/arguments/input.scss
 @function clamp($a, $b, $c) {@return $b}
 a {b: clamp(1px, 2px, 3px)}
@@ -55,6 +85,13 @@ a {
   b: 2px;
 }
 
+<===> clamp/arguments/output-libsass.css
+a {
+  b: 2px;
+}
+
+<===>
+================================================================================
 <===> error/calc/nested_in_clamp/input.scss
 @function calc($x) {@return 7}
 a {b: clamp(1px, calc(2px), 3px)}

@@ -29,6 +29,19 @@ a {
   b: 0;
 }
 
+<===> load_css_then_import/output-libsass.css
+b {
+  c: 0;
+}
+
+b {
+  c: 0;
+}
+
+a {
+  b: 0;
+}
+
 <===> load_css_then_import/warning
 DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
 
@@ -43,12 +56,21 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> load_css_then_import/warning-libsass
 <===> nested_import/assign_outer/input.scss
 a {$o: 1; @import "r"; d: $o}
 <===> nested_import/assign_outer/_r.scss
 b {c: $o}
 $o: 2;
 <===> nested_import/assign_outer/output.css
+a b {
+  c: 1;
+}
+a {
+  d: 2;
+}
+
+<===> nested_import/assign_outer/output-libsass.css
 a b {
   c: 1;
 }
@@ -70,12 +92,18 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> nested_import/assign_outer/warning-libsass
 <===> nested_import/default/input.scss
 a {@import "d"}
 <===> nested_import/default/_d.scss
 $a: 0 !default;
 b {c: $a}
 <===> nested_import/default/output.css
+a b {
+  c: 0;
+}
+
+<===> nested_import/default/output-libsass.css
 a b {
   c: 0;
 }
@@ -94,12 +122,18 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> nested_import/default/warning-libsass
 <===> nested_import/default_outer/input.scss
 a {$a: 5; @import "d"}
 <===> nested_import/default_outer/_d.scss
 $a: 0 !default;
 b {c: $a}
 <===> nested_import/default_outer/output.css
+a b {
+  c: 5;
+}
+
+<===> nested_import/default_outer/output-libsass.css
 a b {
   c: 5;
 }
@@ -118,6 +152,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> nested_import/default_outer/warning-libsass
 <===> nested_import/function/input.scss
 a {@import "f"}
 <===> nested_import/function/_f.scss
@@ -125,6 +160,11 @@ $a: 1;
 @function ff() {@return $a}
 b {c: ff()}
 <===> nested_import/function/output.css
+a b {
+  c: 1;
+}
+
+<===> nested_import/function/output-libsass.css
 a b {
   c: 1;
 }
@@ -143,12 +183,20 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> nested_import/function/warning-libsass
 <===> nested_import/media/input.scss
 @media screen {a {b {@import "n"}}}
 <===> nested_import/media/_n.scss
 $a: 0;
 c {d: $a}
 <===> nested_import/media/output.css
+@media screen {
+  a b c {
+    d: 0;
+  }
+}
+
+<===> nested_import/media/output-libsass.css
 @media screen {
   a b c {
     d: 0;
@@ -169,6 +217,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> nested_import/media/warning-libsass
 <===> nested_import/mixin/input.scss
 a {@import "m"}
 <===> nested_import/mixin/_m.scss
@@ -176,6 +225,11 @@ $a: 1;
 @mixin mm {m: $a}
 b {@include mm}
 <===> nested_import/mixin/output.css
+a b {
+  m: 1;
+}
+
+<===> nested_import/mixin/output-libsass.css
 a b {
   m: 1;
 }
@@ -194,6 +248,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> nested_import/mixin/warning-libsass
 <===> nested_import/twice/input.scss
 a {@import "n"}
 c {@import "n"}
@@ -201,6 +256,15 @@ c {@import "n"}
 $a: 0;
 b {c: $a}
 <===> nested_import/twice/output.css
+a b {
+  c: 0;
+}
+
+c b {
+  c: 0;
+}
+
+<===> nested_import/twice/output-libsass.css
 a b {
   c: 0;
 }
@@ -233,12 +297,18 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> nested_import/twice/warning-libsass
 <===> nested_import/variable/input.scss
 a {@import "n"}
 <===> nested_import/variable/_n.scss
 $a: 0;
 b {c: $a}
 <===> nested_import/variable/output.css
+a b {
+  c: 0;
+}
+
+<===> nested_import/variable/output-libsass.css
 a b {
   c: 0;
 }
@@ -257,6 +327,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> nested_import/variable/warning-libsass
 <===> use_then_import/forwarded/input.scss
 @use "f";
 @import "f";
@@ -268,6 +339,13 @@ $a: 0 !default;
 @mixin mx {m: x}
 @function fx() {@return fx}
 <===> use_then_import/forwarded/output.css
+a {
+  b: 0;
+  m: x;
+  c: fx;
+}
+
+<===> use_then_import/forwarded/output-libsass.css
 a {
   b: 0;
   m: x;
@@ -288,6 +366,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> use_then_import/forwarded/warning-libsass
 <===> use_then_import/forwarded_show/input.scss
 @use "s";
 @import "s";
@@ -299,6 +378,11 @@ $a: 0 !default;
 @mixin mx {m: x}
 @function fx() {@return fx}
 <===> use_then_import/forwarded_show/output.css
+a {
+  b: 0;
+}
+
+<===> use_then_import/forwarded_show/output-libsass.css
 a {
   b: 0;
 }
@@ -317,6 +401,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> use_then_import/forwarded_show/warning-libsass
 <===> use_then_import/own_members/input.scss
 @use "g";
 @import "g";
@@ -326,6 +411,13 @@ $y: 1;
 @mixin mg {m: g}
 @function fg() {@return fg}
 <===> use_then_import/own_members/output.css
+a {
+  b: 1;
+  m: g;
+  c: fg;
+}
+
+<===> use_then_import/own_members/output-libsass.css
 a {
   b: 1;
   m: g;
@@ -346,6 +438,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> use_then_import/own_members/warning-libsass
 <===> use_then_nested_import/input.scss
 @use "x";
 a {@import "x"}
@@ -354,6 +447,19 @@ d {e: x.$a}
 $a: 0 !default;
 b {c: $a}
 <===> use_then_nested_import/output.css
+b {
+  c: 0;
+}
+
+a b {
+  c: 0;
+}
+
+d {
+  e: 0;
+}
+
+<===> use_then_nested_import/output-libsass.css
 b {
   c: 0;
 }
@@ -377,3 +483,4 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:12  root stylesheet
 
+<===> use_then_nested_import/warning-libsass

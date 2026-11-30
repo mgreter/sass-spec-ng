@@ -15,6 +15,13 @@ a nested `@else` was an error and a less indented one was accepted).
   d: e;
 }
 
+<===> nested/output-libsass.css
+.a {
+  d: e;
+}
+
+<===>
+================================================================================
 <===> nested_else_if/input.sass
 .a
   @if false
@@ -28,6 +35,13 @@ a nested `@else` was an error and a less indented one was accepted).
   d: e;
 }
 
+<===> nested_else_if/output-libsass.css
+.a {
+  d: e;
+}
+
+<===>
+================================================================================
 <===> deeper/input.sass
 $x: 2
 .a
@@ -43,6 +57,13 @@ $x: 2
   e: f;
 }
 
+<===> deeper/output-libsass.css
+.a .b {
+  e: f;
+}
+
+<===>
+================================================================================
 <===> root/input.sass
 @if false
   a
@@ -55,6 +76,13 @@ a {
   d: e;
 }
 
+<===> root/output-libsass.css
+a {
+  d: e;
+}
+
+<===>
+================================================================================
 <===> mixin/input.sass
 @mixin m($v)
   @if $v
@@ -74,6 +102,17 @@ a {
   a: yes;
 }
 
+<===> mixin/output-libsass.css
+.x {
+  a: no;
+}
+
+.y {
+  a: yes;
+}
+
+<===>
+================================================================================
 <===> each/input.sass
 .a
   @each $i in 1 2
@@ -87,6 +126,14 @@ a {
   other: 2;
 }
 
+<===> each/output-libsass.css
+.a {
+  one: 1;
+  other: 2;
+}
+
+<===>
+================================================================================
 <===> else_less_indented/input.sass
 .a
   @if false

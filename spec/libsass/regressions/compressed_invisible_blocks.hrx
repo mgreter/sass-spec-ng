@@ -22,6 +22,16 @@ them as empty blocks (`a{}`, `@media screen{}`). `preserved_comment` and
   }
 }
 
+<===> keyframe_block/output-libsass.css
+@keyframes k {
+  from { /* c */ }
+  to {
+    o: 1;
+  }
+}
+
+<===>
+================================================================================
 <===> media/options.yml
 :output_style: compressed
 
@@ -34,6 +44,14 @@ a {
   b: c;
 }
 
+<===> media/output-libsass.css
+@media screen { /* c */ }
+a {
+  b: c;
+}
+
+<===>
+================================================================================
 <===> media_with_empty_rule/options.yml
 :output_style: compressed
 
@@ -50,6 +68,16 @@ b {
   c: d;
 }
 
+<===> media_with_empty_rule/output-libsass.css
+@media print {
+  a { /* c */ }
+}
+b {
+  c: d;
+}
+
+<===>
+================================================================================
 <===> nested_style_rule/options.yml
 :output_style: compressed
 
@@ -64,6 +92,14 @@ a {
   c: d;
 }
 
+<===> nested_style_rule/output-libsass.css
+a b { /* c */ }
+a {
+  c: d;
+}
+
+<===>
+================================================================================
 <===> preserved_comment/options.yml
 :output_style: compressed
 
@@ -77,6 +113,15 @@ b {
   c: d;
 }
 
+<===> preserved_comment/output-libsass.css
+a { /*! c */ }
+
+b {
+  c: d;
+}
+
+<===>
+================================================================================
 <===> style_rule/options.yml
 :output_style: compressed
 
@@ -90,6 +135,15 @@ b {
   c: d;
 }
 
+<===> style_rule/output-libsass.css
+a { /* c */ }
+
+b {
+  c: d;
+}
+
+<===>
+================================================================================
 <===> supports/options.yml
 :output_style: compressed
 
@@ -102,6 +156,14 @@ a {
   b: c;
 }
 
+<===> supports/output-libsass.css
+@supports (display: grid) { /* c */ }
+a {
+  b: c;
+}
+
+<===>
+================================================================================
 <===> unknown_at_rule/options.yml
 :output_style: compressed
 
@@ -114,3 +176,8 @@ a {
   b: c;
 }
 
+<===> unknown_at_rule/output-libsass.css
+@foo { /* c */ }
+a {
+  b: c;
+}

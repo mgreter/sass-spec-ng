@@ -10,6 +10,13 @@ a {
   b: (c: ());
 }
 
+<===> number_by_empty_list/output-libsass.css
+a {
+  b: (c: ());
+}
+
+<===>
+================================================================================
 <===> list_by_empty_list/input.scss
 @use 'sass:map';
 @use 'sass:meta';
@@ -19,6 +26,13 @@ a {
   b: (c: ());
 }
 
+<===> list_by_empty_list/output-libsass.css
+a {
+  b: (c: ());
+}
+
+<===>
+================================================================================
 <===> null_by_empty_list/input.scss
 @use 'sass:map';
 @use 'sass:meta';
@@ -28,6 +42,13 @@ a {
   b: (c: ());
 }
 
+<===> null_by_empty_list/output-libsass.css
+a {
+  b: (c: ());
+}
+
+<===>
+================================================================================
 <===> number_by_bracketed_empty_list/input.scss
 @use 'sass:map';
 @use 'sass:meta';
@@ -37,6 +58,13 @@ a {
   b: (c: []);
 }
 
+<===> number_by_bracketed_empty_list/output-libsass.css
+a {
+  b: (c: []);
+}
+
+<===>
+================================================================================
 <===> nested/input.scss
 @use 'sass:map';
 @use 'sass:meta';
@@ -46,6 +74,13 @@ a {
   b: (c: (d: (), e: 2));
 }
 
+<===> nested/output-libsass.css
+a {
+  b: (c: (d: (), e: 2));
+}
+
+<===>
+================================================================================
 <===> empty_list_by_empty_list/input.scss
 // Both count as empty maps, so the value of $map1 is kept
 @use 'sass:map';

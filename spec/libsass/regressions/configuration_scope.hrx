@@ -17,6 +17,13 @@ b {
   c: configured;
 }
 
+<===> through_forward/output-libsass.css
+b {
+  c: configured;
+}
+
+<===>
+================================================================================
 <===> through_import/input.scss
 @use "midstream" with ($x: configured);
 <===> through_import/_midstream.scss
@@ -25,6 +32,11 @@ b {
 $x: original !default;
 b {c: $x}
 <===> through_import/output.css
+b {
+  c: configured;
+}
+
+<===> through_import/output-libsass.css
 b {
   c: configured;
 }
@@ -43,6 +55,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 
 <===>
 ================================================================================
+<===> through_import/warning-libsass
 <===> use_without_with/input.scss
 @use "midstream";
 <===> use_without_with/_midstream.scss
@@ -56,6 +69,13 @@ b {
   c: original;
 }
 
+<===> use_without_with/output-libsass.css
+b {
+  c: original;
+}
+
+<===>
+================================================================================
 <===> error/through_load_css/input.scss
 @use "sass:meta";
 @include meta.load-css("midstream", $with: (x: configured));
