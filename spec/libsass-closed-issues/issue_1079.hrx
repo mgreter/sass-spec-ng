@@ -16,7 +16,7 @@ Error: expected selector.
 <===> error-libsass
 Error: expected selector.
   ,
-1 | hdr(2, 5) { color: #08c}
+1 | hdr(2, 5) { color: #08c; }
   |    ^
   '
   input.scss 1:4  root stylesheet

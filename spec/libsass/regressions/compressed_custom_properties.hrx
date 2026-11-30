@@ -25,12 +25,7 @@ control. Expected output generated with dart-sass 1.93.1.
 }
 
 <===> blank_lines/output-libsass.css
-.a {
-  --b: {
-    c: d;
-    e: f;
-  };
-}
+.a{--b: { c: d; e: f; }}
 
 <===>
 ================================================================================
@@ -53,12 +48,7 @@ control. Expected output generated with dart-sass 1.93.1.
 }
 
 <===> bracketed/output-libsass.css
-.a {
-  --b: {
-    c: d;
-    e: f;
-  } ;
-}
+.a{--b: { c: d; e: f; } }
 
 <===>
 ================================================================================
@@ -77,10 +67,7 @@ control. Expected output generated with dart-sass 1.93.1.
 }
 
 <===> multi_line/output-libsass.css
-.a {
-  --b: // (
-    );
-}
+.a{--b: // ( )}
 
 <===>
 ================================================================================
@@ -99,7 +86,4 @@ control. Expected output generated with dart-sass 1.93.1.
 }
 
 <===> single_line/output-libsass.css
-.a {
-  --b: value1 value2;
-  --c:value;
-}
+.a{--b: value1 value2;--c:value}

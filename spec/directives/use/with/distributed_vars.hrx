@@ -48,6 +48,15 @@ $b: default !default;
   content: b;
 }
 
+<===> single_use/output-libsass.css
+.a {
+  content: a;
+}
+
+.b {
+  content: b;
+}
+
 <===>
 ================================================================================
 <===> repeated/input.scss
@@ -98,6 +107,19 @@ $b: default !default;
 .a2 {
   content: a;
 }
+.b {
+  content: b;
+}
+
+<===> repeated/output-libsass.css
+.a1 {
+  content: a;
+}
+
+.a2 {
+  content: a;
+}
+
 .b {
   content: b;
 }

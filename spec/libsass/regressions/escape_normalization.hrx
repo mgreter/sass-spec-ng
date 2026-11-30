@@ -248,3 +248,20 @@ Error: expected more input.
   |    ^
   '
   input.sass 3:4  root stylesheet
+
+<===> error/indented_unclosed_attribute/error-libsass
+WARNING on line 3, column 1 of input.sass:
+This selector doesn't have any properties and won't be rendered.
+
+  ,
+3 | [ab
+  | ^^^
+  '
+    input.sass 3:1  root stylesheet
+
+Error: expected more input.
+  ,
+3 | [ab
+  |    ^
+  '
+  input.sass 3:4  root stylesheet

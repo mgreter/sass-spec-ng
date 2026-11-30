@@ -31,6 +31,23 @@ a b {
   x: y;
 }
 
+<===> multiple_stars/output-libsass.css
+a b {
+  x: y;
+}
+
+a b {
+  x: y;
+}
+
+a b {
+  x: y;
+}
+
+a b {
+  x: y;
+}
+
 <===>
 ================================================================================
 <===> weird_indentation/input.scss

@@ -77,6 +77,16 @@ d {
   e: f;
 }
 
+<===> plain_css_import/output-libsass.css
+@import "style.css";
+a {
+  b: c;
+}
+
+d {
+  e: f;
+}
+
 <===>
 ================================================================================
 <===> through_other_mixin/input.scss
@@ -154,6 +164,14 @@ a {
 <===> nested/media_query/output.css
 /**/
 
+@media b {
+  a {
+    c: d;
+  }
+}
+
+<===> nested/media_query/output-libsass.css
+/**/
 @media b {
   a {
     c: d;

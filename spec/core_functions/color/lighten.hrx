@@ -461,3 +461,11 @@ Error: lighten() is only supported for legacy colors. Please use color.adjust() 
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 1:7  root stylesheet
+
+<===> error/non_legacy/error-libsass
+Error: lighten() is only supported for legacy colors. Please use color.adjust() instead with an explicit $space argument.
+  ,
+1 | a {b: lighten(color(srgb 0 0 0), 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet

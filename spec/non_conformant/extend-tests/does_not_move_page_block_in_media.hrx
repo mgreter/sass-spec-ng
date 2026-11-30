@@ -12,3 +12,11 @@
 
   @page {}
 }
+
+<===> output-libsass.css
+@media screen {
+  a {
+    x: y;
+  }
+  @page {}
+}

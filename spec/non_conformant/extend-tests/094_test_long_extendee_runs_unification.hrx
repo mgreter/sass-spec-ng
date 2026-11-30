@@ -12,3 +12,13 @@ See https://sass-lang.com/d/extend-compound for details.
   |                ^^^^^^^^
   '
   input.scss 2:16  root stylesheet
+
+<===> error-libsass
+Error: compound selectors may no longer be extended.
+Consider `@extend .foo, .bar` instead.
+See https://sass-lang.com/d/extend-compound for details.
+  ,
+2 | a.baz {@extend .foo.bar}
+  |                ^^^^^^^^
+  '
+  input.scss 2:16  root stylesheet
