@@ -132,6 +132,13 @@ a {
   b: 2PX;
 }
 
+<===> same_unknown_unit/output-libsass.css
+a {
+  b: 2PX;
+}
+
+<===>
+================================================================================
 <===> hertz/input.scss
 // Units are case-sensitive (like dart-sass): only the exact spellings
 // (px, in, deg, Hz, kHz, ...) are known and convertible. LibSass used to

@@ -35,6 +35,24 @@ a {
   random-big: true;
 }
 
+<===> string_and_list/output-libsass.css
+a {
+  slice-end-big: "bcde";
+  slice-start-big: "";
+  slice-start-neg-big: "ab";
+  insert-big: "abcX";
+  insert-neg-big: "Xabc";
+  split-limit-big: ["a", "b", "c"];
+  slice-normal: "bcd";
+  slice-neg: "cd";
+  insert-normal: "aXbc";
+  insert-neg: "abcX";
+  nth-normal: 30;
+  random-big: true;
+}
+
+<===>
+================================================================================
 <===> error/nth_big/input.scss
 @use "sass:list";
 a {b: list.nth(10 20 30, 3000000000)}

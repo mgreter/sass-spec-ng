@@ -23,6 +23,18 @@ a {
   t: 1000ms;
 }
 
+<===> arguments_unchanged/output-libsass.css
+a {
+  r1: true;
+  r2: true;
+  r3: false;
+  a: 1in;
+  b: 1cm;
+  t: 1000ms;
+}
+
+<===>
+================================================================================
 <===> in_loop/input.scss
 // The same number literal is evaluated on every iteration
 @use 'sass:math';

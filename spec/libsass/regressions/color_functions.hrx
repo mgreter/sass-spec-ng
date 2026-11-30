@@ -16,6 +16,17 @@ a {
   srgb-var-alpha: color(srgb 0.1 0.2 0.3/var(--a));
 }
 
+<===> var_space/output-libsass.css
+a {
+  channels: color(var(--space) 0.1 0.2 0.3);
+  alpha: color(var(--space) 0.1 0.2 0.3/0.5);
+  var-alpha: color(var(--s) 0.1 0.2 0.3/var(--a));
+  var-channel: color(srgb var(--r) 0.2 0.3);
+  srgb-var-alpha: color(srgb 0.1 0.2 0.3/var(--a));
+}
+
+<===>
+================================================================================
 <===> var_space_invalid_channel/input.scss
 a {b: color(var(--s) 0.1 red 0.3)}
 <===> var_space_invalid_channel/error-dart-sass

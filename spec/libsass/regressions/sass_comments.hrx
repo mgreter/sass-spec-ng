@@ -11,6 +11,15 @@ a {
   b: c;
 }
 
+<===> single_line/output-libsass.css
+@charset "UTF-8";
+/* café */
+a {
+  b: c;
+}
+
+<===>
+================================================================================
 <===> multi_line/input.sass
 /* café
    € and 😀
@@ -24,6 +33,16 @@ a {
   b: c;
 }
 
+<===> multi_line/output-libsass.css
+@charset "UTF-8";
+/* café
+ * € and 😀 */
+a {
+  b: c;
+}
+
+<===>
+================================================================================
 <===> closed/input.sass
 /* 😀 */
 a
@@ -35,6 +54,15 @@ a {
   b: c;
 }
 
+<===> closed/output-libsass.css
+@charset "UTF-8";
+/* 😀 */
+a {
+  b: c;
+}
+
+<===>
+================================================================================
 <===> interpolation/input.sass
 $x: café
 /* #{$x} € #not */

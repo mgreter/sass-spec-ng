@@ -16,6 +16,17 @@ a {
   up-negative-infinity: calc(NaN);
 }
 
+<===> nan_infinite_step/output-libsass.css
+a {
+  nearest: calc(NaN);
+  up: calc(NaN);
+  down: calc(NaN);
+  to-zero: calc(NaN);
+  up-negative-infinity: calc(NaN);
+}
+
+<===>
+================================================================================
 <===> zero_step/input.scss
 a {
   number: round(nearest, 5, 0);

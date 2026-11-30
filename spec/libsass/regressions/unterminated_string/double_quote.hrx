@@ -8,3 +8,10 @@ Error: Expected ".
   '
   input.scss 1:9  root stylesheet
 
+<===> error-libsass
+Error: Expected ".
+  ,
+1 | $x: "abc
+  |         ^
+  '
+  input.scss 1:9  root stylesheet

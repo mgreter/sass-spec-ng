@@ -28,6 +28,24 @@ a x {
   }
 }
 
+<===> import/mixed/output-libsass.css
+a {
+  & > q {
+    r: s;
+  }
+  :is(&) {
+    t: u;
+  }
+}
+a x {
+  & .y {
+    z: 1;
+  }
+  .w & {
+    v: 2;
+  }
+}
+
 <===> import/mixed/warning
 DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
 
@@ -41,6 +59,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 
 <===>
 ================================================================================
+<===> import/mixed/warning-libsass
 <===> load_css/after_use/input.scss
 @use "sass:meta";
 @use "plain";
@@ -62,6 +81,23 @@ a {
   }
 }
 
+<===> load_css/after_use/output-libsass.css
+& {
+  b {
+    c: d;
+  }
+}
+
+a {
+  & {
+    b {
+      c: d;
+    }
+  }
+}
+
+<===>
+================================================================================
 <===> load_css/mixed/input.scss
 @use "sass:meta";
 a {@include meta.load-css("plain")}
@@ -87,6 +123,26 @@ a x {
   }
 }
 
+<===> load_css/mixed/output-libsass.css
+a {
+  & > q {
+    r: s;
+  }
+  :is(&) {
+    t: u;
+  }
+}
+a x {
+  & .y {
+    z: 1;
+  }
+  .w & {
+    v: 2;
+  }
+}
+
+<===>
+================================================================================
 <===> load_css/top_level_parent/input.scss
 @use "sass:meta";
 a {@include meta.load-css("plain")}

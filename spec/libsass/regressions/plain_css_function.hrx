@@ -16,11 +16,24 @@ b {
   d: 1;
 }
 
+<===> call/output-libsass.css
+b {
+  c: --a(3);
+  d: 1;
+}
+
+<===>
+================================================================================
 <===> empty_result/input.scss
 @function --a() {result:;}
 <===> empty_result/output.css
 @function --a() {}
 
+<===> empty_result/output-libsass.css
+@function --a() {}
+
+<===>
+================================================================================
 <===> in_style_rule/input.scss
 a {
   @function --b() {result: 1 + 1}
@@ -32,6 +45,15 @@ a {
   }
 }
 
+<===> in_style_rule/output-libsass.css
+@function --b() {
+  a {
+    result: 1 + 1;
+  }
+}
+
+<===>
+================================================================================
 <===> nested/media/input.scss
 @function --a() {
   @media (b) {result: 1 + 1}
@@ -45,6 +67,16 @@ a {
   --c: d;
 }
 
+<===> nested/media/output-libsass.css
+@function --a() {
+  @media (b) {
+    result: 1 + 1;
+  }
+  --c: d;
+}
+
+<===>
+================================================================================
 <===> nested/style_rule/input.scss
 @function --a() {
   .b {result: 1 + 1}
@@ -56,6 +88,15 @@ a {
   }
 }
 
+<===> nested/style_rule/output-libsass.css
+@function --a() {
+  .b {
+    result: 1 + 1;
+  }
+}
+
+<===>
+================================================================================
 <===> other_at_rule/input.scss
 @b {result: 1 + 1}
 <===> other_at_rule/output.css
@@ -63,6 +104,13 @@ a {
   result: 2;
 }
 
+<===> other_at_rule/output-libsass.css
+@b {
+  result: 2;
+}
+
+<===>
+================================================================================
 <===> other_declarations/input.scss
 @function --a() {
   b: 1 + 1;

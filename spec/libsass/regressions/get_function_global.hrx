@@ -13,6 +13,11 @@ a {
   b: rgb(100%, 50%, 0%);
 }
 
+<===> adjust_hue/output-libsass.css
+a {
+  b: rgb(100%, 50%, 0%);
+}
+
 <===> adjust_hue/warning
 DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
 Use meta.get-function instead.
@@ -59,10 +64,55 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 1:7  root stylesheet
 
+<===> adjust_hue/warning-libsass
+DEPRECATION WARNING on line 1, column 12 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(adjust-hue), red, 30deg)}
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:12  call()
+  ,
+1 | a {b: call(get-function(adjust-hue), red, 30deg)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7   root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+adjust-hue() is deprecated. Suggestion:
+
+color.adjust($color, $hue: 30deg)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: call(get-function(adjust-hue), red, 30deg)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  call()
+  ,
+1 | a {b: call(get-function(adjust-hue), red, 30deg)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+Additionally, 2 similar warnings were suppressed!
+
+<===>
+================================================================================
 <===> css_copy/input.scss
 $list: (get-function(foo, $css: true), 1);
 a {b: call(nth($list, 1), 1)}
 <===> css_copy/output.css
+a {
+  b: foo(1);
+}
+
+<===> css_copy/output-libsass.css
 a {
   b: foo(1);
 }
@@ -101,9 +151,31 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:7  root stylesheet
 
+<===> css_copy/warning-libsass
+DEPRECATION WARNING on line 1, column 9 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | $list: (get-function(foo, $css: true), 1);
+  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:9  root stylesheet
+
+Additionally, 2 similar warnings were suppressed!
+
+<===>
+================================================================================
 <===> darken/input.scss
 a {b: call(get-function(darken), red, 10%)}
 <===> darken/output.css
+a {
+  b: #cc0000;
+}
+
+<===> darken/output-libsass.css
 a {
   b: #cc0000;
 }
@@ -155,9 +227,55 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 1:7  root stylesheet
 
+<===> darken/warning-libsass
+DEPRECATION WARNING on line 1, column 12 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(darken), red, 10%)}
+  |            ^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:12  call()
+  ,
+1 | a {b: call(get-function(darken), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7   root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+darken() is deprecated. Suggestions:
+
+color.scale($color, $lightness: -20%)
+color.adjust($color, $lightness: -10%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: call(get-function(darken), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  call()
+  ,
+1 | a {b: call(get-function(darken), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+Additionally, 2 similar warnings were suppressed!
+
+<===>
+================================================================================
 <===> desaturate/input.scss
 a {b: call(get-function(desaturate), red, 10%)}
 <===> desaturate/output.css
+a {
+  b: rgb(95%, 5%, 5%);
+}
+
+<===> desaturate/output-libsass.css
 a {
   b: rgb(95%, 5%, 5%);
 }
@@ -209,9 +327,55 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 1:7  root stylesheet
 
+<===> desaturate/warning-libsass
+DEPRECATION WARNING on line 1, column 12 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(desaturate), red, 10%)}
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:12  call()
+  ,
+1 | a {b: call(get-function(desaturate), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7   root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+desaturate() is deprecated. Suggestions:
+
+color.scale($color, $saturation: -10%)
+color.adjust($color, $saturation: -10%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: call(get-function(desaturate), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  call()
+  ,
+1 | a {b: call(get-function(desaturate), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+Additionally, 2 similar warnings were suppressed!
+
+<===>
+================================================================================
 <===> lighten/input.scss
 a {b: call(get-function(lighten), red, 10%)}
 <===> lighten/output.css
+a {
+  b: #ff3333;
+}
+
+<===> lighten/output-libsass.css
 a {
   b: #ff3333;
 }
@@ -263,9 +427,55 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 1:7  root stylesheet
 
+<===> lighten/warning-libsass
+DEPRECATION WARNING on line 1, column 12 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(lighten), red, 10%)}
+  |            ^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:12  call()
+  ,
+1 | a {b: call(get-function(lighten), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7   root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+lighten() is deprecated. Suggestions:
+
+color.scale($color, $lightness: 20%)
+color.adjust($color, $lightness: 10%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: call(get-function(lighten), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  call()
+  ,
+1 | a {b: call(get-function(lighten), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+Additionally, 2 similar warnings were suppressed!
+
+<===>
+================================================================================
 <===> saturate/input.scss
 a {b: call(get-function(saturate), #c66, 10%)}
 <===> saturate/output.css
+a {
+  b: rgb(84%, 36%, 36%);
+}
+
+<===> saturate/output-libsass.css
 a {
   b: rgb(84%, 36%, 36%);
 }
@@ -317,9 +527,55 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 1:7  root stylesheet
 
+<===> saturate/warning-libsass
+DEPRECATION WARNING on line 1, column 12 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(saturate), #c66, 10%)}
+  |            ^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:12  call()
+  ,
+1 | a {b: call(get-function(saturate), #c66, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7   root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+saturate() is deprecated. Suggestions:
+
+color.scale($color, $saturation: 20%)
+color.adjust($color, $saturation: 10%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: call(get-function(saturate), #c66, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  call()
+  ,
+1 | a {b: call(get-function(saturate), #c66, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+Additionally, 2 similar warnings were suppressed!
+
+<===>
+================================================================================
 <===> saturate_css/input.scss
 a {b: call(get-function(saturate), 50%)}
 <===> saturate_css/output.css
+a {
+  b: saturate(50%);
+}
+
+<===> saturate_css/output-libsass.css
 a {
   b: saturate(50%);
 }
@@ -347,10 +603,37 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
+<===> saturate_css/warning-libsass
+DEPRECATION WARNING on line 1, column 12 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(saturate), 50%)}
+  |            ^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:12  call()
+  ,
+1 | a {b: call(get-function(saturate), 50%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7   root stylesheet
+
+Additionally, one similar warning was suppressed!
+
+<===>
+================================================================================
 <===> variable/input.scss
 $fn: get-function(lighten);
 a {b: call($fn, red, 30%)}
 <===> variable/output.css
+a {
+  b: #ff9999;
+}
+
+<===> variable/output-libsass.css
 a {
   b: #ff9999;
 }
@@ -402,3 +685,36 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 2:7  root stylesheet
 
+<===> variable/warning-libsass
+DEPRECATION WARNING on line 1, column 6 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | $fn: get-function(lighten);
+  |      ^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:6  root stylesheet
+
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+lighten() is deprecated. Suggestions:
+
+color.scale($color, $lightness: 60%)
+color.adjust($color, $lightness: 30%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: call($fn, red, 30%)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  call()
+  ,
+2 | a {b: call($fn, red, 30%)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+Additionally, 2 similar warnings were suppressed!

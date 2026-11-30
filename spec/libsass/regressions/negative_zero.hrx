@@ -18,6 +18,16 @@ a {
   srgb: color(srgb 0 0 0);
 }
 
+<===> color/nan/output-libsass.css
+a {
+  lch: lch(50% 10 0deg);
+  oklch: oklch(50% 0.1 0deg);
+  hsl: hsl(0, 50%, 50%);
+  srgb: color(srgb 0 0 0);
+}
+
+<===>
+================================================================================
 <===> color/polar/input.scss
 @use 'sass:color';
 a {
@@ -32,6 +42,15 @@ a {
   hsl: hsl(0, 0%, 0%);
 }
 
+<===> color/polar/output-libsass.css
+a {
+  lch: lch(0% 0 0deg);
+  hue: 0deg;
+  hsl: hsl(0, 0%, 0%);
+}
+
+<===>
+================================================================================
 <===> color/rgb/input.scss
 @use 'sass:color';
 a {
@@ -46,6 +65,15 @@ a {
   red: 0;
 }
 
+<===> color/rgb/output-libsass.css
+a {
+  rgb: rgb(0, 0, 0);
+  rgba: rgba(0, 0, 0, 0.5);
+  red: 0;
+}
+
+<===>
+================================================================================
 <===> modulo/input.scss
 a {
   b: -0 % -1;
@@ -57,6 +85,14 @@ a {
   c: 0;
 }
 
+<===> modulo/output-libsass.css
+a {
+  b: 0;
+  c: 0;
+}
+
+<===>
+================================================================================
 <===> rounding/calc/input.scss
 a {
   round: round(-0.4);
@@ -72,6 +108,16 @@ a {
   units: 0px;
 }
 
+<===> rounding/calc/output-libsass.css
+a {
+  round: 0;
+  up: 0;
+  to-zero: 0;
+  units: 0px;
+}
+
+<===>
+================================================================================
 <===> rounding/math/input.scss
 @use 'sass:math';
 a {

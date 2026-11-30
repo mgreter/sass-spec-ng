@@ -23,6 +23,16 @@ a {
   g: 2;
 }
 
+<===> call/output-libsass.css
+a {
+  b: 2;
+  c: 1;
+  d: b;
+  e: y;
+  f: yes;
+  g: 2;
+}
+
 <===> call/warning
 DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
 
@@ -58,3 +68,35 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 7:6  root stylesheet
 
+<===> call/warning-libsass
+DEPRECATION WARNING on line 8, column 6 of input.scss:
+The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+Suggestion: if(sass(true): 1; else: 2)
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+8 |   g: if(false, 1, 2);
+  |      ^^^^^^^^^^^^^^^
+  '
+    input.scss 8:6  root stylesheet
+
+DEPRECATION WARNING on line 7, column 11 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+7 |   f: call(get-function("if"), 0, yes, no);
+  |           ^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 7:11  call()
+  ,
+7 |   f: call(get-function("if"), 0, yes, no);
+  |      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 7:6   root stylesheet
+
+Additionally, one similar warning was suppressed!

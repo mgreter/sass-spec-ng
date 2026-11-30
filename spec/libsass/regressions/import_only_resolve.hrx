@@ -17,6 +17,15 @@ a {
   b: import-only;
 }
 
+<===> use_then_import/output-libsass.css
+a {
+  b: plain;
+}
+
+a {
+  b: import-only;
+}
+
 <===> use_then_import/warning
 DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
 
@@ -31,6 +40,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> use_then_import/warning-libsass
 <===> import_then_load_css/input.scss
 @use 'sass:meta';
 @import 'x';
@@ -40,6 +50,15 @@ a {b: plain}
 <===> import_then_load_css/x.import.scss
 a {b: import-only}
 <===> import_then_load_css/output.css
+a {
+  b: import-only;
+}
+
+c a {
+  b: plain;
+}
+
+<===> import_then_load_css/output-libsass.css
 a {
   b: import-only;
 }
@@ -62,6 +81,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 <===>
 ================================================================================
 
+<===> import_then_load_css/warning-libsass
 <===> load_css_then_import/input.scss
 @use 'sass:meta';
 c {@include meta.load-css('x')}
@@ -71,6 +91,15 @@ a {b: plain}
 <===> load_css_then_import/x.import.scss
 a {b: import-only}
 <===> load_css_then_import/output.css
+c a {
+  b: plain;
+}
+
+a {
+  b: import-only;
+}
+
+<===> load_css_then_import/output-libsass.css
 c a {
   b: plain;
 }
@@ -90,3 +119,4 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 3:9  root stylesheet
 
+<===> load_css_then_import/warning-libsass

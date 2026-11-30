@@ -25,6 +25,18 @@ with dart-sass 1.93.1.
   }
 }
 
+<===> media/output-libsass.css
+@media screen {
+  .x {
+    /* in media
+       seven
+    */
+    y: z;
+  }
+}
+
+<===>
+================================================================================
 <===> nested/input.scss
 a {
   /* nested
@@ -40,6 +52,16 @@ a {
   b: c;
 }
 
+<===> nested/output-libsass.css
+a {
+  /* nested
+     three
+     three */
+  b: c;
+}
+
+<===>
+================================================================================
 <===> nested_deeper_start/input.scss
 a {
   b: c;
@@ -59,6 +81,18 @@ a {
   d: e;
 }
 
+<===> nested_deeper_start/output-libsass.css
+a {
+  b: c;
+  /* deep start
+  four
+       nine
+    */
+  d: e;
+}
+
+<===>
+================================================================================
 <===> preserved/input.scss
 /*!
  * preserved
@@ -76,6 +110,18 @@ a {
   b: c;
 }
 
+<===> preserved/output-libsass.css
+/*!
+ * preserved
+ *
+ *   indented
+ */
+a {
+  b: c;
+}
+
+<===>
+================================================================================
 <===> top_level/input.scss
 /* ==========
    #TOP
@@ -89,6 +135,16 @@ a {
   b: c;
 }
 
+<===> top_level/output-libsass.css
+/* ==========
+   #TOP
+   ========== */
+a {
+  b: c;
+}
+
+<===>
+================================================================================
 <===> top_level_less_indented/input.scss
 /* first
   two
@@ -104,6 +160,17 @@ a {
   b: c;
 }
 
+<===> top_level_less_indented/output-libsass.css
+/* first
+  two
+    four
+*/
+a {
+  b: c;
+}
+
+<===>
+================================================================================
 <===> trailing/input.scss
 a {
   b: c; /* trailing

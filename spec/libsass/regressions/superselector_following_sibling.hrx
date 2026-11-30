@@ -12,6 +12,13 @@ with a descendant combinator in the middle (no combinator) crashed libsass
   x: y;
 }
 
+<===> extend/output-libsass.css
+.a ~ .b, .a ~ .c .d, .a ~ .c .e {
+  x: y;
+}
+
+<===>
+================================================================================
 <===> function/child/input.scss
 @use "sass:selector";
 a {b: selector.is-superselector(".a ~ .b", ".a ~ .c > .d")}
@@ -20,6 +27,13 @@ a {
   b: false;
 }
 
+<===> function/child/output-libsass.css
+a {
+  b: false;
+}
+
+<===>
+================================================================================
 <===> function/descendant/input.scss
 @use "sass:selector";
 a {b: selector.is-superselector(".a ~ .b", ".a ~ .c .d")}
@@ -28,6 +42,13 @@ a {
   b: false;
 }
 
+<===> function/descendant/output-libsass.css
+a {
+  b: false;
+}
+
+<===>
+================================================================================
 <===> function/sibling/input.scss
 @use "sass:selector";
 a {b: selector.is-superselector(".a ~ .b", ".a ~ .c ~ .d")}

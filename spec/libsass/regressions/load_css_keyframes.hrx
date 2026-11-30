@@ -21,6 +21,21 @@
   d: e;
 }
 
+<===> nested/output-libsass.css
+@keyframes spin {
+  from {
+    a: b;
+  }
+  to {
+    a: c;
+  }
+}
+.x .y {
+  d: e;
+}
+
+<===>
+================================================================================
 <===> root/input.scss
 @use "sass:meta";
 @include meta.load-css("kf");

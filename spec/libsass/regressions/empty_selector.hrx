@@ -17,6 +17,13 @@ Error: expected end of rule.
 
 <===>
 ================================================================================
+<===> error/unclosed/multiline/error-libsass
+Error: expected end of rule.
+  ,
+2 |   b: c;
+  |        ^
+  '
+  input.scss 2:8  root stylesheet
 <===> error/unclosed/nested/input.scss
 a {b {c: d}
 <===> error/unclosed/nested/error
@@ -29,6 +36,13 @@ Error: expected end of rule.
 
 <===>
 ================================================================================
+<===> error/unclosed/nested/error-libsass
+Error: expected end of rule.
+  ,
+1 | a {b {c: d}
+  |            ^
+  '
+  input.scss 1:12  root stylesheet
 <===> error/unrecognized/after_declaration/input.scss
 a {b: c; !x}
 <===> error/unrecognized/after_declaration/error
@@ -41,6 +55,13 @@ Error: unrecognized syntax
 
 <===>
 ================================================================================
+<===> error/unrecognized/after_declaration/error-libsass
+Error: unrecognized syntax
+  ,
+1 | a {b: c; !x}
+  |          ^^
+  '
+  input.scss 1:10  root stylesheet
 <===> error/unrecognized/first/input.scss
 a { !x }
 <===> error/unrecognized/first/error

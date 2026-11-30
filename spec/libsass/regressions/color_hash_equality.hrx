@@ -44,6 +44,25 @@ a {
   i1: 1;
 }
 
+<===> equality_and_map_keys/output-libsass.css
+a {
+  m1: 1;
+  m2: 1;
+  m3: 1;
+  m4: 1;
+  m5: 1;
+  m6: 1;
+  e1: true;
+  e2: false;
+  e3: false;
+  e4: true;
+  e5: false;
+  e6: true;
+  e7: false;
+  e8: true;
+  i1: 1;
+}
+
 <===> equality_and_map_keys/warning
 DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
 Use list.index instead.
@@ -56,3 +75,15 @@ More info and automated migrator: https://sass-lang.com/d/import
    '
     input.scss 19:7  root stylesheet
 
+<===> equality_and_map_keys/warning-libsass
+DEPRECATION WARNING on line 19, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use list.index instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   ,
+19 |   i1: index(rgb(255,0,0) blue, hsl(0,100%,50%));
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   '
+    input.scss 19:7  root stylesheet

@@ -26,6 +26,16 @@ a {
   x: local;
 }
 
+<===> local_member/keeps_module_member/output-libsass.css
+a {
+  b: left;
+  c: local;
+  x: left;
+  x: local;
+}
+
+<===>
+================================================================================
 <===> unused_conflict/local_member/input.scss
 @use "left" as *;
 @use "right" as *;
@@ -44,6 +54,13 @@ a {
   b: local;
 }
 
+<===> unused_conflict/local_member/output-libsass.css
+a {
+  b: local;
+}
+
+<===>
+================================================================================
 <===> unused_conflict/namespaced/input.scss
 @use "left" as *;
 @use "right" as *;
@@ -68,6 +85,15 @@ a {
   x: right;
 }
 
+<===> unused_conflict/namespaced/output-libsass.css
+a {
+  b: right;
+  c: right;
+  x: right;
+}
+
+<===>
+================================================================================
 <===> unused_conflict/unused/input.scss
 @use "left" as *;
 @use "right" as *;

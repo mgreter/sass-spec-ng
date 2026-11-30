@@ -18,6 +18,16 @@ a {
   --e: "q'q";
 }
 
+<===> custom_property/output-libsass.css
+a {
+  --b: 'x';
+  --c: 'a2b';
+  --d: 'it\'s';
+  --e: "q'q";
+}
+
+<===>
+================================================================================
 <===> special_function/input.scss
 a {
   b: type('x' "y");
@@ -29,6 +39,14 @@ a {
   c: -a-calc('d');
 }
 
+<===> special_function/output-libsass.css
+a {
+  b: type('x' "y");
+  c: -a-calc('d');
+}
+
+<===>
+================================================================================
 <===> supports/input.scss
 @supports (--a: 'b') {
   c {d: e}
@@ -40,6 +58,15 @@ a {
   }
 }
 
+<===> supports/output-libsass.css
+@supports (--a: 'b') {
+  c {
+    d: e;
+  }
+}
+
+<===>
+================================================================================
 <===> unknown_at_rule/input.scss
 @foo 'bar' "baz";
 <===> unknown_at_rule/output.css
