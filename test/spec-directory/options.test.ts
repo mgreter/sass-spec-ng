@@ -59,10 +59,10 @@ describe('SpecDirectory options', () => {
     }
   });
 
-  it('defaults Dart Sass and LibSass to expanded output', () => {
+  it('defaults each implementation to its native output style', () => {
     const options = SpecOptions.fromYaml('');
     expect(options.outputStyle('dart-sass')).toEqual('expanded');
-    expect(options.outputStyle('libsass')).toEqual('expanded');
+    expect(options.outputStyle('libsass')).toEqual('nested');
     expect(options.outputStyle('sass-mock')).toBeUndefined();
   });
 
