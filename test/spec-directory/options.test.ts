@@ -19,6 +19,7 @@ describe('SpecDirectory options', () => {
     expect(options.getMode('libsass')).toEqual('ignore');
     expect(options.precision()).toEqual(3);
     expect(options.outputStyle('dart-sass')).toEqual('compressed');
+    expect(options.outputStyle('libsass')).toEqual('compressed');
   });
 
   it('overrides parent options correctly', async () => {
@@ -56,6 +57,13 @@ describe('SpecDirectory options', () => {
       expect(options.outputStyle('dart-sass')).toBeUndefined();
       expect(options.outputStyle('libsass')).toEqual(style);
     }
+  });
+
+  it('defaults Dart Sass and LibSass to expanded output', () => {
+    const options = SpecOptions.fromYaml('');
+    expect(options.outputStyle('dart-sass')).toEqual('expanded');
+    expect(options.outputStyle('libsass')).toEqual('expanded');
+    expect(options.outputStyle('sass-mock')).toBeUndefined();
   });
 
   it('rejects unknown output styles', () => {
