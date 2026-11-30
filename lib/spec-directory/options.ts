@@ -5,7 +5,10 @@ export interface OptionsData {
   ':todo'?: string[];
   ':warning_todo'?: string[];
   ':precision'?: number;
+  ':output_style'?: OutputStyle;
 }
+
+export type OutputStyle = 'expanded' | 'compressed' | 'nested' | 'compact';
 
 // A key for an option type represented by an array of supported implementations
 export type OptionKey = ':ignore_for' | ':todo' | ':warning_todo';
@@ -23,14 +26,28 @@ export default class SpecOptions {
   get isEmpty(): boolean {
     return Object.entries(this.data).every(([key, value]) =>
       // Check whether each entry is set to its default value.
-      key === ':precision' ? value === 10 : value.length === 0,
+      key === ':precision'
+        ? value === 10
+        : key === ':output_style'
+          ? value === undefined
+          : (value as string[]).length === 0,
     );
   }
 
   /** Create SpecOptions from yaml contents (as a string) */
   static fromYaml(content: string): SpecOptions {
-    // TODO validate
-    return new SpecOptions((yaml.load(content) ?? {}) as OptionsData);
+    const data = (yaml.load(content) ?? {}) as OptionsData;
+    const outputStyle = data[':output_style'];
+    if (
+      outputStyle !== undefined &&
+      outputStyle !== 'expanded' &&
+      outputStyle !== 'compressed' &&
+      outputStyle !== 'nested' &&
+      outputStyle !== 'compact'
+    ) {
+      throw new Error(`Unknown :output_style value: ${outputStyle}`);
+    }
+    return new SpecOptions(data);
   }
 
   /** Create new SpecOptions by merging this with other options */
@@ -44,6 +61,8 @@ export default class SpecOptions {
       ':todo': mergeOption(':todo'),
       ':warning_todo': mergeOption(':warning_todo'),
       ':precision': other.data[':precision'] ?? this.data[':precision'],
+      ':output_style':
+        other.data[':output_style'] ?? this.data[':output_style'],
     });
   }
 
@@ -71,6 +90,15 @@ export default class SpecOptions {
   /** Get the precision for this options object */
   precision(): number {
     return this.data[':precision'] ?? 10;
+  }
+
+  /** Return the output style supported by the given implementation. */
+  outputStyle(impl: string): OutputStyle | undefined {
+    const style = this.data[':output_style'];
+    if (impl === 'dart-sass' && (style === 'nested' || style === 'compact')) {
+      return undefined;
+    }
+    return style;
   }
 
   /** Return these options modified to add the given impl to the given option key */
