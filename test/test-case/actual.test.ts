@@ -178,11 +178,11 @@ OUTPUT
       await TestCase.create(dir, 'libsass', {compile, shutdown() {}});
       expect(compile).toHaveBeenCalledWith(
         expect.anything(),
-        expect.arrayContaining(['-t', 'compact']),
+        expect.arrayContaining(['--style', 'compact']),
       );
     });
 
-    it('defaults LibSass output to nested', async () => {
+    it('defaults LibSass output to expanded', async () => {
       const contents = `
 <===> input.scss
 stdout: OUTPUT
@@ -199,7 +199,7 @@ OUTPUT
       await TestCase.create(dir, 'libsass', {compile, shutdown() {}});
       expect(compile).toHaveBeenCalledWith(
         expect.anything(),
-        expect.arrayContaining(['-t', 'nested']),
+        expect.arrayContaining(['--style', 'expanded']),
       );
     });
   });
