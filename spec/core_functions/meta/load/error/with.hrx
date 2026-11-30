@@ -588,6 +588,7 @@ Error: $a was not declared with !default in the @used module.
   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:5  root stylesheet
+
 <===> through_forward/with/error-libsass
 Error: $a was not declared with !default in the @used module.
   ,

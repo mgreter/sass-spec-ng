@@ -24,8 +24,7 @@ a {
   neg-zero-by-neg-zero: calc(NaN);
   nan-by-neg-zero: calc(NaN);
 }
-<===>
-================================================================================
+
 <===> negative_zero_with_unit/input.scss
 @use "sass:math";
 $nz: -1 * 0;

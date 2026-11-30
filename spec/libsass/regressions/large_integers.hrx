@@ -34,11 +34,18 @@ a {
   nth-normal: 30;
   random-big: true;
 }
-<===>
-================================================================================
+
 <===> error/nth_big/input.scss
 @use "sass:list";
 a {b: list.nth(10 20 30, 3000000000)}
+<===> error/nth_big/error-dart-sass
+Error: $n: Invalid index 3000000000 for a list with 3 elements.
+  ,
+2 | a {b: list.nth(10 20 30, 3000000000)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
 <===> error/nth_big/error-libsass
 Error: $n: Invalid index 3000000000 for a list with 3 elements.
   ,
@@ -52,6 +59,14 @@ Error: $n: Invalid index 3000000000 for a list with 3 elements.
 <===> error/nth_negative_big/input.scss
 @use "sass:list";
 a {b: list.nth(10 20 30, -2147483648)}
+<===> error/nth_negative_big/error-dart-sass
+Error: $n: Invalid index -2147483648 for a list with 3 elements.
+  ,
+2 | a {b: list.nth(10 20 30, -2147483648)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
 <===> error/nth_negative_big/error-libsass
 Error: $n: Invalid index -2147483648 for a list with 3 elements.
   ,
@@ -65,6 +80,14 @@ Error: $n: Invalid index -2147483648 for a list with 3 elements.
 <===> error/set_nth_big/input.scss
 @use "sass:list";
 a {b: list.set-nth(10 20 30, 4294967297, x)}
+<===> error/set_nth_big/error-dart-sass
+Error: $n: Invalid index 4294967297 for a list with 3 elements.
+  ,
+2 | a {b: list.set-nth(10 20 30, 4294967297, x)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
 <===> error/set_nth_big/error-libsass
 Error: $n: Invalid index 4294967297 for a list with 3 elements.
   ,

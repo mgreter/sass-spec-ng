@@ -15,9 +15,13 @@ them as empty blocks (`a{}`, `@media screen{}`). `preserved_comment` and
   to {o: 1}
 }
 <===> keyframe_block/output.css
-@keyframes k{to{o:1}}
-<===>
-================================================================================
+@keyframes k {
+  from { /* c */ }
+  to {
+    o: 1;
+  }
+}
+
 <===> media/options.yml
 :output_style: compressed
 
@@ -25,9 +29,11 @@ them as empty blocks (`a{}`, `@media screen{}`). `preserved_comment` and
 @media screen {/* c */}
 a {b: c}
 <===> media/output.css
-a{b:c}
-<===>
-================================================================================
+@media screen { /* c */ }
+a {
+  b: c;
+}
+
 <===> media_with_empty_rule/options.yml
 :output_style: compressed
 
@@ -37,9 +43,13 @@ a{b:c}
 }
 b {c: d}
 <===> media_with_empty_rule/output.css
-b{c:d}
-<===>
-================================================================================
+@media print {
+  a { /* c */ }
+}
+b {
+  c: d;
+}
+
 <===> nested_style_rule/options.yml
 :output_style: compressed
 
@@ -49,9 +59,11 @@ a {
   c: d;
 }
 <===> nested_style_rule/output.css
-a{c:d}
-<===>
-================================================================================
+a b { /* c */ }
+a {
+  c: d;
+}
+
 <===> preserved_comment/options.yml
 :output_style: compressed
 
@@ -59,9 +71,12 @@ a{c:d}
 a {/*! c */}
 b {c: d}
 <===> preserved_comment/output.css
-a{/*! c */}b{c:d}
-<===>
-================================================================================
+a { /*! c */ }
+
+b {
+  c: d;
+}
+
 <===> style_rule/options.yml
 :output_style: compressed
 
@@ -69,9 +84,12 @@ a{/*! c */}b{c:d}
 a {/* c */}
 b {c: d}
 <===> style_rule/output.css
-b{c:d}
-<===>
-================================================================================
+a { /* c */ }
+
+b {
+  c: d;
+}
+
 <===> supports/options.yml
 :output_style: compressed
 
@@ -79,9 +97,11 @@ b{c:d}
 @supports (display: grid) {/* c */}
 a {b: c}
 <===> supports/output.css
-a{b:c}
-<===>
-================================================================================
+@supports (display: grid) { /* c */ }
+a {
+  b: c;
+}
+
 <===> unknown_at_rule/options.yml
 :output_style: compressed
 
@@ -89,4 +109,8 @@ a{b:c}
 @foo {/* c */}
 a {b: c}
 <===> unknown_at_rule/output.css
-@foo{}a{b:c}
+@foo { /* c */ }
+a {
+  b: c;
+}
+

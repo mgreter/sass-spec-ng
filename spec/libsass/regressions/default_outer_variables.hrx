@@ -23,6 +23,18 @@ b {
 d {
   e: outer;
 }
+
+<===> import/forward_after_change/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | @import "midstream";
+  |         ^^^^^^^^^^^
+  '
+    input.scss 2:9  root stylesheet
+
 <===>
 ================================================================================
 <===> import/forward_nested_scope/input.scss
@@ -40,6 +52,18 @@ b {c: $a}
 x b {
   c: local;
 }
+
+<===> import/forward_nested_scope/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+3 |   @import "midstream";
+  |           ^^^^^^^^^^^
+  '
+    input.scss 3:11  root stylesheet
+
 <===>
 ================================================================================
 <===> import/use_outer_variable/input.scss
@@ -54,6 +78,18 @@ b {c: $a}
 b {
   c: original;
 }
+
+<===> import/use_outer_variable/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | @import "midstream";
+  |         ^^^^^^^^^^^
+  '
+    input.scss 2:9  root stylesheet
+
 <===>
 ================================================================================
 <===> use/outer_variable/input.scss

@@ -20,8 +20,7 @@ a {
   index: 1;
   distinct: 2;
 }
-<===>
-================================================================================
+
 <===> number_keys/input.scss
 // Map lookups must agree with `==` for numbers
 @use "sass:list";
@@ -64,8 +63,7 @@ a {
   index-units: 2;
   nested-key: found;
 }
-<===>
-================================================================================
+
 <===> calculation_keys/input.scss
 // Calculations are equal if they have the same name and arguments
 @use "sass:list";

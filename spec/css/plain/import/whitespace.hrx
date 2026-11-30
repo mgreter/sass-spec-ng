@@ -9,9 +9,9 @@ More info and automated migrator: https://sass-lang.com/d/import
 
   ,
 1 | @import
-  |         ^
+  |        ^
   '
-    input.sass 1:9  root stylesheet
+    input.sass 1:8  root stylesheet
 
 WARNING: This selector doesn't have any properties and won't be rendered.
 
@@ -24,9 +24,9 @@ WARNING: This selector doesn't have any properties and won't be rendered.
 Error: This file is already being loaded.
   ,
 1 | @import
-  |         ^
+  |        ^
   '
-  input.sass 1:9  root stylesheet
+  input.sass 1:8  root stylesheet
 
 <===> error/after_import/sass/error-libsass
 Error: This file is already being loaded.

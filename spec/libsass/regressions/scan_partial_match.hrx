@@ -7,6 +7,14 @@ to report these errors one column too far to the right.
 <===> silent_comment_then_loud_comment/input.scss
 // c
 /* d */ a {b: (}
+<===> silent_comment_then_loud_comment/error-dart-sass
+Error: expected ")".
+  ,
+2 | /* d */ a {b: (}
+  |                ^
+  '
+  input.scss 2:16  root stylesheet
+
 <===> silent_comment_then_loud_comment/error-libsass
 Error: expected ")".
   ,
@@ -18,6 +26,14 @@ Error: expected ")".
 ================================================================================
 <===> bom_prefix_one_byte/input.scss
 Ａ {b: (}
+<===> bom_prefix_one_byte/error-dart-sass
+Error: expected ")".
+  ,
+1 | Ａ {b: (}
+  |        ^
+  '
+  input.scss 1:8  root stylesheet
+
 <===> bom_prefix_one_byte/error-libsass
 Error: expected ")".
   ,
@@ -29,6 +45,14 @@ Error: expected ")".
 ================================================================================
 <===> bom_prefix_two_bytes/input.scss
 ﻀ {b: (}
+<===> bom_prefix_two_bytes/error-dart-sass
+Error: expected ")".
+  ,
+1 | ﻀ {b: (}
+  |        ^
+  '
+  input.scss 1:8  root stylesheet
+
 <===> bom_prefix_two_bytes/error-libsass
 Error: expected ")".
   ,

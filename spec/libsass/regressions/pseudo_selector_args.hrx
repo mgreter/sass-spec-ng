@@ -15,8 +15,7 @@ prepended. Expected output generated with dart-sass 1.93.1.
     x: y;
   }
 }
-<===>
-================================================================================
+
 <===> indented/several/input.scss
 @media (min-width: 1px) {
   .a:not(.b, .c):has(> .d ~ .e), .f ::slotted(.g) {x: y}
@@ -27,8 +26,7 @@ prepended. Expected output generated with dart-sass 1.93.1.
     x: y;
   }
 }
-<===>
-================================================================================
+
 <===> indented/line_break/input.scss
 @media (min-width: 1px) {
   .a:is(.b,
@@ -42,8 +40,7 @@ prepended. Expected output generated with dart-sass 1.93.1.
     x: y;
   }
 }
-<===>
-================================================================================
+
 <===> indented/extended/input.scss
 @media (min-width: 1px) {
   .a {x: y}
@@ -55,8 +52,7 @@ prepended. Expected output generated with dart-sass 1.93.1.
     x: y;
   }
 }
-<===>
-================================================================================
+
 <===> nth_child_of/implicit_parent/input.scss
 div {
   .a:nth-child(2n of .b) {x: 1}
@@ -73,8 +69,7 @@ div .a:nth-last-child(odd of .b, .c) {
 div .a:nth-child(2n of .b .c) {
   x: 3;
 }
-<===>
-================================================================================
+
 <===> nth_child_of/explicit_parent/input.scss
 div {
   .a:nth-child(2n of &) {x: 1}
@@ -87,8 +82,7 @@ div {
 .a:nth-child(2n of div .b) {
   x: 2;
 }
-<===>
-================================================================================
+
 <===> nth_child_of/indented/input.scss
 @media (min-width: 1px) {
   div {
@@ -103,8 +97,7 @@ div {
     x: y;
   }
 }
-<===>
-================================================================================
+
 <===> nth_child_of/selector_nest/input.scss
 @use "sass:selector";
 a {

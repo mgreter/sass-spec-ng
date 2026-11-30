@@ -14,8 +14,7 @@ a {
   b: false;
   c: true;
 }
-<===>
-================================================================================
+
 <===> equal/empty/input.scss
 @function args($a...) {@return $a}
 a {b: args() == args(); c: args() == ()}
@@ -24,8 +23,7 @@ a {
   b: true;
   c: false;
 }
-<===>
-================================================================================
+
 <===> equal/list/input.scss
 @function args($a...) {@return $a}
 a {b: args(1, 2) == (1, 2); c: (1, 2) == args(1, 2); d: args(1, 2) == (1 2)}
@@ -35,8 +33,7 @@ a {
   c: true;
   d: false;
 }
-<===>
-================================================================================
+
 <===> equal/same_elements/input.scss
 @function args($a...) {@return $a}
 a {b: args(1, 2) == args(1, 2)}
@@ -44,8 +41,7 @@ a {b: args(1, 2) == args(1, 2)}
 a {
   b: true;
 }
-<===>
-================================================================================
+
 <===> index/input.scss
 @use "sass:list";
 @function args($a...) {@return $a}
@@ -54,8 +50,7 @@ a {b: list.index((args(1), args(2)), args(2))}
 a {
   b: 2;
 }
-<===>
-================================================================================
+
 <===> keywords/ignored/input.scss
 @use "sass:meta";
 @function args($a...) {$_: meta.keywords($a); @return $a}
@@ -66,8 +61,7 @@ a {
   c: true;
   d: true;
 }
-<===>
-================================================================================
+
 <===> keywords/list/input.scss
 @use "sass:meta";
 @function args($a...) {$_: meta.keywords($a); @return $a}
@@ -76,8 +70,7 @@ a {b: args(1, $x: 2) == (1,)}
 a {
   b: true;
 }
-<===>
-================================================================================
+
 <===> map_key/arglist_lookup/input.scss
 @use "sass:map";
 @function args($a...) {@return $a}
@@ -87,8 +80,7 @@ a {b: map.get($m, args(1, 2))}
 a {
   b: found;
 }
-<===>
-================================================================================
+
 <===> map_key/keywords/input.scss
 @use "sass:map";
 @use "sass:meta";
@@ -99,8 +91,7 @@ a {b: map.get($m, args(1, 2, $x: 3))}
 a {
   b: found;
 }
-<===>
-================================================================================
+
 <===> map_key/list_lookup/input.scss
 @use "sass:map";
 @function args($a...) {@return $a}

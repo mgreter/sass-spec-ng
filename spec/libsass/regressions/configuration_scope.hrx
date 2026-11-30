@@ -16,8 +16,7 @@ b {c: $x}
 b {
   c: configured;
 }
-<===>
-================================================================================
+
 <===> through_import/input.scss
 @use "midstream" with ($x: configured);
 <===> through_import/_midstream.scss
@@ -29,6 +28,19 @@ b {c: $x}
 b {
   c: configured;
 }
+
+<===> through_import/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @import "upstream";
+  |         ^^^^^^^^^^
+  '
+    _midstream.scss 1:9  @use
+    input.scss 1:1       root stylesheet
+
 <===>
 ================================================================================
 <===> use_without_with/input.scss
@@ -43,8 +55,7 @@ b {c: $x}
 b {
   c: original;
 }
-<===>
-================================================================================
+
 <===> error/through_load_css/input.scss
 @use "sass:meta";
 @include meta.load-css("midstream", $with: (x: configured));
@@ -60,6 +71,7 @@ Error: $x was not declared with !default in the @used module.
   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:1  root stylesheet
+
 <===> error/through_load_css/error-libsass
 Error: $x was not declared with !default in the @used module.
   ,
@@ -88,6 +100,7 @@ Error: This variable was not declared with !default in the @used module.
   |                        ^^^^^^^^^^^^^^
   '
   input.scss 1:24  root stylesheet
+
 <===> error/through_use/error-libsass
 Error: $x was not declared with !default in the @used module.
   ,
@@ -118,6 +131,7 @@ Error: This variable was not declared with !default in the @used module.
   |                        ^^^^^^^^^^^^^^
   '
   input.scss 1:24  root stylesheet
+
 <===> error/through_use_and_forward/error-libsass
 Error: $x was not declared with !default in the @used module.
   ,

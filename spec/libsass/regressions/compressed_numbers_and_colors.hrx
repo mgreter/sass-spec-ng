@@ -17,27 +17,31 @@ a {
   c: calc(1px - 0.5%);
 }
 <===> calc/additive/output.css
-a{b:calc(.5px + 1%);c:calc(1px - .5%)}
-<===>
-================================================================================
+a {
+  b: calc(0.5px + 1%);
+  c: calc(1px - 0.5%);
+}
+
 <===> calc/multiplicative/options.yml
 :output_style: compressed
 
 <===> calc/multiplicative/input.scss
 a {b: calc(2px * var(--x) / 3)}
 <===> calc/multiplicative/output.css
-a{b:calc(2px*var(--x)/3)}
-<===>
-================================================================================
+a {
+  b: calc(2px * var(--x) / 3);
+}
+
 <===> calc/nested/options.yml
 :output_style: compressed
 
 <===> calc/nested/input.scss
 a {b: calc((1px + 2%) * 3)}
 <===> calc/nested/output.css
-a{b:calc((1px + 2%)*3)}
-<===>
-================================================================================
+a {
+  b: calc((1px + 2%) * 3);
+}
+
 <===> color/alpha/options.yml
 :output_style: compressed
 
@@ -50,9 +54,14 @@ a {
   f: rgb(10 20 30 / 50%);
 }
 <===> color/alpha/output.css
-a{b:rgba(0,0,0,0);c:rgba(10,20,30,.5);d:rgba(25%,75%,25%,.3);e:rgba(0,0,0,0);f:rgba(10,20,30,.5)}
-<===>
-================================================================================
+a {
+  b: rgba(0, 0, 0, 0);
+  c: rgba(10, 20, 30, 0.5);
+  d: hsla(120, 50%, 50%, 0.3);
+  e: transparent;
+  f: rgba(10, 20, 30, 0.5);
+}
+
 <===> color/hwb/options.yml
 :output_style: compressed
 
@@ -62,9 +71,11 @@ a {
   c: hwb(0 0% 0%);
 }
 <===> color/hwb/output.css
-a{b:rgba(10%,80%,10%,.5);c:red}
-<===>
-================================================================================
+a {
+  b: hsla(120, 77.7777777778%, 45%, 0.5);
+  c: red;
+}
+
 <===> color/in_lists/options.yml
 :output_style: compressed
 
@@ -74,9 +85,11 @@ a {
   c: (#000, #fff);
 }
 <===> color/in_lists/output.css
-a{b:1px solid #fff;c:#000,#fff}
-<===>
-================================================================================
+a {
+  b: 1px solid #ffffff;
+  c: #000, #fff;
+}
+
 <===> color/lab_oklch/options.yml
 :output_style: compressed
 
@@ -87,9 +100,12 @@ a {
   d: color(srgb 0.1 0.2 0.3 / 0.4);
 }
 <===> color/lab_oklch/output.css
-a{b:lab(50 20 30/.5);c:oklch(.6 .1 120/.5);d:color(srgb .1 .2 .3/.4)}
-<===>
-================================================================================
+a {
+  b: lab(50% 20 30 / 0.5);
+  c: oklch(60% 0.1 120deg / 0.5);
+  d: color(srgb 0.1 0.2 0.3 / 0.4);
+}
+
 <===> color/mix/options.yml
 :output_style: compressed
 
@@ -97,9 +113,10 @@ a{b:lab(50 20 30/.5);c:oklch(.6 .1 120/.5);d:color(srgb .1 .2 .3/.4)}
 @use "sass:color";
 a {b: color.mix(red, blue)}
 <===> color/mix/output.css
-a{b:rgb(50%,0%,50%)}
-<===>
-================================================================================
+a {
+  b: rgb(50%, 0%, 50%);
+}
+
 <===> color/names_and_hex/options.yml
 :output_style: compressed
 
@@ -116,9 +133,18 @@ a {
   j: #f0ffff;
 }
 <===> color/names_and_hex/output.css
-a{b:red;c:navy;d:#fff;e:silver;f:#123456;g:#fafad2;h:#abc;i:#000;j:azure}
-<===>
-================================================================================
+a {
+  b: #ff0000;
+  c: #000080;
+  d: white;
+  e: #c0c0c0;
+  f: #123456;
+  g: lightgoldenrodyellow;
+  h: #aabbcc;
+  i: black;
+  j: #f0ffff;
+}
+
 <===> color/shortest/options.yml
 :output_style: compressed
 
@@ -129,18 +155,22 @@ a {
   d: hsl(120.5, 50%, 50%);
 }
 <===> color/shortest/output.css
-a{b:rgba(255,255,255,.123456);c:hsl(220,33.3333333333%,.8823529412%);d:hsl(120.5,50%,50%)}
-<===>
-================================================================================
+a {
+  b: rgba(255, 255, 255, 0.123456);
+  c: rgb(0.5882352941%, 0.7843137255%, 1.1764705882%);
+  d: hsl(120.5, 50%, 50%);
+}
+
 <===> number/interpolated/options.yml
 :output_style: compressed
 
 <===> number/interpolated/input.scss
 a {b: #{0.5}}
 <===> number/interpolated/output.css
-a{b:0.5}
-<===>
-================================================================================
+a {
+  b: 0.5;
+}
+
 <===> number/leading_zero/options.yml
 :output_style: compressed
 
@@ -153,9 +183,14 @@ a {
   f: 0.00000001;
 }
 <===> number/leading_zero/output.css
-a{b:.5px;c:.5 .25;d:.1,.2;e:1/.5;f:.00000001}
-<===>
-================================================================================
+a {
+  b: 0.5px;
+  c: 0.5 0.25;
+  d: 0.1, 0.2;
+  e: 1/0.5;
+  f: 0.00000001;
+}
+
 <===> number/negative/options.yml
 :output_style: compressed
 
@@ -166,9 +201,12 @@ a {
   d: -0.123456789012;
 }
 <===> number/negative/output.css
-a{b:-0.25em;c:-0.0000001;d:-.123456789}
-<===>
-================================================================================
+a {
+  b: -0.25em;
+  c: -0.0000001;
+  d: -0.123456789;
+}
+
 <===> number/no_rounding_needed/options.yml
 :output_style: compressed
 
@@ -179,9 +217,12 @@ a {
   d: -0.1234567891;
 }
 <===> number/no_rounding_needed/output.css
-a{b:0.1234567891;c:0.0000000001;d:-0.1234567891}
-<===>
-================================================================================
+a {
+  b: 0.1234567891;
+  c: 0.0000000001;
+  d: -0.1234567891;
+}
+
 <===> number/rounded/options.yml
 :output_style: compressed
 
@@ -193,4 +234,10 @@ a {
   e: -0.00000000004;
 }
 <===> number/rounded/output.css
-a{b:.1234567891;c:.0000000001;d:1;e:0}
+a {
+  b: 0.1234567891;
+  c: 0.0000000001;
+  d: 1;
+  e: 0;
+}
+

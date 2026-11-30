@@ -22,8 +22,7 @@ a {
   b: 1cm;
   t: 1000ms;
 }
-<===>
-================================================================================
+
 <===> in_loop/input.scss
 // The same number literal is evaluated on every iteration
 @use 'sass:math';

@@ -12,8 +12,7 @@ a {b: color.to-space(color(srgb 0.2 0.8 0.5), hsl)}
 a {
   b: hsl(150, 60%, 50%);
 }
-<===>
-================================================================================
+
 <===> hsl/in_gamut/input.scss
 @use "sass:color";
 a {b: color.to-space(color(srgb 0.2 none 0.5), hsl)}
@@ -21,8 +20,7 @@ a {b: color.to-space(color(srgb 0.2 none 0.5), hsl)}
 a {
   b: hsl(264, 100%, 25%);
 }
-<===>
-================================================================================
+
 <===> hsl/out_of_gamut/input.scss
 @use "sass:color";
 a {b: color.to-space(color(srgb -0.2 none -0.5), hsl)}
@@ -30,8 +28,7 @@ a {b: color.to-space(color(srgb -0.2 none -0.5), hsl)}
 a {
   b: hsl(264, 100%, -25%);
 }
-<===>
-================================================================================
+
 <===> hsl/out_of_gamut_red/input.scss
 @use "sass:color";
 a {b: color.to-space(color(srgb -0.6 none -0.1), hsl)}
@@ -39,8 +36,7 @@ a {b: color.to-space(color(srgb -0.6 none -0.1), hsl)}
 a {
   b: hsl(350, 100%, -30%);
 }
-<===>
-================================================================================
+
 <===> hue_channel/input.scss
 @use "sass:color";
 a {b: color.channel(color(srgb -0.2 none -0.5), "hue", hsl)}
@@ -48,8 +44,7 @@ a {b: color.channel(color(srgb -0.2 none -0.5), "hue", hsl)}
 a {
   b: 264deg;
 }
-<===>
-================================================================================
+
 <===> hwb/out_of_gamut/input.scss
 @use "sass:color";
 a {b: color.to-space(color(srgb -0.2 none -0.5), hwb)}
@@ -57,8 +52,7 @@ a {b: color.to-space(color(srgb -0.2 none -0.5), hwb)}
 a {
   b: hsl(264, 100%, -25%);
 }
-<===>
-================================================================================
+
 <===> srgb_linear/out_of_gamut/input.scss
 @use "sass:color";
 a {b: color.to-space(color(srgb-linear -0.2 none -0.5), hsl)}

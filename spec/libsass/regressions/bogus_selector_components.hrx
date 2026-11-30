@@ -9,41 +9,102 @@ and leading combinators in selector pseudo-classes other than `:has()`.
 .w > > .x .y {x: y}
 <===> first_component/output.css
 
-<===>
-================================================================================
+<===> first_component/warning
+DEPRECATION WARNING [bogus-combinators]: The selector ".w > > .x .y" is invalid CSS. It will be omitted from the generated CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | .w > > .x .y {x: y}
+  | ^^^^^^^^^^^^
+  '
+    input.scss 1:1  root stylesheet
+
 <===> has_leading/input.scss
 :has(> .a) {x: y}
 <===> has_leading/output.css
 :has(> .a) {
   x: y;
 }
-<===>
-================================================================================
+
 <===> is_leading/input.scss
 :is(> .a) {x: y}
 <===> is_leading/output.css
 
-<===>
-================================================================================
+<===> is_leading/warning
+DEPRECATION WARNING [bogus-combinators]: The selector ":is(> .a)" is invalid CSS. It will be omitted from the generated CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | :is(> .a) {x: y}
+  | ^^^^^^^^^
+  '
+    input.scss 1:1  root stylesheet
+
 <===> later_component/input.scss
 a { .w .x > > .y {x: y} }
 <===> later_component/output.css
 
-<===>
-================================================================================
+<===> later_component/warning
+DEPRECATION WARNING [bogus-combinators]: The selector "a .w .x > > .y" is invalid CSS. It will be omitted from the generated CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | a { .w .x > > .y {x: y} }
+  |     ^^^^^^^^^^^^
+  '
+    input.scss 1:5  root stylesheet
+
 <===> later_pseudo/input.scss
 a .b :is(.c > > .d) {x: y}
 <===> later_pseudo/output.css
 
-<===>
-================================================================================
+<===> later_pseudo/warning
+DEPRECATION WARNING [bogus-combinators]: The selector "a .b :is(.c > > .d)" is invalid CSS. It will be omitted from the generated CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | a .b :is(.c > > .d) {x: y}
+  | ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:1  root stylesheet
+
 <===> not_leading/input.scss
 :not(> .a) {x: y}
 <===> not_leading/output.css
 
-<===>
-================================================================================
+<===> not_leading/warning
+DEPRECATION WARNING [bogus-combinators]: The selector ":not(> .a)" is invalid CSS. It will be omitted from the generated CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | :not(> .a) {x: y}
+  | ^^^^^^^^^^
+  '
+    input.scss 1:1  root stylesheet
+
 <===> useless_pseudo/input.scss
 .a :is(> .b) .c {x: y}
 <===> useless_pseudo/output.css
+
+<===> useless_pseudo/warning
+DEPRECATION WARNING [bogus-combinators]: The selector ".a :is(> .b) .c" is invalid CSS. It will be omitted from the generated CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | .a :is(> .b) .c {x: y}
+  | ^^^^^^^^^^^^^^^
+  '
+    input.scss 1:1  root stylesheet
 

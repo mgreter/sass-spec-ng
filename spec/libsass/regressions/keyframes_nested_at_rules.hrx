@@ -17,8 +17,7 @@ Like dart-sass, an unknown at-rule within `@keyframes` is still in the keyframes
     }
   }
 }
-<===>
-================================================================================
+
 <===> keyframes_in_unknown/declaration/input.scss
 @foo {@keyframes k {a: b}}
 <===> keyframes_in_unknown/declaration/output.css
@@ -27,8 +26,7 @@ Like dart-sass, an unknown at-rule within `@keyframes` is still in the keyframes
     a: b;
   }
 }
-<===>
-================================================================================
+
 <===> keyframes_in_unknown/style_rule/input.scss
 x {@foo {@keyframes k {50% {a: b}}}}
 <===> keyframes_in_unknown/style_rule/output.css
@@ -39,8 +37,7 @@ x {@foo {@keyframes k {50% {a: b}}}}
     }
   }
 }
-<===>
-================================================================================
+
 <===> unknown_in_keyframes/declaration/input.scss
 @keyframes k {@foo {a: b}}
 <===> unknown_in_keyframes/declaration/output.css
@@ -49,8 +46,7 @@ x {@foo {@keyframes k {50% {a: b}}}}
     a: b;
   }
 }
-<===>
-================================================================================
+
 <===> unknown_in_keyframes/from/input.scss
 @keyframes k {@foo {from {a: b}}}
 <===> unknown_in_keyframes/from/output.css
@@ -61,8 +57,7 @@ x {@foo {@keyframes k {50% {a: b}}}}
     }
   }
 }
-<===>
-================================================================================
+
 <===> unknown_in_keyframes/list/input.scss
 @keyframes k {@foo {0%, 100% {a: b}}}
 <===> unknown_in_keyframes/list/output.css
@@ -73,8 +68,7 @@ x {@foo {@keyframes k {50% {a: b}}}}
     }
   }
 }
-<===>
-================================================================================
+
 <===> unknown_in_keyframes/nested/input.scss
 @keyframes k {@foo {@bar {50% {a: b}}}}
 <===> unknown_in_keyframes/nested/output.css
@@ -87,8 +81,7 @@ x {@foo {@keyframes k {50% {a: b}}}}
     }
   }
 }
-<===>
-================================================================================
+
 <===> unknown_in_keyframes/percentage/input.scss
 @keyframes k {@foo {50% {a: b}}}
 <===> unknown_in_keyframes/percentage/output.css
@@ -99,8 +92,7 @@ x {@foo {@keyframes k {50% {a: b}}}}
     }
   }
 }
-<===>
-================================================================================
+
 <===> unknown_in_keyframes/vendor/input.scss
 @-webkit-keyframes k {@foo {50% {a: b}}}
 <===> unknown_in_keyframes/vendor/output.css
@@ -111,8 +103,7 @@ x {@foo {@keyframes k {50% {a: b}}}}
     }
   }
 }
-<===>
-================================================================================
+
 <===> error/unknown_in_keyframes/selector/input.scss
 @keyframes k {@foo {.a {b: c}}}
 <===> error/unknown_in_keyframes/selector/error

@@ -15,8 +15,7 @@ a {
   to-zero: calc(NaN);
   up-negative-infinity: calc(NaN);
 }
-<===>
-================================================================================
+
 <===> zero_step/input.scss
 a {
   number: round(nearest, 5, 0);

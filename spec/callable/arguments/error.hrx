@@ -135,6 +135,7 @@ Error: Missing argument $\$.
   '
   input.scss 2:7  a()
   input.scss 2:7  root stylesheet
+
 <===> keyword/escape/rest/quoted/semantic/error-libsass
 Error: Missing argument $\$.
   ,

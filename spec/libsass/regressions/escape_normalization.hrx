@@ -15,8 +15,7 @@ url(), private use characters and attribute values with backslashes.
 :nth-child(even) {
   c: d;
 }
-<===>
-================================================================================
+
 <===> attribute/input.scss
 [a="\\b"] {c: d}
 [e="\66"] {g: h}
@@ -28,8 +27,7 @@ url(), private use characters and attribute values with backslashes.
 [e=f] {
   g: h;
 }
-<===>
-================================================================================
+
 <===> important/input.scss
 a {
   b: c !\49 MPORTANT;
@@ -40,8 +38,7 @@ a {
   b: c !important;
   d: e !important;
 }
-<===>
-================================================================================
+
 <===> invalid/ie_hack/input.scss
 a {
   b: 7ch\0;
@@ -55,8 +52,7 @@ a {
   c: 1px\9 ;
   d: \0 ;
 }
-<===>
-================================================================================
+
 <===> invalid/selector/input.scss
 .a\0 b {c: d}
 .e\D800 {f: g}
@@ -69,8 +65,7 @@ a {
 .e� {
   f: g;
 }
-<===>
-================================================================================
+
 <===> private_use/bmp_before_hex/input.scss
 a {
   b: "\E000 a";
@@ -83,8 +78,7 @@ a {
   c: \e000 a;
   d: "\e000g";
 }
-<===>
-================================================================================
+
 <===> private_use/supplementary/input.scss
 a {
   b: "\F0000 1";
@@ -95,24 +89,21 @@ a {
   b: "\f0000 1";
   c: "\10fffd";
 }
-<===>
-================================================================================
+
 <===> url/custom_property/input.scss
 a {--b: \75 rl(c)}
 <===> url/custom_property/output.css
 a {
   --b: \75 rl(c);
 }
-<===>
-================================================================================
+
 <===> url/value/input.scss
 a {b: \75 rl(c)}
 <===> url/value/output.css
 a {
   b: url(c);
 }
-<===>
-================================================================================
+
 <===> error/get_mixin/unquoted/input.scss
 @use 'sass:meta';
 a {b: meta.get-mixin(c\64)}
@@ -123,6 +114,7 @@ Error: Mixin not found: cd
   |       ^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> error/keyframes/span/input.scss
@@ -136,6 +128,7 @@ Error: expected "%".
   |    ^
   '
   input.scss 2:4  root stylesheet
+
 <===>
 ================================================================================
 <===> error/indented_unclosed_attribute/input.sass

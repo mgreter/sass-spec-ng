@@ -13,8 +13,21 @@ a {
   v: 1;
   w: 1;
 }
-<===>
-================================================================================
+
+<===> assign_in_content/warning
+DEPRECATION WARNING [new-global]: As of Dart Sass 2.0.0, !global assignments won't be able to declare new variables.
+
+Recommendation: add `$c: null` at the stylesheet root.
+
+  ,
+1 | @mixin m($n){ $c: 0; @if $n>0 { @include m($n - 1){ $c: $n !global; v: $n; } } @else { @content; } }
+  |                                                     ^^^^^^^^^^^^^^
+  '
+    input.scss 1:53  @content
+    input.scss 1:88  m()
+    input.scss 1:33  m()
+    input.scss 2:4   root stylesheet
+
 <===> local_var/input.scss
 @mixin m($n){ $local: L#{$n}; @if $n>0 { @include m($n - 1){ v: $local; @content; } } @else { @content; } }
 a{ @include m(2); }
@@ -23,8 +36,7 @@ a {
   v: L1;
   v: L2;
 }
-<===>
-================================================================================
+
 <===> nested_mixins/input.scss
 @mixin outer($a){ @include inner { o: $a; } }
 @mixin inner { @content; }
@@ -34,8 +46,7 @@ a {
   o: 1;
   o: 2;
 }
-<===>
-================================================================================
+
 <===> recursive/input.scss
 @mixin m($n){ @if $n>0 { @include m($n - 1){ v: $n; @content; } } @else { @content; } }
 a{ @include m(2); }
@@ -44,8 +55,7 @@ a {
   v: 1;
   v: 2;
 }
-<===>
-================================================================================
+
 <===> recursive_deep/input.scss
 @mixin m($n){ @if $n>0 { @include m($n - 1){ v: $n; @content; } } @else { @content; } }
 a{ @include m(5) { w: x; } }
@@ -58,8 +68,7 @@ a {
   v: 5;
   w: x;
 }
-<===>
-================================================================================
+
 <===> using_args/input.scss
 @mixin m($n){ @if $n>0 { @include m($n - 1) using ($k) { v: $n $k; @content($k); } } @else { @content($n); } }
 a{ @include m(2) using ($z) { w: $z; } }
@@ -69,8 +78,7 @@ a {
   v: 2 0;
   w: 0;
 }
-<===>
-================================================================================
+
 <===> using_default/input.scss
 @mixin m($n){ @if $n>0 { @include m($n - 1) using ($k: $n) { v: $n $k; @content; } } @else { @content; } }
 a{ @include m(2); }

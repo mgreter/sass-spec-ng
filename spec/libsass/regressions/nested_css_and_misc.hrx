@@ -46,8 +46,7 @@ CSS nesting are not bubbled. Also covers unique-id() (unquoted like dart-sass).
     n: o;
   }
 }
-<===>
-================================================================================
+
 <===> plain_css_nesting/use/input.scss
 @use 'a';
 <===> plain_css_nesting/use/a.css
@@ -90,8 +89,7 @@ CSS nesting are not bubbled. Also covers unique-id() (unquoted like dart-sass).
     n: o;
   }
 }
-<===>
-================================================================================
+
 <===> unique_id/input.scss
 @use 'sass:meta';
 @use 'sass:string';

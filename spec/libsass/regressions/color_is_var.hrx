@@ -11,16 +11,14 @@ a {b: rgb(string.unquote("var(_)"))}
 a {
   b: rgb(var(_));
 }
-<===>
-================================================================================
+
 <===> mixed_case/rgb/input.scss
 a {b: rgb(Var(--x), 2, 3)}
 <===> mixed_case/rgb/output.css
 a {
   b: rgb(Var(--x), 2, 3);
 }
-<===>
-================================================================================
+
 <===> short/color/input.scss
 @use "sass:string";
 a {b: color(string.unquote("var(x)"))}
@@ -28,8 +26,7 @@ a {b: color(string.unquote("var(x)"))}
 a {
   b: color(var(x));
 }
-<===>
-================================================================================
+
 <===> short/rgba/input.scss
 @use "sass:string";
 a {b: rgba(string.unquote("var(c)"), 0.5)}
@@ -37,56 +34,49 @@ a {b: rgba(string.unquote("var(c)"), 0.5)}
 a {
   b: rgba(var(c), 0.5);
 }
-<===>
-================================================================================
+
 <===> special/attr/input.scss
 a {b: hsl(attr(x))}
 <===> special/attr/output.css
 a {
   b: hsl(attr(x));
 }
-<===>
-================================================================================
+
 <===> special/if/input.scss
 a {b: rgb(if(css(): c))}
 <===> special/if/output.css
 a {
   b: rgb(if(css(): c));
 }
-<===>
-================================================================================
+
 <===> uppercase/color/input.scss
 a {b: color(VAR(--x))}
 <===> uppercase/color/output.css
 a {
   b: color(VAR(--x));
 }
-<===>
-================================================================================
+
 <===> uppercase/color_space/input.scss
 a {b: color(VAR(--s) 1 2 3)}
 <===> uppercase/color_space/output.css
 a {
   b: color(VAR(--s) 1 2 3);
 }
-<===>
-================================================================================
+
 <===> uppercase/hsla/input.scss
 a {b: hsla(VAR(--c), 0.5)}
 <===> uppercase/hsla/output.css
 a {
   b: hsla(VAR(--c), 0.5);
 }
-<===>
-================================================================================
+
 <===> uppercase/rgb/input.scss
 a {b: rgb(VAR(--x))}
 <===> uppercase/rgb/output.css
 a {
   b: rgb(VAR(--x));
 }
-<===>
-================================================================================
+
 <===> uppercase/rgba/input.scss
 a {b: rgba(VAR(--c), 0.5)}
 <===> uppercase/rgba/output.css

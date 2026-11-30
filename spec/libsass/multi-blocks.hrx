@@ -132,28 +132,4 @@ a b c {
 }
 
 <===> warning
-DEPRECATION WARNING [mixed-decls]: Sass's behavior for declarations that appear after nested
-rules will be changing to match the behavior specified by CSS in an upcoming
-version. To keep the existing behavior, move the declaration above the nested
-rule. To opt into the new behavior, wrap the declaration in `& {}`.
 
-More info: https://sass-lang.com/d/mixed-decls
-
-    ,
-49  | /     @media print and (foo: 1 2 3), (bar: 3px hux(muz)), not screen {
-50  | |       /* aa */
-51  | |       hey: ho;
-52  | |       /* bb */
-53  | |       k l m {
-54  | |         hee: fee;
-55  | |       }
-56  | |       /* cc */
-57  | |       haa: hoo;
-58  | |       /* dd */
-59  | |     }
-    | '--- nested rule
-... |
-62  |     blah: blah;
-    |     ^^^^^^^^^^ declaration
-    '
-    input.scss 62:3  root stylesheet
