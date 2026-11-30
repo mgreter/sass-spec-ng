@@ -20,6 +20,20 @@ More info: https://sass-lang.com/d/function-units
   '
     input.scss 2:7  root stylesheet
 
+<===> weight/unitless/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+$weight: Passing a number without unit % (50) is deprecated.
+
+To preserve current behavior: $weight * 1%
+
+More info: https://sass-lang.com/d/function-units
+
+  ,
+2 | a {b: color.mix(#91e16f, #0144bf, 50)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> weight/unknown/input.scss
@@ -33,6 +47,20 @@ a {
 
 <===> weight/unknown/warning
 DEPRECATION WARNING [function-units]: $weight: Passing a number without unit % (50px) is deprecated.
+
+To preserve current behavior: calc($weight / 1px * 1%)
+
+More info: https://sass-lang.com/d/function-units
+
+  ,
+2 | a {b: color.mix(#91e16f, #0144bf, 50px)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> weight/unknown/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+$weight: Passing a number without unit % (50px) is deprecated.
 
 To preserve current behavior: calc($weight / 1px * 1%)
 

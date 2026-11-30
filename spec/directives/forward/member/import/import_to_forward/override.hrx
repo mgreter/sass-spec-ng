@@ -52,6 +52,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 4:9  root stylesheet
 
+<===> override/variable/warning-libsass
+
 <===>
 ================================================================================
 <===> override/mixin/input.scss
@@ -103,6 +105,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 4:9  root stylesheet
 
+<===> override/mixin/warning-libsass
+
 <===>
 ================================================================================
 <===> override/function/input.scss
@@ -153,3 +157,5 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^^^^^^
   '
     input.scss 4:9  root stylesheet
+
+<===> override/function/warning-libsass

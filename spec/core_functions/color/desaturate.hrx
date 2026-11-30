@@ -31,6 +31,33 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 1:7  root stylesheet
 
+<===> max/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: desaturate(plum, 100%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+desaturate() is deprecated. Suggestions:
+
+color.scale($color, $saturation: -100%)
+color.adjust($color, $saturation: -100%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: desaturate(plum, 100%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> max_remaining/input.scss
@@ -54,6 +81,33 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 DEPRECATION WARNING [color-functions]: desaturate() is deprecated. Suggestions:
+
+color.scale($color, $saturation: -100%)
+color.adjust($color, $saturation: -48%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: desaturate(plum, 48%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> max_remaining/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: desaturate(plum, 48%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+desaturate() is deprecated. Suggestions:
 
 color.scale($color, $saturation: -100%)
 color.adjust($color, $saturation: -48%)
@@ -100,6 +154,32 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 1:7  root stylesheet
 
+<===> min/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: desaturate(plum, 0%)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+desaturate() is deprecated. Suggestion:
+
+color.adjust($color, $saturation: -0%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: desaturate(plum, 0%)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> middle/input.scss
@@ -123,6 +203,33 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 DEPRECATION WARNING [color-functions]: desaturate() is deprecated. Suggestions:
+
+color.scale($color, $saturation: -29.606557377%)
+color.adjust($color, $saturation: -14%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: desaturate(plum, 14%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> middle/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: desaturate(plum, 14%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+desaturate() is deprecated. Suggestions:
 
 color.scale($color, $saturation: -29.606557377%)
 color.adjust($color, $saturation: -14%)
@@ -170,6 +277,33 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 1:7  root stylesheet
 
+<===> alpha/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: desaturate(rgba(plum, 0.3), 100%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+desaturate() is deprecated. Suggestions:
+
+color.scale($color, $saturation: -100%)
+color.adjust($color, $saturation: -100%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: desaturate(rgba(plum, 0.3), 100%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> named/input.scss
@@ -193,6 +327,33 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 DEPRECATION WARNING [color-functions]: desaturate() is deprecated. Suggestions:
+
+color.scale($color, $saturation: -29.606557377%)
+color.adjust($color, $saturation: -14%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: desaturate($color: plum, $amount: 14%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> named/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: desaturate($color: plum, $amount: 14%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+desaturate() is deprecated. Suggestions:
 
 color.scale($color, $saturation: -29.606557377%)
 color.adjust($color, $saturation: -14%)

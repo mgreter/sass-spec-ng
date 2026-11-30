@@ -99,6 +99,18 @@ More info: https://sass-lang.com/d/function-name
   '
     input.scss 1:11  root stylesheet
 
+<===> special/expression/uppercase/warning-libsass
+DEPRECATION WARNING on line 1, column 11 of input.scss:
+Custom functions with this name are deprecated and will be removed in a future
+release. Please choose a different name.
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | @function EXPRESSION() {@return 1}
+  |           ^^^^^^^^^^
+  '
+    input.scss 1:11  root stylesheet
+
 <===>
 ================================================================================
 <===> special/expression/prefix/input.scss
@@ -136,6 +148,18 @@ More info: https://sass-lang.com/d/function-name
   '
     input.scss 1:11  root stylesheet
 
+<===> special/url/uppercase/warning-libsass
+DEPRECATION WARNING on line 1, column 11 of input.scss:
+Custom functions with this name are deprecated and will be removed in a future
+release. Please choose a different name.
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | @function URL() {@return 1}
+  |           ^^^
+  '
+    input.scss 1:11  root stylesheet
+
 <===>
 ================================================================================
 <===> special/url/prefix/input.scss
@@ -153,6 +177,22 @@ b {
 DEPRECATION WARNING [function-name]: Vendor-prefixed url() functions will no longer have special parsing in a future release of Dart Sass. Once that happens, this argument will be parsed as SassScript. To preserve current behavior:
 
 null(#{"url()"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+3 |   c: -a-url();
+  |      ^^^^^^^^
+  '
+    input.scss 3:6  root stylesheet
+
+<===> special/url/prefix/warning-libsass
+DEPRECATION WARNING on line 3, column 6 of input.scss:
+Vendor-prefixed url() functions will no longer have special parsing in a future
+release of LibSass. Once that happens, this argument will be parsed as
+SassScript. To preserve current behavior:
+
+-a-url(#{"url()"})
 
 More info: https://sass-lang.com/d/function-name
 
@@ -263,6 +303,18 @@ More info: https://sass-lang.com/d/function-name
   '
     input.scss 1:11  root stylesheet
 
+<===> special/element/no_prefix/uppercase/warning-libsass
+DEPRECATION WARNING on line 1, column 11 of input.scss:
+Custom functions with this name are deprecated and will be removed in a future
+release. Please choose a different name.
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | @function ELEMENT() {@return 1}
+  |           ^^^^^^^
+  '
+    input.scss 1:11  root stylesheet
+
 <===>
 ================================================================================
 <===> special/element/prefix/uppercase/input.scss
@@ -278,6 +330,18 @@ a {
 
 <===> special/element/prefix/uppercase/warning
 DEPRECATION WARNING [function-name]: Custom functions with this name are deprecated and will be removed in a future
+release. Please choose a different name.
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | @function -A-ELEMENT() {@return 1}
+  |           ^^^^^^^^^^
+  '
+    input.scss 1:11  root stylesheet
+
+<===> special/element/prefix/uppercase/warning-libsass
+DEPRECATION WARNING on line 1, column 11 of input.scss:
+Custom functions with this name are deprecated and will be removed in a future
 release. Please choose a different name.
 More info: https://sass-lang.com/d/function-name
 

@@ -28,3 +28,25 @@ Recommendation: call(get-function(foo))
   '
     input.scss 7:11  bar()
     input.scss 11:9  root stylesheet
+
+<===> warning-libsass
+DEPRECATION WARNING on line 7, column 21 of input.scss:
+Passing a string to call() is deprecated and will be illegal in LibSass 5.0.0.
+
+Recommendation: call(get-function(foo))
+
+  ,
+7 |   @return meta.call(foo, $args...);
+  |                     ^^^
+  '
+    input.scss 7:21  call()
+  ,
+7 |   @return meta.call(foo, $args...);
+  |           ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 7:11  bar()
+   ,
+11 |   test: bar(3, $c: true);
+   |         ^^^^^^^^^^^^^^^^
+   '
+    input.scss 11:9  root stylesheet

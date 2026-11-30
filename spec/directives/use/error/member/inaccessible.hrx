@@ -128,6 +128,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:9  root stylesheet
 
+<===> transitive_from_import/function/warning-libsass
+
 <===>
 ================================================================================
 <===> transitive_from_import/mixin/input.scss

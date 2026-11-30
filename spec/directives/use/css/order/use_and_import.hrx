@@ -127,6 +127,8 @@ More info and automated migrator: https://sass-lang.com/d/import
     _used.scss 1:9  @use
     input.scss 1:1  root stylesheet
 
+<===> use_into_import/css_import_above_rule/warning-libsass
+
 <===>
 ================================================================================
 <===> use_into_import/css_import_below_rule/input.scss
@@ -170,6 +172,8 @@ More info and automated migrator: https://sass-lang.com/d/import
     _used.scss 1:9  @use
     input.scss 1:1  root stylesheet
 
+<===> use_into_import/css_import_below_rule/warning-libsass
+
 <===>
 ================================================================================
 <===> use_into_import/sass_import_below_css_import/input.scss
@@ -201,6 +205,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     _used.scss 3:9  @use
     input.scss 1:1  root stylesheet
+
+<===> use_into_import/sass_import_below_css_import/warning-libsass
 
 <===>
 ================================================================================
@@ -244,6 +250,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:9  root stylesheet
 
+<===> import_into_use/css_import_above_rule/warning-libsass
+
 <===>
 ================================================================================
 <===> import_into_use/css_import_below_rule/input.scss
@@ -286,6 +294,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:9  root stylesheet
 
+<===> import_into_use/css_import_below_rule/warning-libsass
+
 <===>
 ================================================================================
 <===> import_into_use/sass_import_below_css_import/input.scss
@@ -316,6 +326,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^^^^
   '
     input.scss 3:9  root stylesheet
+
+<===> import_into_use/sass_import_below_css_import/warning-libsass
 
 <===>
 ================================================================================

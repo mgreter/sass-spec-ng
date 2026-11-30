@@ -74,3 +74,5 @@ More info and automated migrator: https://sass-lang.com/d/import
     _forwarded.scss 1:9  @forward
     _midstream.scss 1:1  @use
     input.scss 1:1       root stylesheet
+
+<===> forward_into_import/warning-libsass

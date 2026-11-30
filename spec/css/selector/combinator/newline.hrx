@@ -36,16 +36,18 @@ More info: https://sass-lang.com/d/bogus-combinators
 <===>
 ================================================================================
 <===> child/before/warning-libsass
-WARNING: This selector doesn't have any properties and won't be rendered.
+WARNING on line 1, column 1 of input.sass:
+This selector doesn't have any properties and won't be rendered.
 
   ,
 1 | a
-  | ^^
+  | ^
   '
     input.sass 1:1  root stylesheet
 
-DEPRECATION WARNING [bogus-combinators]: The selector "> b" is invalid CSS.
-This will be an error in Dart Sass 2.0.0.
+DEPRECATION WARNING on line 2, column 1 of input.sass:
+The selector "> b" is invalid CSS.
+This will be an error in LibSass 5.0.0.
 
 More info: https://sass-lang.com/d/bogus-combinators
 
@@ -67,6 +69,16 @@ b {
 
 <===> child/after/warning
 WARNING: This selector doesn't have any properties and won't be rendered.
+
+  ,
+1 | a >
+  | ^^^
+  '
+    input.sass 1:1  root stylesheet
+
+<===> child/after/warning-libsass
+WARNING on line 1, column 1 of input.sass:
+This selector doesn't have any properties and won't be rendered.
 
   ,
 1 | a >
@@ -114,16 +126,18 @@ More info: https://sass-lang.com/d/bogus-combinators
 <===>
 ================================================================================
 <===> next_sibling/before/warning-libsass
-WARNING: This selector doesn't have any properties and won't be rendered.
+WARNING on line 1, column 1 of input.sass:
+This selector doesn't have any properties and won't be rendered.
 
   ,
 1 | a
-  | ^^
+  | ^
   '
     input.sass 1:1  root stylesheet
 
-DEPRECATION WARNING [bogus-combinators]: The selector "+ b" is invalid CSS.
-This will be an error in Dart Sass 2.0.0.
+DEPRECATION WARNING on line 2, column 1 of input.sass:
+The selector "+ b" is invalid CSS.
+This will be an error in LibSass 5.0.0.
 
 More info: https://sass-lang.com/d/bogus-combinators
 
@@ -145,6 +159,16 @@ b {
 
 <===> next_sibling/after/warning
 WARNING: This selector doesn't have any properties and won't be rendered.
+
+  ,
+1 | a +
+  | ^^^
+  '
+    input.sass 1:1  root stylesheet
+
+<===> next_sibling/after/warning-libsass
+WARNING on line 1, column 1 of input.sass:
+This selector doesn't have any properties and won't be rendered.
 
   ,
 1 | a +
@@ -192,16 +216,18 @@ More info: https://sass-lang.com/d/bogus-combinators
 <===>
 ================================================================================
 <===> subsequent_sibling/before/warning-libsass
-WARNING: This selector doesn't have any properties and won't be rendered.
+WARNING on line 1, column 1 of input.sass:
+This selector doesn't have any properties and won't be rendered.
 
   ,
 1 | a
-  | ^^
+  | ^
   '
     input.sass 1:1  root stylesheet
 
-DEPRECATION WARNING [bogus-combinators]: The selector "~ b" is invalid CSS.
-This will be an error in Dart Sass 2.0.0.
+DEPRECATION WARNING on line 2, column 1 of input.sass:
+The selector "~ b" is invalid CSS.
+This will be an error in LibSass 5.0.0.
 
 More info: https://sass-lang.com/d/bogus-combinators
 
@@ -223,6 +249,16 @@ b {
 
 <===> subsequent_sibling/after/warning
 WARNING: This selector doesn't have any properties and won't be rendered.
+
+  ,
+1 | a ~
+  | ^^^
+  '
+    input.sass 1:1  root stylesheet
+
+<===> subsequent_sibling/after/warning-libsass
+WARNING on line 1, column 1 of input.sass:
+This selector doesn't have any properties and won't be rendered.
 
   ,
 1 | a ~

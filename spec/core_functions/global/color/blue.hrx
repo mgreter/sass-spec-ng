@@ -29,3 +29,29 @@ More info: https://sass-lang.com/d/color-functions
   |       ^^^^^^^^^^^^^
   '
     input.scss 1:7  root stylesheet
+
+<===> warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.blue instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: blue(#abcdef)}
+  |       ^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+blue() is deprecated. Suggestion:
+
+color.channel($color, "blue", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: blue(#abcdef)}
+  |       ^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet

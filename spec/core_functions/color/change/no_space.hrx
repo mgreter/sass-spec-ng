@@ -130,6 +130,20 @@ See https://sass-lang.com/d/function-units
   '
     input.scss 2:7  root stylesheet
 
+<===> alpha/units/unknown/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+$alpha: Passing a unit other than % (0.5px) is deprecated.
+
+To preserve current behavior: calc($alpha / 1px)
+
+See https://sass-lang.com/d/function-units
+
+  ,
+2 | a {b: color.change(red, $alpha: 0.5px)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> alpha/none/input.scss

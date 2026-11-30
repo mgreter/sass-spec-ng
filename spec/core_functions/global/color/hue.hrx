@@ -29,3 +29,29 @@ More info: https://sass-lang.com/d/color-functions
   |       ^^^^^^^^^^^^
   '
     input.scss 1:7  root stylesheet
+
+<===> warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.hue instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: hue(#abcdef)}
+  |       ^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+hue() is deprecated. Suggestion:
+
+color.channel($color, "hue", $space: hsl)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: hue(#abcdef)}
+  |       ^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet

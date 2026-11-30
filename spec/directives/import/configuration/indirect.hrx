@@ -39,6 +39,8 @@ More info and automated migrator: https://sass-lang.com/d/import
     _midstream.scss 1:9  @import
     input.scss 2:9       root stylesheet
 
+<===> through_import/warning-libsass
+
 <===>
 ================================================================================
 <===> through_forward/input.scss
@@ -73,3 +75,5 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^^^^^
   '
     input.scss 2:9  root stylesheet
+
+<===> through_forward/warning-libsass

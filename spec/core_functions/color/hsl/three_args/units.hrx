@@ -39,6 +39,20 @@ See https://sass-lang.com/d/function-units
   '
     input.scss 1:7  root stylesheet
 
+<===> hue/unknown/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+$hue: Passing a unit other than deg (60in) is deprecated.
+
+To preserve current behavior: calc($hue / 1in)
+
+See https://sass-lang.com/d/function-units
+
+  ,
+1 | a {b: hsl(60in, 100%, 50%)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> hue/angle/input.scss
@@ -61,6 +75,20 @@ a {
 
 <===> saturation/unitless/warning
 DEPRECATION WARNING [function-units]: $saturation: Passing a number without unit % (50) is deprecated.
+
+To preserve current behavior: $saturation * 1%
+
+More info: https://sass-lang.com/d/function-units
+
+  ,
+1 | a {b: hsl(0, 50, 50%)}
+  |       ^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> saturation/unitless/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+$saturation: Passing a number without unit % (50) is deprecated.
 
 To preserve current behavior: $saturation * 1%
 
@@ -95,6 +123,20 @@ More info: https://sass-lang.com/d/function-units
   '
     input.scss 1:7  root stylesheet
 
+<===> saturation/unknown/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+$saturation: Passing a number without unit % (50in) is deprecated.
+
+To preserve current behavior: calc($saturation / 1in * 1%)
+
+More info: https://sass-lang.com/d/function-units
+
+  ,
+1 | a {b: hsl(0, 50in, 50%)}
+  |       ^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> lightness/unitless/input.scss
@@ -118,6 +160,20 @@ More info: https://sass-lang.com/d/function-units
   '
     input.scss 1:7  root stylesheet
 
+<===> lightness/unitless/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+$lightness: Passing a number without unit % (50) is deprecated.
+
+To preserve current behavior: $lightness * 1%
+
+More info: https://sass-lang.com/d/function-units
+
+  ,
+1 | a {b: hsl(0, 100%, 50)}
+  |       ^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> lightness/unknown/input.scss
@@ -130,6 +186,20 @@ a {
 
 <===> lightness/unknown/warning
 DEPRECATION WARNING [function-units]: $lightness: Passing a number without unit % (50in) is deprecated.
+
+To preserve current behavior: calc($lightness / 1in * 1%)
+
+More info: https://sass-lang.com/d/function-units
+
+  ,
+1 | a {b: hsl(0, 100%, 50in)}
+  |       ^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> lightness/unknown/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+$lightness: Passing a number without unit % (50in) is deprecated.
 
 To preserve current behavior: calc($lightness / 1in * 1%)
 

@@ -2941,3 +2941,56 @@ More info and automated migrator: https://sass-lang.com/d/import
     lib/css3/_background-image.scss 28:25  -add-prefix()
     lib/css3/_background-image.scss 7:21   background-image()
     input.scss 29:3                        root stylesheet
+
+<===> warning-libsass
+DEPRECATION WARNING on line 57, column 10 of lib/helpers/_linear-positions-parser.scss:
+The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+Suggestion: if(sass($pos == left): right)
+
+More info: https://sass-lang.com/d/if-function
+
+   ,
+57 |  @return if($pos == left, right, null)
+   |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   '
+    lib/helpers/_linear-positions-parser.scss 57:10  @import
+  ,
+4 | @import "helpers/linear-positions-parser";
+  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    lib/_bourbon.scss 4:9                            @import
+  ,
+2 | @import "lib/_bourbon.scss";
+  |         ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:9                                   root stylesheet
+
+DEPRECATION WARNING on line 25, column 56 of lib/addons/_html5-input-types.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use string.unquote instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+   ,
+25 |   $unquoted-inputs-list: append($unquoted-inputs-list, unquote($input-type), comma);
+   |                                                        ^^^^^^^^^^^^^^^^^^^^
+   '
+    lib/addons/_html5-input-types.scss 25:56  append()
+   ,
+25 |   $unquoted-inputs-list: append($unquoted-inputs-list, unquote($input-type), comma);
+   |                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   '
+    lib/addons/_html5-input-types.scss 25:26  @import
+   ,
+50 | @import "addons/html5-input-types";
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+   '
+    lib/_bourbon.scss 50:9                    @import
+  ,
+2 | @import "lib/_bourbon.scss";
+  |         ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:9                            root stylesheet
+
+Additionally, 194 similar warnings were suppressed!

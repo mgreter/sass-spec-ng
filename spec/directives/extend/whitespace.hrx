@@ -85,6 +85,16 @@ WARNING: This selector doesn't have any properties and won't be rendered.
   '
     input.sass 8:3  root stylesheet
 
+<===> multiple_selectors/newline/sass/warning-libsass
+WARNING on line 8, column 3 of input.sass:
+This selector doesn't have any properties and won't be rendered.
+
+  ,
+8 |   d
+  |   ^
+  '
+    input.sass 8:3  root stylesheet
+
 <===>
 ================================================================================
 <===> multiple_selectors/comma/sass/input.sass
@@ -108,6 +118,16 @@ d {
 
 <===> multiple_selectors/comma/sass/warning
 WARNING: This selector doesn't have any properties and won't be rendered.
+
+  ,
+8 |   d
+  |   ^
+  '
+    input.sass 8:3  root stylesheet
+
+<===> multiple_selectors/comma/sass/warning-libsass
+WARNING on line 8, column 3 of input.sass:
+This selector doesn't have any properties and won't be rendered.
 
   ,
 8 |   d

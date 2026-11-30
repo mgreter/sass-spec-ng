@@ -99,6 +99,20 @@ More info: https://sass-lang.com/d/function-units
   '
     input.scss 1:7  root stylesheet
 
+<===> units/saturation/unitless/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+$saturation: Passing a number without unit % (50) is deprecated.
+
+To preserve current behavior: $saturation * 1%
+
+More info: https://sass-lang.com/d/function-units
+
+  ,
+1 | a {b: hsl(0 50 50%)}
+  |       ^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> units/lightness/unitless/input.scss
@@ -111,6 +125,20 @@ a {
 
 <===> units/lightness/unitless/warning
 DEPRECATION WARNING [function-units]: $lightness: Passing a number without unit % (50) is deprecated.
+
+To preserve current behavior: $lightness * 1%
+
+More info: https://sass-lang.com/d/function-units
+
+  ,
+1 | a {b: hsl(0 100% 50)}
+  |       ^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> units/lightness/unitless/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+$lightness: Passing a number without unit % (50) is deprecated.
 
 To preserve current behavior: $lightness * 1%
 
