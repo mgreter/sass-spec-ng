@@ -246,6 +246,19 @@ implementations have dropped support for.
 
 [which is deprecated]: http://sass.logdown.com/posts/7081811
 
+##### `:output_style`
+
+```yaml
+---
+:output_style: compressed
+```
+
+This option controls the compiler's output formatting. Dart Sass runs support
+`expanded` and `compressed`. The LibSass-only `nested` and `compact` values are
+recognized by the runner but ignored when running Dart Sass, so they can be
+used by specs that are compiled with a different output style only for LibSass.
+Other values are rejected.
+
 ### Spec Style
 
 The specs in this repo accumulated haphazardly over the years from contributions
