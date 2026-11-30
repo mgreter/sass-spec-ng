@@ -94,7 +94,9 @@ export default class SpecOptions {
 
   /** Return the output style supported by the given implementation. */
   outputStyle(impl: string): OutputStyle | undefined {
-    const style = this.data[':output_style'];
+    const style =
+      this.data[':output_style'] ??
+      (impl === 'dart-sass' || impl === 'libsass' ? 'expanded' : undefined);
     if (impl === 'dart-sass' && (style === 'nested' || style === 'compact')) {
       return undefined;
     }

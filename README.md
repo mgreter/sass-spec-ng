@@ -253,11 +253,11 @@ implementations have dropped support for.
 :output_style: compressed
 ```
 
-This option controls the compiler's output formatting. Dart Sass runs support
-`expanded` and `compressed`. The LibSass-only `nested` and `compact` values are
-recognized by the runner but ignored when running Dart Sass, so they can be
-used by specs that are compiled with a different output style only for LibSass.
-Other values are rejected.
+This option controls the compiler's output formatting. Dart Sass runs use
+`--style` with `expanded` or `compressed`. LibSass/SassC runs use `-t` and
+support `expanded`, `compressed`, `nested`, and `compact`. The `nested` and
+`compact` values are ignored for Dart Sass. Other values are rejected. If this
+option is absent, both implementations use `expanded`.
 
 ### Spec Style
 
