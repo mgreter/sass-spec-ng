@@ -12,6 +12,15 @@ a {@include meta.load-css('other')}
   }
 }
 
+<===> unknown_in_style_rule/output-libsass.css
+@foo {
+  a .c {
+    d: e;
+  }
+}
+
+<===>
+================================================================================
 <===> unknown_at_root/input.scss
 // The children used to escape the at-rule (@foo {} .c {...})
 @use 'sass:meta';
@@ -25,6 +34,15 @@ a {@include meta.load-css('other')}
   }
 }
 
+<===> unknown_at_root/output-libsass.css
+@foo {
+  .c {
+    d: e;
+  }
+}
+
+<===>
+================================================================================
 <===> unknown_twice/input.scss
 @use 'sass:meta';
 a {@include meta.load-css('other')}
@@ -44,6 +62,21 @@ b {@include meta.load-css('other')}
   }
 }
 
+<===> unknown_twice/output-libsass.css
+@foo {
+  a .c {
+    d: e;
+  }
+}
+
+@foo {
+  b .c {
+    d: e;
+  }
+}
+
+<===>
+================================================================================
 <===> unknown_nested/input.scss
 @use 'sass:meta';
 a {@include meta.load-css('other')}
@@ -58,6 +91,17 @@ a {@include meta.load-css('other')}
   }
 }
 
+<===> unknown_nested/output-libsass.css
+@foo {
+  @bar {
+    a .c {
+      d: e;
+    }
+  }
+}
+
+<===>
+================================================================================
 <===> unknown_declarations/input.scss
 @use 'sass:meta';
 a {@include meta.load-css('other')}
@@ -68,6 +112,13 @@ a {@include meta.load-css('other')}
   d: e;
 }
 
+<===> unknown_declarations/output-libsass.css
+@foo {
+  d: e;
+}
+
+<===>
+================================================================================
 <===> media_in_style_rule/input.scss
 // The media rule of the module used to be added unchanged
 // (without the surrounding style rule)
@@ -82,6 +133,15 @@ a {@include meta.load-css('other')}
   }
 }
 
+<===> media_in_style_rule/output-libsass.css
+@media screen {
+  a .c {
+    d: e;
+  }
+}
+
+<===>
+================================================================================
 <===> media_merged/input.scss
 @use 'sass:meta';
 @media (min-width: 1px) {
@@ -96,6 +156,15 @@ a {@include meta.load-css('other')}
   }
 }
 
+<===> media_merged/output-libsass.css
+@media screen and (min-width: 1px) {
+  a .c {
+    d: e;
+  }
+}
+
+<===>
+================================================================================
 <===> media_extend/input.scss
 @use 'sass:meta';
 a {@include meta.load-css('other')}
@@ -111,6 +180,15 @@ a {@include meta.load-css('other')}
   }
 }
 
+<===> media_extend/output-libsass.css
+@media screen {
+  a .c, a .x {
+    d: e;
+  }
+}
+
+<===>
+================================================================================
 <===> supports_at_root/input.scss
 // The @supports rule of the module used to be dropped
 @use 'sass:meta';
@@ -124,6 +202,15 @@ a {@include meta.load-css('other')}
   }
 }
 
+<===> supports_at_root/output-libsass.css
+@supports (a: b) {
+  .c {
+    d: e;
+  }
+}
+
+<===>
+================================================================================
 <===> supports_in_style_rule/input.scss
 @use 'sass:meta';
 a {@include meta.load-css('other')}

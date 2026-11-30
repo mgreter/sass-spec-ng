@@ -21,6 +21,18 @@ a {
   distinct: 2;
 }
 
+<===> map_order/output-libsass.css
+a {
+  equal: true;
+  not-equal: false;
+  get: found;
+  has-key: true;
+  index: 1;
+  distinct: 2;
+}
+
+<===>
+================================================================================
 <===> number_keys/input.scss
 // Map lookups must agree with `==` for numbers
 @use "sass:list";
@@ -64,6 +76,28 @@ a {
   nested-key: found;
 }
 
+<===> number_keys/output-libsass.css
+a {
+  eq-units: true;
+  eq-fuzzy: true;
+  get-units: found;
+  get-units-ms: found;
+  get-fuzzy: found;
+  has-units: true;
+  has-fuzzy: true;
+  merge-units: (1in: b);
+  merge-len: 1;
+  get-neg-zero: found;
+  get-tiny: found;
+  distinct-units: 2;
+  distinct-values: 2;
+  unitless-vs-unit: true;
+  index-units: 2;
+  nested-key: found;
+}
+
+<===>
+================================================================================
 <===> calculation_keys/input.scss
 // Calculations are equal if they have the same name and arguments
 @use "sass:list";

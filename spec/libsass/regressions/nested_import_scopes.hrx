@@ -20,6 +20,14 @@ a c {
   d: 0;
 }
 
+<===> after/child_rule/output-libsass.css
+a b {
+  c: 0;
+}
+a c {
+  d: 0;
+}
+
 <===> after/child_rule/warning
 DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
 
@@ -31,6 +39,10 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:12  root stylesheet
 
+<===> after/child_rule/warning-libsass
+
+<===>
+================================================================================
 <===> after/import_in_import/input.scss
 a {@import "o"}
 <===> after/import_in_import/_n.scss
@@ -40,6 +52,14 @@ b {c: $a}
 @import "n";
 d {e: $a}
 <===> after/import_in_import/output.css
+a b {
+  c: 0;
+}
+a d {
+  e: 0;
+}
+
+<===> after/import_in_import/output-libsass.css
 a b {
   c: 0;
 }
@@ -69,11 +89,20 @@ More info and automated migrator: https://sass-lang.com/d/import
     _o.scss 1:9      @import
     input.scss 1:12  root stylesheet
 
+<===> after/import_in_import/warning-libsass
+
+<===>
+================================================================================
 <===> after/outer/input.scss
 a {$a: 9; @import "q"; d: $a}
 <===> after/outer/_q.scss
 $a: 1;
 <===> after/outer/output.css
+a {
+  d: 1;
+}
+
+<===> after/outer/output-libsass.css
 a {
   d: 1;
 }
@@ -89,12 +118,24 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:19  root stylesheet
 
+<===> after/outer/warning-libsass
+
+<===>
+================================================================================
 <===> after/reassign/input.scss
 a {@import "n"; $a: 4; d: $a}
 <===> after/reassign/_n.scss
 $a: 0;
 b {c: $a}
 <===> after/reassign/output.css
+a b {
+  c: 0;
+}
+a {
+  d: 4;
+}
+
+<===> after/reassign/output-libsass.css
 a b {
   c: 0;
 }
@@ -113,12 +154,27 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:12  root stylesheet
 
+<===> after/reassign/warning-libsass
+
+<===>
+================================================================================
 <===> after/twice/input.scss
 a {@import "n"; @import "n"; d: $a}
 <===> after/twice/_n.scss
 $a: 0;
 b {c: $a}
 <===> after/twice/output.css
+a b {
+  c: 0;
+}
+a b {
+  c: 0;
+}
+a {
+  d: 0;
+}
+
+<===> after/twice/output-libsass.css
 a b {
   c: 0;
 }
@@ -150,12 +206,24 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:25  root stylesheet
 
+<===> after/twice/warning-libsass
+
+<===>
+================================================================================
 <===> after/variable/input.scss
 a {@import "n"; d: $a}
 <===> after/variable/_n.scss
 $a: 0;
 b {c: $a}
 <===> after/variable/output.css
+a b {
+  c: 0;
+}
+a {
+  d: 0;
+}
+
+<===> after/variable/output-libsass.css
 a b {
   c: 0;
 }
@@ -174,6 +242,10 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:12  root stylesheet
 
+<===> after/variable/warning-libsass
+
+<===>
+================================================================================
 <===> after/sibling_rule/input.scss
 a {@import "q"}
 a {d: $a}
@@ -197,6 +269,15 @@ Error: Undefined variable.
   '
   input.scss 2:7  root stylesheet
 
+<===> after/sibling_rule/error-libsass
+Error: Undefined variable.
+  ,
+2 | a {d: $a}
+  |       ^^
+  '
+  input.scss 2:7  root stylesheet
+<===>
+================================================================================
 <===> contexts/nested_then_root/input.scss
 a {@import "n"}
 @import "n";
@@ -205,6 +286,19 @@ e {f: $a}
 $a: 0;
 b {c: $a}
 <===> contexts/nested_then_root/output.css
+a b {
+  c: 0;
+}
+
+b {
+  c: 0;
+}
+
+e {
+  f: 0;
+}
+
+<===> contexts/nested_then_root/output-libsass.css
 a b {
   c: 0;
 }
@@ -238,6 +332,10 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:9  root stylesheet
 
+<===> contexts/nested_then_root/warning-libsass
+
+<===>
+================================================================================
 <===> contexts/root_then_nested/input.scss
 $o: 1;
 @import "r";
@@ -247,6 +345,22 @@ e {f: $o}
 b {c: $o}
 $o: 2;
 <===> contexts/root_then_nested/output.css
+b {
+  c: 1;
+}
+
+a b {
+  c: 5;
+}
+a {
+  d: 2;
+}
+
+e {
+  f: 2;
+}
+
+<===> contexts/root_then_nested/output-libsass.css
 b {
   c: 1;
 }
@@ -283,6 +397,10 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 3:19  root stylesheet
 
+<===> contexts/root_then_nested/warning-libsass
+
+<===>
+================================================================================
 <===> contexts/two_rules/input.scss
 a {$o: 1; @import "r"; d: $o}
 c {$o: 3; @import "r"; d: $o}
@@ -290,6 +408,21 @@ c {$o: 3; @import "r"; d: $o}
 b {c: $o}
 $o: 2;
 <===> contexts/two_rules/output.css
+a b {
+  c: 1;
+}
+a {
+  d: 2;
+}
+
+c b {
+  c: 3;
+}
+c {
+  d: 2;
+}
+
+<===> contexts/two_rules/output-libsass.css
 a b {
   c: 1;
 }
@@ -325,6 +458,10 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:19  root stylesheet
 
+<===> contexts/two_rules/warning-libsass
+
+<===>
+================================================================================
 <===> contexts/outer_then_none/input.scss
 a {$o: 1; @import "r"}
 c {@import "r"}
@@ -390,6 +527,15 @@ e {
   f: 9;
 }
 
+<===> global/after/output-libsass.css
+a {
+  d: 1;
+}
+
+e {
+  f: 9;
+}
+
 <===> global/after/warning
 DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
 
@@ -401,6 +547,10 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:12  root stylesheet
 
+<===> global/after/warning-libsass
+
+<===>
+================================================================================
 <===> global/flag/input.scss
 a {@import "g"}
 e {f: $gg}
@@ -408,6 +558,15 @@ e {f: $gg}
 $gg: 3 !global;
 b {c: $gg}
 <===> global/flag/output.css
+a b {
+  c: 3;
+}
+
+e {
+  f: 3;
+}
+
+<===> global/flag/output-libsass.css
 a b {
   c: 3;
 }
@@ -438,6 +597,25 @@ Recommendation: add `$gg: null` at the stylesheet root.
     _g.scss 1:1      @import
     input.scss 1:12  root stylesheet
 
+<===> global/flag/warning-libsass
+DEPRECATION WARNING on line 1, column 1 of _g.scss:
+As of LibSass 5.0.0, !global assignments won't be able to declare new variables.
+
+Recommendation: add `$gg: null` at the stylesheet root.
+
+  ,
+1 | $gg: 3 !global;
+  | ^^^^^^^^^^^^^^
+  '
+    _g.scss 1:1      @import
+  ,
+1 | a {@import "g"}
+  |            ^^^
+  '
+    input.scss 1:12  root stylesheet
+
+<===>
+================================================================================
 <===> global/not_assigned/input.scss
 $o: 1;
 a {@import "r"}
@@ -446,6 +624,15 @@ e {f: $o}
 b {c: $o}
 $o: 2;
 <===> global/not_assigned/output.css
+a b {
+  c: 1;
+}
+
+e {
+  f: 1;
+}
+
+<===> global/not_assigned/output-libsass.css
 a b {
   c: 1;
 }
@@ -465,3 +652,4 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:12  root stylesheet
 
+<===> global/not_assigned/warning-libsass

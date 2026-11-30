@@ -9,6 +9,11 @@ a {
   b: > .d, .d;
 }
 
+<===> replace/output-libsass.css
+a {
+  b: > .d, .d;
+}
+
 <===> replace/warning
 DEPRECATION WARNING [bogus-combinators]: $selector: > .c, .c is not valid CSS.
 This will be an error in Dart Sass 2.0.0.
@@ -21,6 +26,26 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.scss 5:7  root stylesheet
 
+<===> replace/warning-libsass
+DEPRECATION WARNING on line 5, column 30 of input.scss:
+$selector: > .c, .c is not valid CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+5 | a {b: selector.replace(> .c, .c, ".c", ".d")}
+  |                              ^^
+  '
+    input.scss 5:30  selector-replace()
+  ,
+5 | a {b: selector.replace("> .c, .c", ".c", ".d")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 5:7   root stylesheet
+
+<===>
+================================================================================
 <===> append/input.scss
 // The leading combinators of one parent selector must not leak into the
 // next one (this used to give `> .c.e, > .c.e`)
@@ -31,11 +56,23 @@ a {
   b: > .c.e, .c.e;
 }
 
+<===> append/output-libsass.css
+a {
+  b: > .c.e, .c.e;
+}
+
+<===>
+================================================================================
 <===> nested_suffix/input.scss
 > .c, .c {
   &.x {y: z}
 }
 <===> nested_suffix/output.css
+> .c.x, .c.x {
+  y: z;
+}
+
+<===> nested_suffix/output-libsass.css
 > .c.x, .c.x {
   y: z;
 }
@@ -52,11 +89,31 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.scss 2:3  root stylesheet
 
+<===> nested_suffix/warning-libsass
+DEPRECATION WARNING on line 2, column 3 of input.scss:
+The selector "> .c.x" is invalid CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+2 |   &.x {y: z}
+  |   ^^^
+  '
+    input.scss 2:3  root stylesheet
+
+<===>
+================================================================================
 <===> nested_descendant/input.scss
 > .c, .c {
   & .x {y: z}
 }
 <===> nested_descendant/output.css
+> .c .x, .c .x {
+  y: z;
+}
+
+<===> nested_descendant/output-libsass.css
 > .c .x, .c .x {
   y: z;
 }
@@ -73,12 +130,32 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.scss 2:3  root stylesheet
 
+<===> nested_descendant/warning-libsass
+DEPRECATION WARNING on line 2, column 3 of input.scss:
+The selector "> .c .x" is invalid CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+2 |   & .x {y: z}
+  |   ^^^^
+  '
+    input.scss 2:3  root stylesheet
+
+<===>
+================================================================================
 <===> nested_three/input.scss
 // This used to output only `+ .c.x`
 + .c, > .c, .c {
   &.x {y: z}
 }
 <===> nested_three/output.css
++ .c.x, > .c.x, .c.x {
+  y: z;
+}
+
+<===> nested_three/output-libsass.css
 + .c.x, > .c.x, .c.x {
   y: z;
 }
@@ -106,3 +183,17 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.scss 3:3  root stylesheet
 
+<===> nested_three/warning-libsass
+DEPRECATION WARNING on line 3, column 3 of input.scss:
+The selector "+ .c.x" is invalid CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+3 |   &.x {y: z}
+  |   ^^^
+  '
+    input.scss 3:3  root stylesheet
+
+Additionally, one similar warning was suppressed!

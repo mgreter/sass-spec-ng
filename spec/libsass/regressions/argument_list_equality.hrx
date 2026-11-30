@@ -15,6 +15,14 @@ a {
   c: true;
 }
 
+<===> equal/different_elements/output-libsass.css
+a {
+  b: false;
+  c: true;
+}
+
+<===>
+================================================================================
 <===> equal/empty/input.scss
 @function args($a...) {@return $a}
 a {b: args() == args(); c: args() == ()}
@@ -24,6 +32,14 @@ a {
   c: false;
 }
 
+<===> equal/empty/output-libsass.css
+a {
+  b: true;
+  c: false;
+}
+
+<===>
+================================================================================
 <===> equal/list/input.scss
 @function args($a...) {@return $a}
 a {b: args(1, 2) == (1, 2); c: (1, 2) == args(1, 2); d: args(1, 2) == (1 2)}
@@ -34,6 +50,15 @@ a {
   d: false;
 }
 
+<===> equal/list/output-libsass.css
+a {
+  b: true;
+  c: true;
+  d: false;
+}
+
+<===>
+================================================================================
 <===> equal/same_elements/input.scss
 @function args($a...) {@return $a}
 a {b: args(1, 2) == args(1, 2)}
@@ -42,6 +67,13 @@ a {
   b: true;
 }
 
+<===> equal/same_elements/output-libsass.css
+a {
+  b: true;
+}
+
+<===>
+================================================================================
 <===> index/input.scss
 @use "sass:list";
 @function args($a...) {@return $a}
@@ -51,6 +83,13 @@ a {
   b: 2;
 }
 
+<===> index/output-libsass.css
+a {
+  b: 2;
+}
+
+<===>
+================================================================================
 <===> keywords/ignored/input.scss
 @use "sass:meta";
 @function args($a...) {$_: meta.keywords($a); @return $a}
@@ -62,6 +101,15 @@ a {
   d: true;
 }
 
+<===> keywords/ignored/output-libsass.css
+a {
+  b: true;
+  c: true;
+  d: true;
+}
+
+<===>
+================================================================================
 <===> keywords/list/input.scss
 @use "sass:meta";
 @function args($a...) {$_: meta.keywords($a); @return $a}
@@ -71,6 +119,13 @@ a {
   b: true;
 }
 
+<===> keywords/list/output-libsass.css
+a {
+  b: true;
+}
+
+<===>
+================================================================================
 <===> map_key/arglist_lookup/input.scss
 @use "sass:map";
 @function args($a...) {@return $a}
@@ -81,6 +136,13 @@ a {
   b: found;
 }
 
+<===> map_key/arglist_lookup/output-libsass.css
+a {
+  b: found;
+}
+
+<===>
+================================================================================
 <===> map_key/keywords/input.scss
 @use "sass:map";
 @use "sass:meta";
@@ -92,6 +154,13 @@ a {
   b: found;
 }
 
+<===> map_key/keywords/output-libsass.css
+a {
+  b: found;
+}
+
+<===>
+================================================================================
 <===> map_key/list_lookup/input.scss
 @use "sass:map";
 @function args($a...) {@return $a}

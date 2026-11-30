@@ -24,6 +24,15 @@ d {
   e: outer;
 }
 
+<===> import/forward_after_change/output-libsass.css
+b {
+  c: outer;
+}
+
+d {
+  e: outer;
+}
+
 <===> import/forward_after_change/warning
 DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
 
@@ -37,6 +46,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 
 <===>
 ================================================================================
+<===> import/forward_after_change/warning-libsass
 <===> import/forward_nested_scope/input.scss
 x {
   $a: local;
@@ -49,6 +59,11 @@ $a: midstream;
 $a: original !default;
 b {c: $a}
 <===> import/forward_nested_scope/output.css
+x b {
+  c: local;
+}
+
+<===> import/forward_nested_scope/output-libsass.css
 x b {
   c: local;
 }
@@ -66,6 +81,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 
 <===>
 ================================================================================
+<===> import/forward_nested_scope/warning-libsass
 <===> import/use_outer_variable/input.scss
 $a: outer;
 @import "midstream";
@@ -75,6 +91,11 @@ $a: outer;
 $a: original !default;
 b {c: $a}
 <===> import/use_outer_variable/output.css
+b {
+  c: original;
+}
+
+<===> import/use_outer_variable/output-libsass.css
 b {
   c: original;
 }
@@ -92,6 +113,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 
 <===>
 ================================================================================
+<===> import/use_outer_variable/warning-libsass
 <===> use/outer_variable/input.scss
 $a: outer;
 @use "upstream";

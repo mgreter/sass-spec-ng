@@ -15,6 +15,14 @@ Expected output generated with dart-sass 1.93.1.
   a: b;
 }
 
+<===> extend/extender_line_break/output-libsass.css
+.x ~ .y, .p ~ .y,
+.q ~ .y {
+  a: b;
+}
+
+<===>
+================================================================================
 <===> parent/child/input.scss
 .a,
 .b {
@@ -26,6 +34,14 @@ Expected output generated with dart-sass 1.93.1.
   x: y;
 }
 
+<===> parent/child/output-libsass.css
+.a > .c,
+.b > .c {
+  x: y;
+}
+
+<===>
+================================================================================
 <===> parent/compound/input.scss
 .a,
 .b {
@@ -37,6 +53,14 @@ Expected output generated with dart-sass 1.93.1.
   x: y;
 }
 
+<===> parent/compound/output-libsass.css
+.a:hover,
+.b:hover {
+  x: y;
+}
+
+<===>
+================================================================================
 <===> parent/no_line_break/input.scss
 .a, .b {
   & ~ .c {x: y}
@@ -46,6 +70,13 @@ Expected output generated with dart-sass 1.93.1.
   x: y;
 }
 
+<===> parent/no_line_break/output-libsass.css
+.a ~ .c, .b ~ .c {
+  x: y;
+}
+
+<===>
+================================================================================
 <===> parent/several/input.scss
 .a,
 .b {
@@ -58,6 +89,15 @@ Expected output generated with dart-sass 1.93.1.
   x: y;
 }
 
+<===> parent/several/output-libsass.css
+.a + .c, .a > .d,
+.b + .c,
+.b > .d {
+  x: y;
+}
+
+<===>
+================================================================================
 <===> parent/sibling/input.scss
 .a,
 .b {

@@ -24,6 +24,16 @@ control. Expected output generated with dart-sass 1.93.1.
   };
 }
 
+<===> blank_lines/output-libsass.css
+.a {
+  --b: {
+    c: d;
+    e: f;
+  };
+}
+
+<===>
+================================================================================
 <===> bracketed/options.yml
 :output_style: compressed
 
@@ -42,6 +52,16 @@ control. Expected output generated with dart-sass 1.93.1.
   } ;
 }
 
+<===> bracketed/output-libsass.css
+.a {
+  --b: {
+    c: d;
+    e: f;
+  } ;
+}
+
+<===>
+================================================================================
 <===> multi_line/options.yml
 :output_style: compressed
 
@@ -56,6 +76,14 @@ control. Expected output generated with dart-sass 1.93.1.
     );
 }
 
+<===> multi_line/output-libsass.css
+.a {
+  --b: // (
+    );
+}
+
+<===>
+================================================================================
 <===> single_line/options.yml
 :output_style: compressed
 
@@ -70,3 +98,8 @@ control. Expected output generated with dart-sass 1.93.1.
   --c:value;
 }
 
+<===> single_line/output-libsass.css
+.a {
+  --b: value1 value2;
+  --c:value;
+}

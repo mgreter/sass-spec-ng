@@ -12,6 +12,13 @@ a {
   b: hsl(var(--foo));
 }
 
+<===> control/hsl_var/output-libsass.css
+a {
+  b: hsl(var(--foo));
+}
+
+<===>
+================================================================================
 <===> control/rgb_var/input.scss
 a {b: rgb(var(--foo))}
 <===> control/rgb_var/output.css
@@ -19,6 +26,13 @@ a {
   b: rgb(var(--foo));
 }
 
+<===> control/rgb_var/output-libsass.css
+a {
+  b: rgb(var(--foo));
+}
+
+<===>
+================================================================================
 <===> control/rgba_comma_args/input.scss
 a {b: rgba(1, 2, var(--foo))}
 <===> control/rgba_comma_args/output.css
@@ -26,6 +40,13 @@ a {
   b: rgba(1, 2, var(--foo));
 }
 
+<===> control/rgba_comma_args/output-libsass.css
+a {
+  b: rgba(1, 2, var(--foo));
+}
+
+<===>
+================================================================================
 <===> hsla/slash_alpha/input.scss
 a {b: hsla(var(--foo) / 0.4)}
 <===> hsla/slash_alpha/output.css
@@ -33,6 +54,13 @@ a {
   b: hsla(var(--foo)/0.4);
 }
 
+<===> hsla/slash_alpha/output-libsass.css
+a {
+  b: hsla(var(--foo)/0.4);
+}
+
+<===>
+================================================================================
 <===> hsla/space_list_env/input.scss
 a {b: hsla(1 2% 3% / env(--foo))}
 <===> hsla/space_list_env/output.css
@@ -40,6 +68,13 @@ a {
   b: hsla(1, 2%, 3%, env(--foo));
 }
 
+<===> hsla/space_list_env/output-libsass.css
+a {
+  b: hsla(1, 2%, 3%, env(--foo));
+}
+
+<===>
+================================================================================
 <===> hsla/var/input.scss
 a {b: hsla(var(--foo))}
 <===> hsla/var/output.css
@@ -47,6 +82,13 @@ a {
   b: hsla(var(--foo));
 }
 
+<===> hsla/var/output-libsass.css
+a {
+  b: hsla(var(--foo));
+}
+
+<===>
+================================================================================
 <===> rgba/slash_alpha/input.scss
 a {b: rgba(var(--foo) / 0.4)}
 <===> rgba/slash_alpha/output.css
@@ -54,6 +96,13 @@ a {
   b: rgba(var(--foo)/0.4);
 }
 
+<===> rgba/slash_alpha/output-libsass.css
+a {
+  b: rgba(var(--foo)/0.4);
+}
+
+<===>
+================================================================================
 <===> rgba/space_list_env/input.scss
 a {b: rgba(1 2 env(--foo))}
 <===> rgba/space_list_env/output.css
@@ -61,6 +110,13 @@ a {
   b: rgba(1, 2, env(--foo));
 }
 
+<===> rgba/space_list_env/output-libsass.css
+a {
+  b: rgba(1, 2, env(--foo));
+}
+
+<===>
+================================================================================
 <===> rgba/space_list_var/input.scss
 a {b: rgba(1 var(--foo) 3)}
 <===> rgba/space_list_var/output.css
@@ -68,6 +124,13 @@ a {
   b: rgba(1, var(--foo), 3);
 }
 
+<===> rgba/space_list_var/output-libsass.css
+a {
+  b: rgba(1, var(--foo), 3);
+}
+
+<===>
+================================================================================
 <===> rgba/var/input.scss
 a {b: rgba(var(--foo))}
 <===> rgba/var/output.css

@@ -49,6 +49,42 @@ x .a {
   m: n;
 }
 
+<===> load_css/plain_css_parent/nested_then_root/output-libsass.css
+x {
+  & .top {
+    m: n;
+  }
+}
+x .a {
+  &.b {
+    c: d;
+  }
+  .e & {
+    f: g;
+  }
+  & > .h {
+    i: j;
+  }
+}
+
+.a {
+  &.b {
+    c: d;
+  }
+  .e & {
+    f: g;
+  }
+  & > .h {
+    i: j;
+  }
+}
+
+& .top {
+  m: n;
+}
+
+<===>
+================================================================================
 <===> load_css/plain_css_parent/nested_twice/input.scss
 @use "sass:meta";
 x {@include meta.load-css("other")}
@@ -95,6 +131,43 @@ y .a {
   }
 }
 
+<===> load_css/plain_css_parent/nested_twice/output-libsass.css
+x {
+  & .top {
+    m: n;
+  }
+}
+x .a {
+  &.b {
+    c: d;
+  }
+  .e & {
+    f: g;
+  }
+  & > .h {
+    i: j;
+  }
+}
+
+y {
+  & .top {
+    m: n;
+  }
+}
+y .a {
+  &.b {
+    c: d;
+  }
+  .e & {
+    f: g;
+  }
+  & > .h {
+    i: j;
+  }
+}
+
+<===>
+================================================================================
 <===> load_css/pseudo_parent/nested_then_root/input.scss
 @use "sass:meta";
 x {@include meta.load-css("other")}
@@ -118,6 +191,24 @@ x {@include meta.load-css("other")}
   w: x;
 }
 
+<===> load_css/pseudo_parent/nested_then_root/output-libsass.css
+:not(x) {
+  c: d;
+}
+.u:is(x .v) {
+  w: x;
+}
+
+:not(&) {
+  c: d;
+}
+
+.u:is(& .v) {
+  w: x;
+}
+
+<===>
+================================================================================
 <===> load_css/pseudo_parent/nested_twice/input.scss
 @use "sass:meta";
 x {@include meta.load-css("other")}
@@ -140,6 +231,23 @@ y {@include meta.load-css("other")}
   w: x;
 }
 
+<===> load_css/pseudo_parent/nested_twice/output-libsass.css
+:not(x) {
+  c: d;
+}
+.u:is(x .v) {
+  w: x;
+}
+
+:not(y) {
+  c: d;
+}
+.u:is(y .v) {
+  w: x;
+}
+
+<===>
+================================================================================
 <===> load_css/pseudo_parent/root_then_nested/input.scss
 @use "sass:meta";
 @include meta.load-css("other");

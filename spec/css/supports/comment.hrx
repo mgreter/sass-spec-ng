@@ -273,6 +273,16 @@
   }
 }
 
+<===> function/before_close_paren/silent/output-libsass.css
+@supports a(b 
+  ) {
+  c {
+    d: e;
+  }
+}
+
+<===>
+================================================================================
 <===> anything/after_open_paren/loud/input.scss
 @supports (/**/ a b) {c {d: e}}
 
@@ -322,6 +332,16 @@
   }
 }
 
+<===> anything/after_ident/silent/output-libsass.css
+@supports (a 
+  b) {
+  c {
+    d: e;
+  }
+}
+
+<===>
+================================================================================
 <===> anything/before_close_paren/loud/input.scss
 @supports (a b /**/) {c {d: e}}
 
@@ -346,6 +366,16 @@
   }
 }
 
+<===> anything/before_close_paren/silent/output-libsass.css
+@supports (a b 
+  ) {
+  c {
+    d: e;
+  }
+}
+
+<===>
+================================================================================
 <===> after_query/loud/input.scss
 @supports (a: b) /**/ {c {d: e}}
 

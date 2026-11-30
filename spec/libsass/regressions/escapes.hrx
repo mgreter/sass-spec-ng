@@ -13,6 +13,15 @@ a {
   length: 1;
 }
 
+<===> max_code_point/output-libsass.css
+a {
+  not-replaced: true;
+  same-code-point: true;
+  length: 1;
+}
+
+<===>
+================================================================================
 <===> escaped_non_ascii/input.scss
 // An escaped multi-byte character is read as a whole
 @use "sass:string";
@@ -28,6 +37,15 @@ a {
   index: 1;
 }
 
+<===> escaped_non_ascii/output-libsass.css
+a {
+  equal: true;
+  length: 3;
+  index: 1;
+}
+
+<===>
+================================================================================
 <===> escaped_keyword/input.scss
 // `\74 ` is the letter "t", so this is the keyword `through`
 a {
@@ -39,6 +57,14 @@ a {
   b: 2;
 }
 
+<===> escaped_keyword/output-libsass.css
+a {
+  b: 1;
+  b: 2;
+}
+
+<===>
+================================================================================
 <===> error/escaped_keyword_truncated/input.scss
 // `\174 ` is U+0174, not "t" (it must not match `through`)
 a {

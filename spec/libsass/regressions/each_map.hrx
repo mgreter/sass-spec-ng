@@ -12,6 +12,14 @@ a {
   k2: v2 null;
 }
 
+<===> three_variables/output-libsass.css
+a {
+  k1: v1 null;
+  k2: v2 null;
+}
+
+<===>
+================================================================================
 <===> four_variables/input.scss
 @use "sass:meta";
 a {

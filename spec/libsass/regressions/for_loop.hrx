@@ -50,6 +50,35 @@ a {
   early-return: 4;
   early-return-down: 2;
 }
+<===> bounds/output-libsass.css
+a {
+  fuzzy: 1;
+  fuzzy: 2;
+  fuzzy: 3;
+  fuzzy-down: 3;
+  fuzzy-down: 2;
+  fuzzy-down: 1;
+  exclusive: 1;
+  exclusive: 2;
+  exclusive-down: 3;
+  exclusive-down: 2;
+  units: 1px;
+  units: 2px;
+  units: 3px;
+  coerce: 1cm;
+  coerce: 2cm;
+  single: 1;
+  neg: -2;
+  neg: -1;
+  neg: 0;
+  neg: 1;
+  neg-down: 1;
+  neg-down: 0;
+  neg-down: -1;
+  early-return: 4;
+  early-return-down: 2;
+}
+
 <===> bounds/error-dart-sass
 Error: 0.99999999999 is not an int.
    ,

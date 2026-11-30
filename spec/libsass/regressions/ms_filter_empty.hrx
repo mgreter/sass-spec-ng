@@ -12,6 +12,13 @@ a {
   b: alpha(opacity=50);
 }
 
+<===> filter/output-libsass.css
+a {
+  b: alpha(opacity=50);
+}
+
+<===>
+================================================================================
 <===> filter_multiple/input.scss
 a {b: alpha(opacity=50, foo=1)}
 <===> filter_multiple/output.css
@@ -19,6 +26,13 @@ a {
   b: alpha(opacity=50, foo=1);
 }
 
+<===> filter_multiple/output-libsass.css
+a {
+  b: alpha(opacity=50, foo=1);
+}
+
+<===>
+================================================================================
 <===> filter_whitespace/input.scss
 @use "sass:string";
 a {b: alpha(string.unquote("opacity = 50"))}
@@ -27,6 +41,13 @@ a {
   b: alpha(opacity = 50);
 }
 
+<===> filter_whitespace/output-libsass.css
+a {
+  b: alpha(opacity = 50);
+}
+
+<===>
+================================================================================
 <===> error/alpha_empty/input.scss
 @use "sass:string";
 a {b: alpha(string.unquote(""))}

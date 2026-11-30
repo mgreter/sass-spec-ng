@@ -12,6 +12,13 @@ can't get a suffix.
   b: c;
 }
 
+<===> extend/output-libsass.css
+.a, & {
+  b: c;
+}
+
+<===>
+================================================================================
 <===> function/nest/input.scss
 @use 'sass:selector';
 a {
@@ -24,6 +31,14 @@ a {
   d: f &.e;
 }
 
+<===> function/nest/output-libsass.css
+a {
+  b: & c;
+  d: f &.e;
+}
+
+<===>
+================================================================================
 <===> nested/compound/input.scss
 & {
   &.a {b: c}
@@ -33,6 +48,13 @@ a {
   b: c;
 }
 
+<===> nested/compound/output-libsass.css
+&.a {
+  b: c;
+}
+
+<===>
+================================================================================
 <===> nested/descendant/input.scss
 & {
   a & {b: c}
@@ -50,6 +72,19 @@ a & {
   h: i;
 }
 
+<===> nested/descendant/output-libsass.css
+a & {
+  b: c;
+}
+& + d {
+  e: f;
+}
+& g {
+  h: i;
+}
+
+<===>
+================================================================================
 <===> nested/suffix/input.scss
 &.a {
   &-b {c: d}
@@ -59,6 +94,13 @@ a & {
   c: d;
 }
 
+<===> nested/suffix/output-libsass.css
+&.a-b {
+  c: d;
+}
+
+<===>
+================================================================================
 <===> pseudo/input.scss
 :is(&) {a: b}
 :not(&).c {d: e}
@@ -71,6 +113,17 @@ a & {
   d: e;
 }
 
+<===> pseudo/output-libsass.css
+:is(&) {
+  a: b;
+}
+
+:not(&).c {
+  d: e;
+}
+
+<===>
+================================================================================
 <===> error/function_suffix/input.scss
 @use 'sass:selector';
 a {b: selector.nest('&', '&-c')}

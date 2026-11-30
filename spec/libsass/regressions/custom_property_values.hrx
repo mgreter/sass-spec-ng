@@ -14,6 +14,13 @@ dart-sass 1.93.1.
   --b: ;
 }
 
+<===> empty/interpolated_name/output-libsass.css
+.a {
+  --b: ;
+}
+
+<===>
+================================================================================
 <===> empty/interpolation/input.scss
 .a {--b:#{""};}
 <===> empty/interpolation/output.css
@@ -21,6 +28,13 @@ dart-sass 1.93.1.
   --b:;
 }
 
+<===> empty/interpolation/output-libsass.css
+.a {
+  --b:;
+}
+
+<===>
+================================================================================
 <===> empty/literal/input.scss
 .a {--b:;}
 <===> empty/literal/output.css
@@ -28,6 +42,13 @@ dart-sass 1.93.1.
   --b:;
 }
 
+<===> empty/literal/output-libsass.css
+.a {
+  --b:;
+}
+
+<===>
+================================================================================
 <===> empty/null/input.scss
 .a {--b: #{null};}
 <===> empty/null/output.css
@@ -35,6 +56,13 @@ dart-sass 1.93.1.
   --b: ;
 }
 
+<===> empty/null/output-libsass.css
+.a {
+  --b: ;
+}
+
+<===>
+================================================================================
 <===> empty/whitespace/input.scss
 .a {--b: ;}
 <===> empty/whitespace/output.css
@@ -42,6 +70,13 @@ dart-sass 1.93.1.
   --b: ;
 }
 
+<===> empty/whitespace/output-libsass.css
+.a {
+  --b: ;
+}
+
+<===>
+================================================================================
 <===> indentation/below_name/input.scss
 .a {
   --b:
@@ -57,6 +92,16 @@ dart-sass 1.93.1.
     e;
 }
 
+<===> indentation/below_name/output-libsass.css
+.a {
+  --b:
+     c
+  d
+    e;
+}
+
+<===>
+================================================================================
 <===> indentation/deeper_name/input.scss
 .a {
          --b: {
@@ -70,6 +115,15 @@ dart-sass 1.93.1.
   };
 }
 
+<===> indentation/deeper_name/output-libsass.css
+.a {
+  --b: {
+    c: d;
+  };
+}
+
+<===>
+================================================================================
 <===> indentation/nested_media/input.scss
 @media print {
   .a {
@@ -87,6 +141,17 @@ dart-sass 1.93.1.
   }
 }
 
+<===> indentation/nested_media/output-libsass.css
+@media print {
+  .a {
+    --b: {
+          c: d;
+        };
+  }
+}
+
+<===>
+================================================================================
 <===> indentation/trailing_whitespace/input.scss
 .a {
   --b: x   
