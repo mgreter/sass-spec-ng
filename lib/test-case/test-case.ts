@@ -80,8 +80,12 @@ export default class TestCase {
     const outputStyle = (await this.dir.options()).outputStyle(this.impl);
 
     const cmdArgs = [];
-    if (this.impl === 'dart-sass' && outputStyle) {
-      cmdArgs.push('--style', outputStyle);
+    if (outputStyle) {
+      if (this.impl === 'dart-sass') {
+        cmdArgs.push('--style', outputStyle);
+      } else if (this.impl === 'libsass') {
+        cmdArgs.push('-t', outputStyle);
+      }
     }
     if (precision) {
       cmdArgs.push('--precision');

@@ -158,5 +158,49 @@ OUTPUT
         expect.arrayContaining(['--style']),
       );
     });
+
+    it('passes output styles to LibSass using SassC syntax', async () => {
+      const contents = `
+<===> options.yml
+:output_style: compact
+<===> input.scss
+stdout: OUTPUT
+status: 0
+<===> output.css
+OUTPUT
+`.trim();
+      const compile = jest.fn(async () => ({
+        stdout: '',
+        stderr: '',
+        status: 0,
+      }));
+      const dir = await fromContents(contents);
+      await TestCase.create(dir, 'libsass', {compile, shutdown() {}});
+      expect(compile).toHaveBeenCalledWith(
+        expect.anything(),
+        expect.arrayContaining(['-t', 'compact']),
+      );
+    });
+
+    it('defaults LibSass output to expanded', async () => {
+      const contents = `
+<===> input.scss
+stdout: OUTPUT
+status: 0
+<===> output.css
+OUTPUT
+`.trim();
+      const compile = jest.fn(async () => ({
+        stdout: '',
+        stderr: '',
+        status: 0,
+      }));
+      const dir = await fromContents(contents);
+      await TestCase.create(dir, 'libsass', {compile, shutdown() {}});
+      expect(compile).toHaveBeenCalledWith(
+        expect.anything(),
+        expect.arrayContaining(['-t', 'expanded']),
+      );
+    });
   });
 });
