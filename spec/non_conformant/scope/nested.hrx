@@ -21,3 +21,11 @@ $foo: 42;
 .bar {
   content: 1337;
 }
+
+<===> output-libsass.css
+.foo {
+  content: 42;
+}
+.bar {
+  content: 1337;
+}

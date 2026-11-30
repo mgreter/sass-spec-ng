@@ -248,3 +248,11 @@ Error: expected more input.
   |    ^
   '
   input.sass 3:4  root stylesheet
+
+<===> error/indented_unclosed_attribute/error-libsass
+Error: expected more input.
+  ,
+3 | [ab
+  |    ^
+  '
+  input.sass 3:4  root stylesheet

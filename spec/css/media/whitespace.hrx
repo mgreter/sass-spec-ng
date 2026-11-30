@@ -128,6 +128,14 @@ Error: expected selector.
   '
   input.sass 2:7  root stylesheet
 
+<===> error/logic_sequence/before_operator/sass/error-libsass
+Error: expected selector.
+  ,
+2 |   and (c: d)
+  |       ^
+  '
+  input.sass 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> error/logic_sequence/after_operator/sass/input.sass

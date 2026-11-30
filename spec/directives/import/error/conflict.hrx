@@ -29,6 +29,16 @@ Error: It's not clear which file to import. Found:
   '
   input.scss 3:9  root stylesheet
 
+<===> partial/error-libsass
+Error: It's not clear which file to import. Found:
+  _other.scss
+  other.scss
+  ,
+3 | @import "other";
+  |         ^^^^^^^
+  '
+  input.scss 3:9  root stylesheet
+
 <===>
 ================================================================================
 <===> extension/input.scss
@@ -54,6 +64,16 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 3:9  root stylesheet
 
+Error: It's not clear which file to import. Found:
+  other.sass
+  other.scss
+  ,
+3 | @import "other";
+  |         ^^^^^^^
+  '
+  input.scss 3:9  root stylesheet
+
+<===> extension/error-libsass
 Error: It's not clear which file to import. Found:
   other.sass
   other.scss
@@ -108,6 +128,18 @@ Error: It's not clear which file to import. Found:
   '
   input.scss 3:9  root stylesheet
 
+<===> all/error-libsass
+Error: It's not clear which file to import. Found:
+  _other.sass
+  other.sass
+  _other.scss
+  other.scss
+  ,
+3 | @import "other";
+  |         ^^^^^^^
+  '
+  input.scss 3:9  root stylesheet
+
 <===>
 ================================================================================
 <===> index/input.scss
@@ -132,6 +164,16 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 3:9  root stylesheet
 
+Error: It's not clear which file to import. Found:
+  other/_index.scss
+  other/index.scss
+  ,
+3 | @import "other";
+  |         ^^^^^^^
+  '
+  input.scss 3:9  root stylesheet
+
+<===> index/error-libsass
 Error: It's not clear which file to import. Found:
   other/_index.scss
   other/index.scss
@@ -175,6 +217,16 @@ Error: It's not clear which file to import. Found:
   '
   input.scss 3:9  root stylesheet
 
+<===> import_only/no_extension/error-libsass
+Error: It's not clear which file to import. Found:
+  other.import.sass
+  other.import.scss
+  ,
+3 | @import "other";
+  |         ^^^^^^^
+  '
+  input.scss 3:9  root stylesheet
+
 <===>
 ================================================================================
 <===> import_only/with_extension/input.scss
@@ -199,6 +251,16 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 3:9  root stylesheet
 
+Error: It's not clear which file to import. Found:
+  _other.import.scss
+  other.import.scss
+  ,
+3 | @import "other.scss";
+  |         ^^^^^^^^^^^^
+  '
+  input.scss 3:9  root stylesheet
+
+<===> import_only/with_extension/error-libsass
 Error: It's not clear which file to import. Found:
   _other.import.scss
   other.import.scss

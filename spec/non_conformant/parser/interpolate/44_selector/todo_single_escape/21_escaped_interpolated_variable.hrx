@@ -18,7 +18,7 @@ Error: expected selector.
 <===> error-libsass
 Error: expected selector.
   ,
-3 | .test21@bar { content: '2.1'}
+3 | .test21@bar { content: '2.1'; }
   |        ^
   '
   input.scss 3:8  root stylesheet

@@ -18,3 +18,11 @@ Error: Can't find stylesheet to import.
   |         ^^^^^^^^^^^^^^^^^^^
   '
   input.scss 1:9  root stylesheet
+
+<===> error-libsass
+Error: Can't find stylesheet to import.
+  ,
+1 | @import "../does-not-exist";
+  |         ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:9  root stylesheet

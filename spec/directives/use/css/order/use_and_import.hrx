@@ -28,6 +28,18 @@ a {
   file: midstream;
 }
 
+<===> use_into_use/import_above_rule/output-libsass.css
+@import "upstream.css";
+@import "midstream.css";
+@import "input.css";
+a {
+  file: upstream;
+}
+
+a {
+  file: midstream;
+}
+
 <===>
 ================================================================================
 <===> use_into_use/import_below_rule/input.scss
@@ -52,6 +64,18 @@ a {file: upstream}
 @import "midstream.css";
 @import "input.css";
 
+a {
+  file: upstream;
+}
+
+a {
+  file: midstream;
+}
+
+<===> use_into_use/import_below_rule/output-libsass.css
+@import "upstream.css";
+@import "midstream.css";
+@import "input.css";
 a {
   file: upstream;
 }

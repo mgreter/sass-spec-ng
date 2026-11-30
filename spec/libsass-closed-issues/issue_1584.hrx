@@ -47,3 +47,20 @@
 .nest4 {
   color: yellow;
 }
+
+<===> output-libsass.css
+.nest1 {
+  color: red;
+}
+
+.nest2 {
+  color: green;
+}
+
+.nest3 {
+  color: blue;
+}
+
+.nest4 {
+  color: yellow;
+}

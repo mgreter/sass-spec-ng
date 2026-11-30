@@ -154,3 +154,11 @@ Error: expected selector.
   |  ^
   '
   input.sass 3:2  root stylesheet
+
+<===> error/loud/sass/indented/closed_no_indent/error-libsass
+Error: expected selector.
+  ,
+3 | */
+  |  ^
+  '
+  input.sass 3:2  root stylesheet
