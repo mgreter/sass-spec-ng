@@ -214,6 +214,15 @@ a {
 /* between */
 /* after */
 
+<===> loud/repeated_use/output-libsass.css
+/* before */
+a {
+  b: c;
+}
+
+/* between */
+/* after */
+
 <===>
 ================================================================================
 <===> loud/skip/input.scss

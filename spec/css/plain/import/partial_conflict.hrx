@@ -26,3 +26,13 @@ Error: It's not clear which file to import. Found:
   |         ^^^^^^^
   '
   input.scss 1:9  root stylesheet
+
+<===> error-libsass
+Error: It's not clear which file to import. Found:
+  _plain.css
+  plain.css
+  ,
+1 | @import "plain";
+  |         ^^^^^^^
+  '
+  input.scss 1:9  root stylesheet

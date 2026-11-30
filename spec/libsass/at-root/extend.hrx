@@ -30,3 +30,12 @@ bar {
 baz {
   color: blue;
 }
+
+<===> output-libsass.css
+bar {
+  color: red;
+}
+
+baz {
+  color: blue;
+}

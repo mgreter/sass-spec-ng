@@ -467,3 +467,11 @@ Error: Can't find stylesheet to import.
   |         ^^^^^^^^^^
   '
   input.scss 1:9  root stylesheet
+
+<===> index/dir_dot_scss/error-libsass
+Error: Can't find stylesheet to import.
+  ,
+1 | @import "dir.scss";
+  |         ^^^^^^^^^^
+  '
+  input.scss 1:9  root stylesheet

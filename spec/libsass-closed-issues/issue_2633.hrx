@@ -46,3 +46,22 @@ $result1: selector.unify($sel1, $sel2);
 .a > .c, .a > .d, .b > .c, .b > .d {
   color: red;
 }
+
+<===> output-libsass.css
+.something__child + .something__child--mod1.something__child--mod2 {
+  /* nothing */
+}
+
+.a {
+  color: blue;
+}
+.a > .b {
+  color: red;
+}
+
+.a, .b {
+  color: blue;
+}
+.a > .c, .a > .d, .b > .c, .b > .d {
+  color: red;
+}

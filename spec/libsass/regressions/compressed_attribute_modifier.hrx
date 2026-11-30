@@ -45,30 +45,4 @@ a[b|=c] {
 }
 
 <===> modifiers/output-libsass.css
-a[b="c d" i] {
-  x: y;
-}
-
-a[b=c i] {
-  x: y;
-}
-
-a[b=c s] {
-  x: y;
-}
-
-a[b="--c" i] {
-  x: y;
-}
-
-a[b="c d"] {
-  x: y;
-}
-
-a[b] {
-  x: y;
-}
-
-a[b|=c] {
-  x: y;
-}
+a[b="c d"i]{x:y}a[b=c i]{x:y}a[b=c s]{x:y}a[b="--c"i]{x:y}a[b="c d"]{x:y}a[b]{x:y}a[b|=c]{x:y}

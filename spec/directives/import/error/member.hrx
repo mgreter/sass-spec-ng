@@ -24,6 +24,14 @@ Error: Undefined variable.
   '
   input.scss 3:7  root stylesheet
 
+<===> inaccessible/nested/variable/error-libsass
+Error: Undefined variable.
+  ,
+3 | b {c: $d}
+  |       ^^
+  '
+  input.scss 3:7  root stylesheet
+
 <===>
 ================================================================================
 <===> inaccessible/nested/mixin/input.scss
@@ -45,6 +53,14 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:12  root stylesheet
 
+Error: Undefined mixin.
+  ,
+3 | b {@include c}
+  |    ^^^^^^^^^^
+  '
+  input.scss 3:4  root stylesheet
+
+<===> inaccessible/nested/mixin/error-libsass
 Error: Undefined mixin.
   ,
 3 | b {@include c}
