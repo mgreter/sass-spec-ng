@@ -1,3 +1,5 @@
+<===> input.scss
+a {b: 'abc
 <===> error
 Error: Expected '.
   ,
@@ -5,5 +7,4 @@ Error: Expected '.
   |           ^
   '
   input.scss 1:11  root stylesheet
-<===> input.scss
-a {b: 'abc
+

@@ -70,6 +70,7 @@ Error: expected "{".
   '
   _upstream.scss 1:5  @import
   input.scss 1:9      root stylesheet
+
 <===> root/error-libsass
 Error: expected "{".
   ,

@@ -11,8 +11,7 @@ a {@include meta.load-css('other')}
     d: e;
   }
 }
-<===>
-================================================================================
+
 <===> unknown_at_root/input.scss
 // The children used to escape the at-rule (@foo {} .c {...})
 @use 'sass:meta';
@@ -25,8 +24,7 @@ a {@include meta.load-css('other')}
     d: e;
   }
 }
-<===>
-================================================================================
+
 <===> unknown_twice/input.scss
 @use 'sass:meta';
 a {@include meta.load-css('other')}
@@ -45,8 +43,7 @@ b {@include meta.load-css('other')}
     d: e;
   }
 }
-<===>
-================================================================================
+
 <===> unknown_nested/input.scss
 @use 'sass:meta';
 a {@include meta.load-css('other')}
@@ -60,8 +57,7 @@ a {@include meta.load-css('other')}
     }
   }
 }
-<===>
-================================================================================
+
 <===> unknown_declarations/input.scss
 @use 'sass:meta';
 a {@include meta.load-css('other')}
@@ -71,8 +67,7 @@ a {@include meta.load-css('other')}
 @foo {
   d: e;
 }
-<===>
-================================================================================
+
 <===> media_in_style_rule/input.scss
 // The media rule of the module used to be added unchanged
 // (without the surrounding style rule)
@@ -86,8 +81,7 @@ a {@include meta.load-css('other')}
     d: e;
   }
 }
-<===>
-================================================================================
+
 <===> media_merged/input.scss
 @use 'sass:meta';
 @media (min-width: 1px) {
@@ -101,8 +95,7 @@ a {@include meta.load-css('other')}
     d: e;
   }
 }
-<===>
-================================================================================
+
 <===> media_extend/input.scss
 @use 'sass:meta';
 a {@include meta.load-css('other')}
@@ -117,8 +110,7 @@ a {@include meta.load-css('other')}
     d: e;
   }
 }
-<===>
-================================================================================
+
 <===> supports_at_root/input.scss
 // The @supports rule of the module used to be dropped
 @use 'sass:meta';
@@ -131,8 +123,7 @@ a {@include meta.load-css('other')}
     d: e;
   }
 }
-<===>
-================================================================================
+
 <===> supports_in_style_rule/input.scss
 @use 'sass:meta';
 a {@include meta.load-css('other')}

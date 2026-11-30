@@ -27,6 +27,18 @@ a x {
     v: 2;
   }
 }
+
+<===> import/mixed/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {@import "plain"}
+  |            ^^^^^^^
+  '
+    input.scss 1:12  root stylesheet
+
 <===>
 ================================================================================
 <===> load_css/after_use/input.scss
@@ -49,8 +61,7 @@ a {
     }
   }
 }
-<===>
-================================================================================
+
 <===> load_css/mixed/input.scss
 @use "sass:meta";
 a {@include meta.load-css("plain")}
@@ -75,8 +86,7 @@ a x {
     v: 2;
   }
 }
-<===>
-================================================================================
+
 <===> load_css/top_level_parent/input.scss
 @use "sass:meta";
 a {@include meta.load-css("plain")}

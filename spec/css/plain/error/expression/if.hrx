@@ -273,6 +273,7 @@ Error: Interpolation isn't allowed in plain CSS.
   '
   plain.css 1:11  @use
   input.scss 1:1  root stylesheet
+
 <===> interp/paren/error-libsass
 Error: Interpolation isn't allowed in plain CSS.
   ,

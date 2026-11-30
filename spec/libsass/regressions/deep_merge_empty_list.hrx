@@ -9,8 +9,7 @@ a {b: meta.inspect(map.deep-merge((c: 1), (c: ())))}
 a {
   b: (c: ());
 }
-<===>
-================================================================================
+
 <===> list_by_empty_list/input.scss
 @use 'sass:map';
 @use 'sass:meta';
@@ -19,8 +18,7 @@ a {b: meta.inspect(map.deep-merge((c: 1 2), (c: ())))}
 a {
   b: (c: ());
 }
-<===>
-================================================================================
+
 <===> null_by_empty_list/input.scss
 @use 'sass:map';
 @use 'sass:meta';
@@ -29,8 +27,7 @@ a {b: meta.inspect(map.deep-merge((c: null), (c: ())))}
 a {
   b: (c: ());
 }
-<===>
-================================================================================
+
 <===> number_by_bracketed_empty_list/input.scss
 @use 'sass:map';
 @use 'sass:meta';
@@ -39,8 +36,7 @@ a {b: meta.inspect(map.deep-merge((c: 1), (c: [])))}
 a {
   b: (c: []);
 }
-<===>
-================================================================================
+
 <===> nested/input.scss
 @use 'sass:map';
 @use 'sass:meta';
@@ -49,8 +45,7 @@ a {b: meta.inspect(map.deep-merge((c: (d: 1, e: 2)), (c: (d: ()))))}
 a {
   b: (c: (d: (), e: 2));
 }
-<===>
-================================================================================
+
 <===> empty_list_by_empty_list/input.scss
 // Both count as empty maps, so the value of $map1 is kept
 @use 'sass:map';

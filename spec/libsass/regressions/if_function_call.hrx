@@ -22,3 +22,39 @@ a {
   f: yes;
   g: 2;
 }
+
+<===> call/warning
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+Suggestion: if(sass(false): 1; else: 2)
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+8 |   g: if(false, 1, 2);
+  |      ^^^^^^^^^^^^^^^
+  '
+    input.scss 8:6  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+7 |   f: call(get-function("if"), 0, yes, no);
+  |           ^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 7:11  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.call instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+7 |   f: call(get-function("if"), 0, yes, no);
+  |      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 7:6  root stylesheet
+

@@ -16,8 +16,19 @@ a {
   c: 2;
   d: 1;
 }
-<===>
-================================================================================
+
+<===> deep_merge/warning
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use list.length instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+4 | a {b: map.get($m, (), x); c: map.get($m, (), y); d: length($m)}
+  |                                                     ^^^^^^^^^^
+  '
+    input.scss 4:53  root stylesheet
+
 <===> get/bracketed_key/input.scss
 @use "sass:map";
 $empty-map: map.remove((a: 1), a);
@@ -28,8 +39,7 @@ a {
   b: found;
   c: found;
 }
-<===>
-================================================================================
+
 <===> get/comma_key/input.scss
 @use "sass:list";
 @use "sass:map";
@@ -42,8 +52,7 @@ a {
   b: found;
   c: found;
 }
-<===>
-================================================================================
+
 <===> get/list_key_map_lookup/input.scss
 @use "sass:map";
 $empty-map: map.remove((a: 1), a);
@@ -53,8 +62,7 @@ a {b: map.get($m, $empty-map)}
 a {
   b: found;
 }
-<===>
-================================================================================
+
 <===> get/map_key_list_lookup/input.scss
 @use "sass:map";
 $empty-map: map.remove((a: 1), a);
@@ -64,8 +72,7 @@ a {b: map.get($m, ())}
 a {
   b: found;
 }
-<===>
-================================================================================
+
 <===> has_key/input.scss
 @use "sass:map";
 $empty-map: map.remove((a: 1), a);
@@ -75,8 +82,7 @@ a {b: map.has-key($m, $empty-map)}
 a {
   b: true;
 }
-<===>
-================================================================================
+
 <===> merge/input.scss
 @use "sass:map";
 $empty-map: map.remove((a: 1), a);
@@ -87,8 +93,19 @@ a {
   b: 2;
   c: 1;
 }
-<===>
-================================================================================
+
+<===> merge/warning
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use list.length instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+4 | a {b: map.get($m, ()); c: length($m)}
+  |                           ^^^^^^^^^^
+  '
+    input.scss 4:27  root stylesheet
+
 <===> non_empty_lists/input.scss
 @use "sass:map";
 $m: ((1 2): a, (1, 2): b, [1 2]: c);
@@ -100,3 +117,16 @@ a {
   d: c;
   e: 3;
 }
+
+<===> non_empty_lists/warning
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use list.length instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+3 | a {b: map.get($m, (1 2)); c: map.get($m, (1, 2)); d: map.get($m, [1 2]); e: length($m)}
+  |                                                                             ^^^^^^^^^^
+  '
+    input.scss 3:77  root stylesheet
+

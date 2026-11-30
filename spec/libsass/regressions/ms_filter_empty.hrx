@@ -11,16 +11,14 @@ a {b: alpha(opacity=50)}
 a {
   b: alpha(opacity=50);
 }
-<===>
-================================================================================
+
 <===> filter_multiple/input.scss
 a {b: alpha(opacity=50, foo=1)}
 <===> filter_multiple/output.css
 a {
   b: alpha(opacity=50, foo=1);
 }
-<===>
-================================================================================
+
 <===> filter_whitespace/input.scss
 @use "sass:string";
 a {b: alpha(string.unquote("opacity = 50"))}
@@ -28,18 +26,30 @@ a {b: alpha(string.unquote("opacity = 50"))}
 a {
   b: alpha(opacity = 50);
 }
-<===>
-================================================================================
+
 <===> error/alpha_empty/input.scss
 @use "sass:string";
 a {b: alpha(string.unquote(""))}
 <===> error/alpha_empty/error
+DEPRECATION WARNING [color-opacity]: alpha() is deprecated. Suggestion:
+
+color.channel($color, "alpha")
+
+More info: https://sass-lang.com/d/color-opacity
+
+  ,
+2 | a {b: alpha(string.unquote(""))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 Error: $color:  is not a color.
   ,
 2 | a {b: alpha(string.unquote(""))}
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+
 <===> error/alpha_empty/error-libsass
 Error: $color:  is not a color.
   ,
@@ -64,6 +74,7 @@ Error: Only 1 argument allowed, but 2 were passed.
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+
 <===> error/multiple_empty/error-libsass
 Error: Only 1 argument allowed, but 2 were passed.
   ,
@@ -82,12 +93,25 @@ Error: Only 1 argument allowed, but 2 were passed.
 @use "sass:string";
 a {b: alpha(string.unquote("opacity"))}
 <===> error/no_equals/error
+DEPRECATION WARNING [color-opacity]: alpha() is deprecated. Suggestion:
+
+color.channel($color, "alpha")
+
+More info: https://sass-lang.com/d/color-opacity
+
+  ,
+2 | a {b: alpha(string.unquote("opacity"))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 Error: $color: opacity is not a color.
   ,
 2 | a {b: alpha(string.unquote("opacity"))}
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+
 <===> error/no_equals/error-libsass
 Error: $color: opacity is not a color.
   ,
@@ -106,12 +130,24 @@ Error: $color: opacity is not a color.
 @use "sass:string";
 a {b: opacity(string.unquote(""))}
 <===> error/opacity_empty/error
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.opacity instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | a {b: opacity(string.unquote(""))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 Error: $color:  is not a color.
   ,
 2 | a {b: opacity(string.unquote(""))}
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+
 <===> error/opacity_empty/error-libsass
 Error: $color:  is not a color.
   ,

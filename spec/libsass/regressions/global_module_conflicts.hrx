@@ -25,8 +25,7 @@ a {
   x: left;
   x: local;
 }
-<===>
-================================================================================
+
 <===> unused_conflict/local_member/input.scss
 @use "left" as *;
 @use "right" as *;
@@ -44,8 +43,7 @@ $a: right;
 a {
   b: local;
 }
-<===>
-================================================================================
+
 <===> unused_conflict/namespaced/input.scss
 @use "left" as *;
 @use "right" as *;
@@ -69,8 +67,7 @@ a {
   c: right;
   x: right;
 }
-<===>
-================================================================================
+
 <===> unused_conflict/unused/input.scss
 @use "left" as *;
 @use "right" as *;

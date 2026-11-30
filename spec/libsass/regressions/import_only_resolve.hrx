@@ -16,8 +16,21 @@ a {
 a {
   b: import-only;
 }
+
+<===> use_then_import/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+5 | @import 'x';
+  |         ^^^
+  '
+    input.scss 5:9  root stylesheet
+
 <===>
 ================================================================================
+
 <===> import_then_load_css/input.scss
 @use 'sass:meta';
 @import 'x';
@@ -34,8 +47,21 @@ a {
 c a {
   b: plain;
 }
+
+<===> import_then_load_css/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | @import 'x';
+  |         ^^^
+  '
+    input.scss 2:9  root stylesheet
+
 <===>
 ================================================================================
+
 <===> load_css_then_import/input.scss
 @use 'sass:meta';
 c {@include meta.load-css('x')}
@@ -52,3 +78,15 @@ c a {
 a {
   b: import-only;
 }
+
+<===> load_css_then_import/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+3 | @import 'x';
+  |         ^^^
+  '
+    input.scss 3:9  root stylesheet
+

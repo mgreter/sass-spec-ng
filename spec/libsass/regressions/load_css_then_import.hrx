@@ -14,6 +14,16 @@ A module loaded with `meta.load-css()` and then imported again evaluates its
 $a: 0 !default;
 b {c: $a}
 <===> use_with/error
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+3 | @import "n";
+  |         ^^^
+  '
+    input.scss 3:9  root stylesheet
+
 Error: This module was already loaded, so it can't be configured using "with".
   ,
 1 | @use "x" with ($a: 1);
@@ -22,6 +32,7 @@ Error: This module was already loaded, so it can't be configured using "with".
   '
   _n.scss 1:1     @import
   input.scss 3:9  root stylesheet
+
 <===> use_with/error-libsass
 Error: This module was already loaded, so it can't be configured using "with".
   ,

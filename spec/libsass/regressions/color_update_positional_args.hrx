@@ -14,6 +14,7 @@ Error: Only one positional argument is allowed. All other arguments must be pass
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> change/input.scss
@@ -26,6 +27,7 @@ Error: Only one positional argument is allowed. All other arguments must be pass
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> scale/input.scss

@@ -14,8 +14,7 @@ a {
   b: calc(infinity * 1px * 1em);
   c: "px*em";
 }
-<===>
-================================================================================
+
 <===> unit_then_inspect/input.scss
 @use 'sass:math';
 @use 'sass:meta';
@@ -29,8 +28,7 @@ a {
   c: "px*em";
   b: calc(infinity * 1px * 1em);
 }
-<===>
-================================================================================
+
 <===> denominator/input.scss
 @use 'sass:math';
 @use 'sass:meta';

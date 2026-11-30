@@ -48,8 +48,7 @@ x .a {
 & .top {
   m: n;
 }
-<===>
-================================================================================
+
 <===> load_css/plain_css_parent/nested_twice/input.scss
 @use "sass:meta";
 x {@include meta.load-css("other")}
@@ -95,8 +94,7 @@ y .a {
     i: j;
   }
 }
-<===>
-================================================================================
+
 <===> load_css/pseudo_parent/nested_then_root/input.scss
 @use "sass:meta";
 x {@include meta.load-css("other")}
@@ -119,8 +117,7 @@ x {@include meta.load-css("other")}
 .u:is(& .v) {
   w: x;
 }
-<===>
-================================================================================
+
 <===> load_css/pseudo_parent/nested_twice/input.scss
 @use "sass:meta";
 x {@include meta.load-css("other")}
@@ -142,8 +139,7 @@ y {@include meta.load-css("other")}
 .u:is(y .v) {
   w: x;
 }
-<===>
-================================================================================
+
 <===> load_css/pseudo_parent/root_then_nested/input.scss
 @use "sass:meta";
 @include meta.load-css("other");

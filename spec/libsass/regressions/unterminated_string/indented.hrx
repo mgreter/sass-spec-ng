@@ -1,3 +1,5 @@
+<===> input.sass
+$x: "abc
 <===> error
 Error: Expected ".
   ,
@@ -5,5 +7,4 @@ Error: Expected ".
   |         ^
   '
   input.sass 1:9  root stylesheet
-<===> input.sass
-$x: "abc
+

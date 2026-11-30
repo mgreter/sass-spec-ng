@@ -15,6 +15,7 @@ Error: At-rules may not be used within nested declarations.
   '
   input.scss 1:11  m()
   input.scss 2:8   root stylesheet
+
 <===> at_rule/error-libsass
 Error: At-rules may not be used within nested declarations.
   ,
@@ -40,6 +41,7 @@ Error: At-rules may not be used within nested declarations.
   '
   input.scss 1:11  m()
   input.scss 2:8   root stylesheet
+
 <===> at_rule_childless/error-libsass
 Error: At-rules may not be used within nested declarations.
   ,
@@ -66,6 +68,7 @@ Error: @extend may only be used within style rules.
   '
   input.scss 2:11  m()
   input.scss 3:8   root stylesheet
+
 <===> extend/error-libsass
 Error: @extend may only be used within style rules.
   ,
@@ -93,6 +96,7 @@ Error: Media rules may not be used within nested declarations.
   '
   _up.scss 1:1    load-css()
   input.scss 2:8  root stylesheet
+
 <===> load_css/error-libsass
 Error: Media rules may not be used within nested declarations.
   ,
@@ -118,6 +122,7 @@ Error: Media rules may not be used within nested declarations.
   '
   input.scss 1:11  m()
   input.scss 2:8   root stylesheet
+
 <===> media/error-libsass
 Error: Media rules may not be used within nested declarations.
   ,
@@ -143,6 +148,7 @@ Error: Supports rules may not be used within nested declarations.
   '
   input.scss 1:11  m()
   input.scss 2:8   root stylesheet
+
 <===> supports/error-libsass
 Error: Supports rules may not be used within nested declarations.
   ,

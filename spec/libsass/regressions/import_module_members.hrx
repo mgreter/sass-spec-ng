@@ -20,8 +20,21 @@ $a: 0 !default;
 a {
   b: 4;
 }
+
+<===> forward_prefix/assign/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @import "p";
+  |         ^^^
+  '
+    input.scss 1:9  root stylesheet
+
 <===>
 ================================================================================
+
 <===> forward_prefix/config/input.scss
 $p-a: 5;
 @import "pc";
@@ -34,8 +47,21 @@ b {c: $a}
 b {
   c: 5;
 }
+
+<===> forward_prefix/config/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | @import "pc";
+  |         ^^^^
+  '
+    input.scss 2:9  root stylesheet
+
 <===>
 ================================================================================
+
 <===> forward_prefix/double/input.scss
 @import "d";
 a {b: $q-p-a; c: q-p-fx()}
@@ -52,8 +78,21 @@ a {
   b: 0;
   c: fx;
 }
+
+<===> forward_prefix/double/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @import "d";
+  |         ^^^
+  '
+    input.scss 1:9  root stylesheet
+
 <===>
 ================================================================================
+
 <===> forward_prefix/function/input.scss
 @import "p";
 a {b: p-fx()}
@@ -67,8 +106,21 @@ $a: 0 !default;
 a {
   b: fx;
 }
+
+<===> forward_prefix/function/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @import "p";
+  |         ^^^
+  '
+    input.scss 1:9  root stylesheet
+
 <===>
 ================================================================================
+
 <===> forward_prefix/hide/input.scss
 @import "h";
 a {b: $p-a; c: p-fx()}
@@ -83,8 +135,21 @@ a {
   b: 0;
   c: p-fx();
 }
+
+<===> forward_prefix/hide/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @import "h";
+  |         ^^^
+  '
+    input.scss 1:9  root stylesheet
+
 <===>
 ================================================================================
+
 <===> forward_prefix/mixin/input.scss
 @import "p";
 a {@include p-mx}
@@ -98,8 +163,21 @@ $a: 0 !default;
 a {
   m: x;
 }
+
+<===> forward_prefix/mixin/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @import "p";
+  |         ^^^
+  '
+    input.scss 1:9  root stylesheet
+
 <===>
 ================================================================================
+
 <===> forward_prefix/nested/input.scss
 a {@import "p"; b: $p-a}
 <===> forward_prefix/nested/_p.scss
@@ -112,8 +190,21 @@ $a: 0 !default;
 a {
   b: 0;
 }
+
+<===> forward_prefix/nested/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {@import "p"; b: $p-a}
+  |            ^^^
+  '
+    input.scss 1:12  root stylesheet
+
 <===>
 ================================================================================
+
 <===> forward_prefix/variable/input.scss
 @import "p";
 a {b: $p-a}
@@ -127,8 +218,51 @@ $a: 0 !default;
 a {
   b: 0;
 }
+
+<===> forward_prefix/variable/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @import "p";
+  |         ^^^
+  '
+    input.scss 1:9  root stylesheet
+
 <===>
 ================================================================================
+
+<===> forward_prefix/unprefixed/input.scss
+@import "p";
+a {b: $a}
+<===> forward_prefix/unprefixed/_p.scss
+@forward "x" as p-*;
+<===> forward_prefix/unprefixed/_x.scss
+$a: 0 !default;
+@function fx() {@return fx}
+@mixin mx {m: x}
+<===> forward_prefix/unprefixed/error
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @import "p";
+  |         ^^^
+  '
+    input.scss 1:9  root stylesheet
+
+Error: Undefined variable.
+  ,
+2 | a {b: $a}
+  |       ^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
+
 <===> use_in_import/alias/input.scss
 @import "v";
 <===> use_in_import/alias/_v.scss
@@ -143,8 +277,21 @@ b {
   c: 0;
   m: x;
 }
+
+<===> use_in_import/alias/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @import "v";
+  |         ^^^
+  '
+    input.scss 1:9  root stylesheet
+
 <===>
 ================================================================================
+
 <===> use_in_import/members/input.scss
 @import "u";
 a {@include mu; c: fu()}
@@ -163,8 +310,21 @@ a {
   m: x;
   c: 0;
 }
+
+<===> use_in_import/members/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @import "u";
+  |         ^^^
+  '
+    input.scss 1:9  root stylesheet
+
 <===>
 ================================================================================
+
 <===> use_in_import/nested/input.scss
 a {@import "v"}
 <===> use_in_import/nested/_v.scss
@@ -178,8 +338,21 @@ $a: 0 !default;
 a b {
   c: 0;
 }
+
+<===> use_in_import/nested/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {@import "v"}
+  |            ^^^
+  '
+    input.scss 1:12  root stylesheet
+
 <===>
 ================================================================================
+
 <===> use_in_import/twice/input.scss
 @import "u";
 @import "u";
@@ -197,8 +370,31 @@ $a: 0 !default;
 a {
   b: 0;
 }
+
+<===> use_in_import/twice/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @import "u";
+  |         ^^^
+  '
+    input.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | @import "u";
+  |         ^^^
+  '
+    input.scss 2:9  root stylesheet
+
 <===>
 ================================================================================
+
 <===> use_in_import/variable/input.scss
 @import "u";
 a {b: $z}
@@ -215,44 +411,21 @@ $a: 0 !default;
 a {
   b: 0;
 }
-<===>
-================================================================================
-<===> forward_prefix/unprefixed/input.scss
-@import "p";
-a {b: $a}
-<===> forward_prefix/unprefixed/_p.scss
-@forward "x" as p-*;
-<===> forward_prefix/unprefixed/_x.scss
-$a: 0 !default;
-@function fx() {@return fx}
-@mixin mx {m: x}
-<===> forward_prefix/unprefixed/error
-Error: Undefined variable.
+
+<===> use_in_import/variable/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
   ,
-2 | a {b: $a}
-  |       ^^
+1 | @import "u";
+  |         ^^^
   '
-  input.scss 2:7  root stylesheet
+    input.scss 1:9  root stylesheet
+
 <===>
 ================================================================================
-<===> forward_show/hidden/input.scss
-@import "s";
-a {@include mx}
-<===> forward_show/hidden/_s.scss
-@forward "x" show $a;
-<===> forward_show/hidden/_x.scss
-$a: 0 !default;
-@function fx() {@return fx}
-@mixin mx {m: x}
-<===> forward_show/hidden/error
-Error: Undefined mixin.
-  ,
-2 | a {@include mx}
-  |    ^^^^^^^^^^^
-  '
-  input.scss 2:4  root stylesheet
-<===>
-================================================================================
+
 <===> use_in_import/not_exposed/input.scss
 @import "u";
 a {@include x.mx}
@@ -266,9 +439,50 @@ $a: 0 !default;
 @function fx() {@return fx}
 @mixin mx {m: x}
 <===> use_in_import/not_exposed/error
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @import "u";
+  |         ^^^
+  '
+    input.scss 1:9  root stylesheet
+
 Error: There is no module with namespace "x".
   ,
 2 | a {@include x.mx}
   |    ^^^^^^^^^^^^^
   '
   input.scss 2:4  root stylesheet
+
+<===>
+================================================================================
+
+<===> forward_show/hidden/input.scss
+@import "s";
+a {@include mx}
+<===> forward_show/hidden/_s.scss
+@forward "x" show $a;
+<===> forward_show/hidden/_x.scss
+$a: 0 !default;
+@function fx() {@return fx}
+@mixin mx {m: x}
+<===> forward_show/hidden/error
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @import "s";
+  |         ^^^
+  '
+    input.scss 1:9  root stylesheet
+
+Error: Undefined mixin.
+  ,
+2 | a {@include mx}
+  |    ^^^^^^^^^^^
+  '
+  input.scss 2:4  root stylesheet
+

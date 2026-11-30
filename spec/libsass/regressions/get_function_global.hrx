@@ -12,8 +12,53 @@ a {b: call(get-function(adjust-hue), red, 30deg)}
 a {
   b: rgb(100%, 50%, 0%);
 }
-<===>
-================================================================================
+
+<===> adjust_hue/warning
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(adjust-hue), red, 30deg)}
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:12  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.call instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(adjust-hue), red, 30deg)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(adjust-hue), red, 30deg)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING [color-functions]: adjust-hue() is deprecated. Suggestion:
+
+color.adjust($color, $hue: 30deg)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: call(get-function(adjust-hue), red, 30deg)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===> css_copy/input.scss
 $list: (get-function(foo, $css: true), 1);
 a {b: call(nth($list, 1), 1)}
@@ -21,48 +66,287 @@ a {b: call(nth($list, 1), 1)}
 a {
   b: foo(1);
 }
-<===>
-================================================================================
+
+<===> css_copy/warning
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | $list: (get-function(foo, $css: true), 1);
+  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use list.nth instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | a {b: call(nth($list, 1), 1)}
+  |            ^^^^^^^^^^^^^
+  '
+    input.scss 2:12  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.call instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | a {b: call(nth($list, 1), 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===> darken/input.scss
 a {b: call(get-function(darken), red, 10%)}
 <===> darken/output.css
 a {
   b: #cc0000;
 }
-<===>
-================================================================================
+
+<===> darken/warning
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(darken), red, 10%)}
+  |            ^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:12  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.call instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(darken), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(darken), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING [color-functions]: darken() is deprecated. Suggestions:
+
+color.scale($color, $lightness: -20%)
+color.adjust($color, $lightness: -10%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: call(get-function(darken), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===> desaturate/input.scss
 a {b: call(get-function(desaturate), red, 10%)}
 <===> desaturate/output.css
 a {
   b: rgb(95%, 5%, 5%);
 }
-<===>
-================================================================================
+
+<===> desaturate/warning
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(desaturate), red, 10%)}
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:12  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.call instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(desaturate), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(desaturate), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING [color-functions]: desaturate() is deprecated. Suggestions:
+
+color.scale($color, $saturation: -10%)
+color.adjust($color, $saturation: -10%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: call(get-function(desaturate), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===> lighten/input.scss
 a {b: call(get-function(lighten), red, 10%)}
 <===> lighten/output.css
 a {
   b: #ff3333;
 }
-<===>
-================================================================================
+
+<===> lighten/warning
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(lighten), red, 10%)}
+  |            ^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:12  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.call instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(lighten), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(lighten), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING [color-functions]: lighten() is deprecated. Suggestions:
+
+color.scale($color, $lightness: 20%)
+color.adjust($color, $lightness: 10%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: call(get-function(lighten), red, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===> saturate/input.scss
 a {b: call(get-function(saturate), #c66, 10%)}
 <===> saturate/output.css
 a {
   b: rgb(84%, 36%, 36%);
 }
-<===>
-================================================================================
+
+<===> saturate/warning
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(saturate), #c66, 10%)}
+  |            ^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:12  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.call instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(saturate), #c66, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(saturate), #c66, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING [color-functions]: saturate() is deprecated. Suggestions:
+
+color.scale($color, $saturation: 20%)
+color.adjust($color, $saturation: 10%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: call(get-function(saturate), #c66, 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===> saturate_css/input.scss
 a {b: call(get-function(saturate), 50%)}
 <===> saturate_css/output.css
 a {
   b: saturate(50%);
 }
-<===>
-================================================================================
+
+<===> saturate_css/warning
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(saturate), 50%)}
+  |            ^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:12  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.call instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: call(get-function(saturate), 50%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===> variable/input.scss
 $fn: get-function(lighten);
 a {b: call($fn, red, 30%)}
@@ -70,3 +354,51 @@ a {b: call($fn, red, 30%)}
 a {
   b: #ff9999;
 }
+
+<===> variable/warning
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.get-function instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | $fn: get-function(lighten);
+  |      ^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:6  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.call instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | a {b: call($fn, red, 30%)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | a {b: call($fn, red, 30%)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+DEPRECATION WARNING [color-functions]: lighten() is deprecated. Suggestions:
+
+color.scale($color, $lightness: 60%)
+color.adjust($color, $lightness: 30%)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: call($fn, red, 30%)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+

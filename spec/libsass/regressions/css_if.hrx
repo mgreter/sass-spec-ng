@@ -15,8 +15,20 @@ a {
   modern: b;
   css: if(media(print): b; else: c);
 }
-<===>
-================================================================================
+
+<===> legacy_and_modern/warning
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+Suggestion: if(sass(true): b; else: c)
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+2 |   legacy: if(true, b, c);
+  |           ^^^^^^^^^^^^^^
+  '
+    input.scss 2:11  root stylesheet
+
 <===> plain_css/input.scss
 @use 'a';
 <===> plain_css/a.css
@@ -25,16 +37,14 @@ a {b: if(media(print): c; else: d)}
 a {
   b: if(media(print): c; else: d);
 }
-<===>
-================================================================================
+
 <===> short_circuit/input.scss
 a {b: if(sass(true): c; else: $undefined)}
 <===> short_circuit/output.css
 a {
   b: c;
 }
-<===>
-================================================================================
+
 <===> special_variable/input.scss
 a {
   b: rgb(if(css(): c));
@@ -45,8 +55,7 @@ a {
   b: rgb(if(css(): c));
   c: rgb(1, if(x(): 2), 3);
 }
-<===>
-================================================================================
+
 <===> uppercase/input.scss
 a {b: IF(sass(false): c; else: d)}
 <===> uppercase/output.css

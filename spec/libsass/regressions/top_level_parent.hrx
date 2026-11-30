@@ -11,8 +11,7 @@ can't get a suffix.
 .a, & {
   b: c;
 }
-<===>
-================================================================================
+
 <===> function/nest/input.scss
 @use 'sass:selector';
 a {
@@ -24,8 +23,7 @@ a {
   b: & c;
   d: f &.e;
 }
-<===>
-================================================================================
+
 <===> nested/compound/input.scss
 & {
   &.a {b: c}
@@ -34,8 +32,7 @@ a {
 &.a {
   b: c;
 }
-<===>
-================================================================================
+
 <===> nested/descendant/input.scss
 & {
   a & {b: c}
@@ -52,8 +49,7 @@ a & {
 & g {
   h: i;
 }
-<===>
-================================================================================
+
 <===> nested/suffix/input.scss
 &.a {
   &-b {c: d}
@@ -62,8 +58,7 @@ a & {
 &.a-b {
   c: d;
 }
-<===>
-================================================================================
+
 <===> pseudo/input.scss
 :is(&) {a: b}
 :not(&).c {d: e}
@@ -75,8 +70,7 @@ a & {
 :not(&).c {
   d: e;
 }
-<===>
-================================================================================
+
 <===> error/function_suffix/input.scss
 @use 'sass:selector';
 a {b: selector.nest('&', '&-c')}
@@ -91,6 +85,7 @@ Error: Selector "&" can't have a suffix
   | === parent selector
   '
   - 1:1  root stylesheet
+
 <===> error/function_suffix/error-libsass
 Error: Selector "&" can't have a suffix
   ,
@@ -118,6 +113,7 @@ Error: Selector "&" can't have a suffix
   |   === parent selector
   '
   input.scss 1:1  root stylesheet
+
 <===> error/nested_suffix/error-libsass
 Error: Selector "&" can't have a suffix
   ,
