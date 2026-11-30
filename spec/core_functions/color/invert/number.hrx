@@ -17,3 +17,15 @@ Recommendation: invert(1)
   |       ^^^^^^^^^^^^^^^
   '
     input.scss 2:7  root stylesheet
+
+<===> warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+Passing a number (1) to color.invert() is deprecated.
+
+Recommendation: invert(1)
+
+  ,
+2 | a {b: color.invert(1)}
+  |       ^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet

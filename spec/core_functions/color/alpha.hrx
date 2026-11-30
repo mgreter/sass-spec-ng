@@ -20,6 +20,20 @@ More info: https://sass-lang.com/d/color-opacity
   '
     input.scss 2:7  root stylesheet
 
+<===> color/max/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.alpha() is deprecated. Suggestion:
+
+color.channel($color, "alpha")
+
+More info: https://sass-lang.com/d/color-opacity
+
+  ,
+2 | a {b: color.alpha(red)}
+  |       ^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> color/min/input.scss
@@ -33,6 +47,20 @@ a {
 
 <===> color/min/warning
 DEPRECATION WARNING [color-opacity]: color.alpha() is deprecated. Suggestion:
+
+color.channel($color, "alpha")
+
+More info: https://sass-lang.com/d/color-opacity
+
+  ,
+2 | a {b: color.alpha(rgba(red, 0))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> color/min/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.alpha() is deprecated. Suggestion:
 
 color.channel($color, "alpha")
 
@@ -68,6 +96,20 @@ More info: https://sass-lang.com/d/color-opacity
   '
     input.scss 2:7  root stylesheet
 
+<===> color/middle/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.alpha() is deprecated. Suggestion:
+
+color.channel($color, "alpha")
+
+More info: https://sass-lang.com/d/color-opacity
+
+  ,
+2 | a {b: color.alpha(rgba(red, 0.42))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> color/named/input.scss
@@ -81,6 +123,20 @@ a {
 
 <===> color/named/warning
 DEPRECATION WARNING [color-opacity]: color.alpha() is deprecated. Suggestion:
+
+color.channel($color, "alpha")
+
+More info: https://sass-lang.com/d/color-opacity
+
+  ,
+2 | a {b: color.alpha($color: rgba(red, 0.73))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> color/named/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.alpha() is deprecated. Suggestion:
 
 color.channel($color, "alpha")
 
@@ -135,6 +191,18 @@ Recommendation: alpha(c = d)
   '
     input.scss 3:7  root stylesheet
 
+<===> filter/space_before_equals/warning-libsass
+DEPRECATION WARNING on line 3, column 7 of input.scss:
+Using color.alpha() for a Microsoft filter is deprecated.
+
+Recommendation: alpha(c = d)
+
+  ,
+3 | a {b: color.alpha(string.unquote("c = d"))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 3:7  root stylesheet
+
 <===>
 ================================================================================
 <===> opacity/positional/input.scss
@@ -159,6 +227,20 @@ More info: https://sass-lang.com/d/color-opacity
   '
     input.scss 2:7  root stylesheet
 
+<===> opacity/positional/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.opacity() is deprecated. Suggestion:
+
+color.channel($color, "alpha")
+
+More info: https://sass-lang.com/d/color-opacity
+
+  ,
+2 | a {b: color.opacity(rgba(red, 0.2))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> opacity/named/input.scss
@@ -172,6 +254,20 @@ a {
 
 <===> opacity/named/warning
 DEPRECATION WARNING [color-opacity]: color.opacity() is deprecated. Suggestion:
+
+color.channel($color, "alpha")
+
+More info: https://sass-lang.com/d/color-opacity
+
+  ,
+2 | a {b: color.opacity($color: rgba(red, 0.2))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> opacity/named/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.opacity() is deprecated. Suggestion:
 
 color.channel($color, "alpha")
 
@@ -246,6 +342,18 @@ Recommendation: alpha(c=d)
   '
     input.scss 2:7  root stylesheet
 
+<===> css_overloads/alpha/one_arg/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+Using color.alpha() for a Microsoft filter is deprecated.
+
+Recommendation: alpha(c=d)
+
+  ,
+2 | a {b: color.alpha(c=d)}
+  |       ^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> css_overloads/alpha/multi_arg/input.scss
@@ -259,6 +367,18 @@ a {
 
 <===> css_overloads/alpha/multi_arg/warning
 DEPRECATION WARNING [color-module-compat]: Using color.alpha() for a Microsoft filter is deprecated.
+
+Recommendation: alpha(c=d, e=f, g=h)
+
+  ,
+2 | a {b: color.alpha(c=d, e=f, g=h)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> css_overloads/alpha/multi_arg/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+Using color.alpha() for a Microsoft filter is deprecated.
 
 Recommendation: alpha(c=d, e=f, g=h)
 
@@ -289,6 +409,23 @@ Recommendation: opacity(1)
   |       ^^^^^^^^^^^^^^^^
   '
     input.scss 2:7  root stylesheet
+
+<===> css_overloads/opacity/warning-libsass
+DEPRECATION WARNING on line 2, column 21 of input.scss:
+Passing a number (1) to color.opacity() is deprecated.
+
+Recommendation: opacity(1)
+
+  ,
+2 | a {b: color.opacity(1)}
+  |                     ^
+  '
+    input.scss 2:21  opacity()
+  ,
+2 | a {b: color.opacity(1)}
+  |       ^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7   root stylesheet
 
 <===>
 ================================================================================

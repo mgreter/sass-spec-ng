@@ -32,3 +32,5 @@ More info and automated migrator: https://sass-lang.com/d/import
   |           ^^^^^^^^
   '
     input.scss 2:11  root stylesheet
+
+<===> warning-libsass

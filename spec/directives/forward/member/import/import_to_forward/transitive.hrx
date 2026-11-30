@@ -39,6 +39,8 @@ More info and automated migrator: https://sass-lang.com/d/import
     _downstream.scss 1:9  @import
     input.scss 1:9        root stylesheet
 
+<===> transitive/variable/warning-libsass
+
 <===>
 ================================================================================
 <===> transitive/mixin/input.scss
@@ -82,6 +84,8 @@ More info and automated migrator: https://sass-lang.com/d/import
     _downstream.scss 1:9  @import
     input.scss 1:9        root stylesheet
 
+<===> transitive/mixin/warning-libsass
+
 <===>
 ================================================================================
 <===> transitive/function/input.scss
@@ -124,3 +128,5 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     _downstream.scss 1:9  @import
     input.scss 1:9        root stylesheet
+
+<===> transitive/function/warning-libsass

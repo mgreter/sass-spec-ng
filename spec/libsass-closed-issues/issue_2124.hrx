@@ -150,3 +150,19 @@ More info: https://sass-lang.com/d/if-function
    |              ^^^^^^^^^^^^^^
    '
     input.scss 15:14  root stylesheet
+
+<===> warning-libsass
+DEPRECATION WARNING on line 2, column 14 of input.scss:
+The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+Suggestion: if(sass(&): "true"; else: "false")
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+2 |   test-01: #{if(&, 'true', 'false')};
+  |              ^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:14  root stylesheet
+
+Additionally, 8 similar warnings were suppressed!

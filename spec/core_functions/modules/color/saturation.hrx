@@ -19,3 +19,17 @@ More info: https://sass-lang.com/d/color-functions
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^
   '
     input.scss 2:7  root stylesheet
+
+<===> warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.saturation() is deprecated. Suggestion:
+
+color.channel($color, "saturation", $space: hsl)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: color.saturation(#abcdef)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet

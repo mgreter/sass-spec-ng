@@ -18,6 +18,19 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
+<===> legacy/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.invert instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: invert(red)}
+  |       ^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> modern/input.scss
@@ -30,6 +43,19 @@ a {
 
 <===> modern/warning
 DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.invert instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: invert(color(srgb 0 0.4 1), $space: srgb)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> modern/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use color.invert instead.
 
 More info and automated migrator: https://sass-lang.com/d/import
@@ -91,3 +117,21 @@ More info and automated migrator: https://sass-lang.com/d/import
   |              ^^^^^^^^^^^^^^^^^^
   '
     input.scss 1:14  root stylesheet
+
+<===> with_unquoted_calc/warning-libsass
+DEPRECATION WARNING on line 1, column 14 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use string.unquote instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: invert(unquote('calc(1)'))}
+  |              ^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:14  invert()
+  ,
+1 | a {b: invert(unquote('calc(1)'))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7   root stylesheet

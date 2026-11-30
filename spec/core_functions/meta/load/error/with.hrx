@@ -222,6 +222,17 @@ This will be an error in Dart Sass 2.0.0.
   '
     input.scss 2:10  root stylesheet
 
+<===> private/matching/dash/warning-libsass
+DEPRECATION WARNING on line 2, column 10 of input.scss:
+Configuring private variables (such as $-a) is deprecated.
+This will be an error in LibSass 5.0.0.
+
+  ,
+2 | $module: meta.load("other", $with: ("-a": b));
+  |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:10  root stylesheet
+
 <===>
 ================================================================================
 <===> private/matching/underscore/input.scss
@@ -248,6 +259,17 @@ This will be an error in Dart Sass 2.0.0.
   '
     input.scss 2:10  root stylesheet
 
+<===> private/matching/underscore/warning-libsass
+DEPRECATION WARNING on line 2, column 10 of input.scss:
+Configuring private variables (such as $_a) is deprecated.
+This will be an error in LibSass 5.0.0.
+
+  ,
+2 | $module: meta.load("other", $with: ("_a": b));
+  |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:10  root stylesheet
+
 <===>
 ================================================================================
 <===> private/different/input.scss
@@ -267,6 +289,17 @@ d {
 <===> private/different/warning
 DEPRECATION WARNING [with-private]: Configuring private variables (such as $-a) is deprecated.
 This will be an error in Dart Sass 2.0.0.
+
+  ,
+2 | $module: meta.load("other", $with: ("-a": b));
+  |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:10  root stylesheet
+
+<===> private/different/warning-libsass
+DEPRECATION WARNING on line 2, column 10 of input.scss:
+Configuring private variables (such as $-a) is deprecated.
+This will be an error in LibSass 5.0.0.
 
   ,
 2 | $module: meta.load("other", $with: ("-a": b));

@@ -31,6 +31,33 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 1:7  root stylesheet
 
+<===> max/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: fade-in(rgba(red, 0.5), 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+fade-in() is deprecated. Suggestions:
+
+color.scale($color, $alpha: 100%)
+color.adjust($color, $alpha: 1)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: fade-in(rgba(red, 0.5), 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> max_remaining/input.scss
@@ -54,6 +81,33 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 DEPRECATION WARNING [color-functions]: fade-in() is deprecated. Suggestions:
+
+color.scale($color, $alpha: 100%)
+color.adjust($color, $alpha: 0.5)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: fade-in(rgba(red, 0.5), 0.5)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> max_remaining/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: fade-in(rgba(red, 0.5), 0.5)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+fade-in() is deprecated. Suggestions:
 
 color.scale($color, $alpha: 100%)
 color.adjust($color, $alpha: 0.5)
@@ -100,6 +154,32 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 1:7  root stylesheet
 
+<===> min/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: fade-in(rgba(red, 0.5), 0)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+fade-in() is deprecated. Suggestion:
+
+color.adjust($color, $alpha: 0)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: fade-in(rgba(red, 0.5), 0)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> middle/input.scss
@@ -123,6 +203,33 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 DEPRECATION WARNING [color-functions]: fade-in() is deprecated. Suggestions:
+
+color.scale($color, $alpha: 28%)
+color.adjust($color, $alpha: 0.14)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: fade-in(rgba(red, 0.5), 0.14)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> middle/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: fade-in(rgba(red, 0.5), 0.14)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+fade-in() is deprecated. Suggestions:
 
 color.scale($color, $alpha: 28%)
 color.adjust($color, $alpha: 0.14)
@@ -170,6 +277,33 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 1:7  root stylesheet
 
+<===> named/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: fade-in($color: rgba(red, 0.5), $amount: 0.14)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+fade-in() is deprecated. Suggestions:
+
+color.scale($color, $alpha: 28%)
+color.adjust($color, $alpha: 0.14)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: fade-in($color: rgba(red, 0.5), $amount: 0.14)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> opacify/input.scss
@@ -193,6 +327,33 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 DEPRECATION WARNING [color-functions]: opacify() is deprecated. Suggestions:
+
+color.scale($color, $alpha: 28%)
+color.adjust($color, $alpha: 0.14)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+1 | a {b: opacify($color: rgba(red, 0.5), $amount: 0.14)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> opacify/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: opacify($color: rgba(red, 0.5), $amount: 0.14)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+opacify() is deprecated. Suggestions:
 
 color.scale($color, $alpha: 28%)
 color.adjust($color, $alpha: 0.14)

@@ -89,3 +89,20 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
    |                    ^^^^^^^
    '
     input.scss 14:20  root stylesheet
+
+<===> warning-libsass
+DEPRECATION WARNING on line 5, column 20 of input.scss:
+Using the division operator `/` outside of calc() is deprecated.
+This will be removed in LibSass 5.0.0.
+
+Recommendation: math.div(16, 12) or calc(16 / 12)
+
+More info and automated migrator: https://sass-lang.com/d/slash-div
+
+  ,
+5 |     'line-height': 16 / 12,
+  |                    ^^^^^^^
+  '
+    input.scss 5:20  root stylesheet
+
+Additionally, 3 similar warnings were suppressed!

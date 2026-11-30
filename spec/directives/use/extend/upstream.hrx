@@ -99,3 +99,5 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^^^^^^
   '
     input.scss 1:9  root stylesheet
+
+<===> compound_through_import/warning-libsass

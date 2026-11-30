@@ -129,6 +129,22 @@ Use list.slash() instead for a slash separator.
   '
     input.scss 4:12  root stylesheet
 
+<===> non_numeric/numerator/warning-libsass
+WARNING on line 4, column 21 of input.scss:
+math.div() will only support number arguments in a future release.
+Use list.slash() instead for a slash separator.
+
+  ,
+4 |   $result: math.div(b, 3);
+  |                     ^
+  '
+    input.scss 4:21  div()
+  ,
+4 |   $result: math.div(b, 3);
+  |            ^^^^^^^^^^^^^^
+  '
+    input.scss 4:12  root stylesheet
+
 <===>
 ================================================================================
 <===> non_numeric/denominator/input.scss
@@ -150,6 +166,22 @@ a {
 WARNING: math.div() will only support number arguments in a future release.
 Use list.slash() instead for a slash separator.
 
+  ,
+4 |   $result: math.div(6, b);
+  |            ^^^^^^^^^^^^^^
+  '
+    input.scss 4:12  root stylesheet
+
+<===> non_numeric/denominator/warning-libsass
+WARNING on line 4, column 24 of input.scss:
+math.div() will only support number arguments in a future release.
+Use list.slash() instead for a slash separator.
+
+  ,
+4 |   $result: math.div(6, b);
+  |                        ^
+  '
+    input.scss 4:24  div()
   ,
 4 |   $result: math.div(6, b);
   |            ^^^^^^^^^^^^^^

@@ -29,6 +29,8 @@ More info and automated migrator: https://sass-lang.com/d/import
     _downstream.scss 1:1  @use
     input.scss 1:1        root stylesheet
 
+<===> direct/warning-libsass
+
 <===>
 ================================================================================
 <===> transitive/input.scss
@@ -77,3 +79,5 @@ More info and automated migrator: https://sass-lang.com/d/import
     _forwarded.scss 1:9            @forward
     _used.scss 1:1                 @use
     input.scss 1:1                 root stylesheet
+
+<===> transitive/warning-libsass

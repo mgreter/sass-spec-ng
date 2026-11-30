@@ -20,6 +20,20 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 2:7  root stylesheet
 
+<===> max/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.hue() is deprecated. Suggestion:
+
+color.channel($color, "hue", $space: hsl)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: color.hue(hsl(359, 50%, 50%))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> above_max/input.scss
@@ -33,6 +47,20 @@ a {
 
 <===> above_max/warning
 DEPRECATION WARNING [color-functions]: color.hue() is deprecated. Suggestion:
+
+color.channel($color, "hue", $space: hsl)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: color.hue(hsl(540, 50%, 50%))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> above_max/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.hue() is deprecated. Suggestion:
 
 color.channel($color, "hue", $space: hsl)
 
@@ -68,6 +96,20 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 2:7  root stylesheet
 
+<===> min/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.hue() is deprecated. Suggestion:
+
+color.channel($color, "hue", $space: hsl)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: color.hue(hsl(0, 50%, 50%))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> negative/input.scss
@@ -81,6 +123,20 @@ a {
 
 <===> negative/warning
 DEPRECATION WARNING [color-functions]: color.hue() is deprecated. Suggestion:
+
+color.channel($color, "hue", $space: hsl)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: color.hue(hsl(-180, 50%, 50%))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> negative/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.hue() is deprecated. Suggestion:
 
 color.channel($color, "hue", $space: hsl)
 
@@ -116,6 +172,20 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 2:7  root stylesheet
 
+<===> middle/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.hue() is deprecated. Suggestion:
+
+color.channel($color, "hue", $space: hsl)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: color.hue(hsl(123, 50%, 50%))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> fraction/input.scss
@@ -140,6 +210,20 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 2:7  root stylesheet
 
+<===> fraction/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.hue() is deprecated. Suggestion:
+
+color.channel($color, "hue", $space: hsl)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: color.hue(hsl(0.5, 50%, 50%))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> named/input.scss
@@ -153,6 +237,20 @@ a {
 
 <===> named/warning
 DEPRECATION WARNING [color-functions]: color.hue() is deprecated. Suggestion:
+
+color.channel($color, "hue", $space: hsl)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: color.hue($color: hsl(234, 50%, 50%))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> named/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.hue() is deprecated. Suggestion:
 
 color.channel($color, "hue", $space: hsl)
 

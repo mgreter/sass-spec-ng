@@ -26,6 +26,8 @@ More info and automated migrator: https://sass-lang.com/d/import
     _loaded.scss 1:9  load-css()
     input.scss 2:1    root stylesheet
 
+<===> direct/warning-libsass
+
 <===>
 ================================================================================
 <===> transitive/input.scss
@@ -70,3 +72,5 @@ More info and automated migrator: https://sass-lang.com/d/import
     _midstream.scss 1:9  @import
     _loaded.scss 1:9     load-css()
     input.scss 2:1       root stylesheet
+
+<===> transitive/warning-libsass

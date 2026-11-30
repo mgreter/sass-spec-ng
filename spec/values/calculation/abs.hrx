@@ -75,6 +75,20 @@ See https://sass-lang.com/d/import
   '
     input.scss 1:11  root stylesheet
 
+<===> preserves_single_unit/warning-libsass
+DEPRECATION WARNING on line 1, column 11 of input.scss:
+In future versions of Sass, abs() will be interpreted as the CSS abs()
+calculation. This doesn't allow unitless numbers to be mixed with numbers with
+units. If you want to use the Sass function, call math.abs() instead.
+
+See https://sass-lang.com/d/import
+
+  ,
+1 | a {b: abs(1 + 1px)}
+  |           ^^^^^^^
+  '
+    input.scss 1:11  root stylesheet
+
 <===>
 ================================================================================
 <===> sass_script/input.scss
@@ -87,6 +101,19 @@ a {
 
 <===> sass_script/warning
 DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use math.abs instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: abs($number: -3)}
+  |       ^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> sass_script/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.abs instead.
 
 More info and automated migrator: https://sass-lang.com/d/import
@@ -120,6 +147,25 @@ More info: https://sass-lang.com/d/abs-percent
   '
     input.scss 1:7  root stylesheet
 
+<===> percentage_warning/warning-libsass
+DEPRECATION WARNING on line 1, column 11 of input.scss:
+Passing percentage units to the global abs() function is deprecated.
+In the future, this will emit a CSS abs() function to be resolved by the browser.
+To preserve current behavior: math.abs(-7.5%)
+To emit a CSS abs() now: abs(#{-7.5%})
+More info: https://sass-lang.com/d/abs-percent
+
+  ,
+1 | a {b: abs(-7.5%)}
+  |           ^^^^^
+  '
+    input.scss 1:11  abs()
+  ,
+1 | a {b: abs(-7.5%)}
+  |       ^^^^^^^^^^
+  '
+    input.scss 1:7   root stylesheet
+
 <===>
 ================================================================================
 <===> math/slash_as_division/input.scss
@@ -134,6 +180,21 @@ b {
 
 <===> math/slash_as_division/warning
 DEPRECATION WARNING [slash-div]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.
+
+Recommendation: math.div(2px, abs(1.5)) or calc(2px / abs(1.5))
+
+More info and automated migrator: https://sass-lang.com/d/slash-div
+
+  ,
+2 |   a: 2px / abs(1.5);
+  |      ^^^^^^^^^^^^^^
+  '
+    input.scss 2:6  root stylesheet
+
+<===> math/slash_as_division/warning-libsass
+DEPRECATION WARNING on line 2, column 6 of input.scss:
+Using the division operator `/` outside of calc() is deprecated.
+This will be removed in LibSass 5.0.0.
 
 Recommendation: math.div(2px, abs(1.5)) or calc(2px / abs(1.5))
 

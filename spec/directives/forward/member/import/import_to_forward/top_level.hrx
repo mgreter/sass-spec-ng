@@ -25,6 +25,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:9  root stylesheet
 
+<===> mixin/warning-libsass
+
 <===>
 ================================================================================
 <===> variable_assignment/input.scss
@@ -58,6 +60,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:9  root stylesheet
 
+<===> variable_assignment/warning-libsass
+
 <===>
 ================================================================================
 <===> variable_use/input.scss
@@ -86,6 +90,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^^^^^
   '
     input.scss 1:9  root stylesheet
+
+<===> variable_use/warning-libsass
 
 <===>
 ================================================================================
@@ -129,6 +135,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^^^^^
   '
     input.scss 2:9  root stylesheet
+
+<===> post_facto/without_use/warning-libsass
 
 <===>
 ================================================================================
@@ -174,3 +182,5 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^^^^^
   '
     input.scss 2:9  root stylesheet
+
+<===> post_facto/with_use/warning-libsass

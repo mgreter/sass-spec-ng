@@ -47,3 +47,19 @@ More info: https://sass-lang.com/d/if-function
    |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
    '
     input.scss 13:13  root stylesheet
+
+<===> warning-libsass
+DEPRECATION WARNING on line 11, column 13 of input.scss:
+The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+Suggestion: if(sass(true): "red.png"; else: "blue.png")
+
+More info: https://sass-lang.com/d/if-function
+
+   ,
+11 |   blah: url(if(true, "red.png", "blue.png"));
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   '
+    input.scss 11:13  root stylesheet
+
+Additionally, one similar warning was suppressed!

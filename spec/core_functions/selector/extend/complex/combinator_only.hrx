@@ -19,6 +19,24 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.scss 2:7  root stylesheet
 
+<===> selector/warning-libsass
+DEPRECATION WARNING on line 2, column 23 of input.scss:
+$selector: + is not valid CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+2 | a {b: selector.extend(+, ".c", ".d")}
+  |                       ^
+  '
+    input.scss 2:23  selector-extend()
+  ,
+2 | a {b: selector.extend("+", ".c", ".d")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7   root stylesheet
+
 <===>
 ================================================================================
 <===> extender/input.scss
@@ -41,3 +59,21 @@ More info: https://sass-lang.com/d/bogus-combinators
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
     input.scss 2:7  root stylesheet
+
+<===> extender/warning-libsass
+DEPRECATION WARNING on line 2, column 35 of input.scss:
+$extender: > is not valid CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+2 | a {b: selector.extend(".c", ".c", >)}
+  |                                   ^
+  '
+    input.scss 2:35  selector-extend()
+  ,
+2 | a {b: selector.extend(".c", ".c", ">")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7   root stylesheet

@@ -45,6 +45,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 3:9  root stylesheet
 
+<===> css_import_after_style_rule/warning-libsass
+
 <===>
 ================================================================================
 <===> sass/semicolon/input.sass

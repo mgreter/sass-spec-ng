@@ -25,6 +25,17 @@ This will be an error in Dart Sass 2.0.0.
   '
     input.scss 1:20  root stylesheet
 
+<===> matching/dash/warning-libsass
+DEPRECATION WARNING on line 1, column 20 of input.scss:
+Configuring private variables is deprecated.
+This will be an error in LibSass 5.0.0.
+
+  ,
+1 | @use "other" with ($-a: b);
+  |                    ^^^
+  '
+    input.scss 1:20  root stylesheet
+
 <===>
 ================================================================================
 <===> matching/underscore/input.scss
@@ -49,6 +60,17 @@ This will be an error in Dart Sass 2.0.0.
   '
     input.scss 1:20  root stylesheet
 
+<===> matching/underscore/warning-libsass
+DEPRECATION WARNING on line 1, column 20 of input.scss:
+Configuring private variables is deprecated.
+This will be an error in LibSass 5.0.0.
+
+  ,
+1 | @use "other" with ($_a: b);
+  |                    ^^^
+  '
+    input.scss 1:20  root stylesheet
+
 <===>
 ================================================================================
 <===> different/input.scss
@@ -66,6 +88,17 @@ d {
 <===> different/warning
 DEPRECATION WARNING [with-private]: Configuring private variables is deprecated.
 This will be an error in Dart Sass 2.0.0.
+
+  ,
+1 | @use "other" with ($-a: b);
+  |                    ^^^
+  '
+    input.scss 1:20  root stylesheet
+
+<===> different/warning-libsass
+DEPRECATION WARNING on line 1, column 20 of input.scss:
+Configuring private variables is deprecated.
+This will be an error in LibSass 5.0.0.
 
   ,
 1 | @use "other" with ($-a: b);

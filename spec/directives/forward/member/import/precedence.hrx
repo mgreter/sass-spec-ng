@@ -33,6 +33,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 3:9  root stylesheet
 
+<===> top_level/warning-libsass
+
 <===>
 ================================================================================
 <===> nested/input.scss
@@ -65,3 +67,5 @@ More info and automated migrator: https://sass-lang.com/d/import
   |           ^^^^^^^^^^^
   '
     input.scss 4:11  root stylesheet
+
+<===> nested/warning-libsass

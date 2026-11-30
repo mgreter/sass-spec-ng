@@ -40,6 +40,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 3:9  root stylesheet
 
+<===> no_change/warning-libsass
+
 <===>
 ================================================================================
 <===> with_change/input.scss
@@ -84,6 +86,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^
   '
     input.scss 4:9  root stylesheet
+
+<===> with_change/warning-libsass
 
 <===>
 ================================================================================
@@ -136,3 +140,5 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^
   '
     input.scss 3:9  root stylesheet
+
+<===> still_changes_in_same_file/warning-libsass

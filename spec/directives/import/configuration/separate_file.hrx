@@ -38,6 +38,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:9  root stylesheet
 
+<===> direct/warning-libsass
+
 <===>
 ================================================================================
 <===> through_forward/input.scss
@@ -83,6 +85,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^^^^^
   '
     input.scss 3:9  root stylesheet
+
+<===> through_forward/warning-libsass
 
 <===>
 ================================================================================
@@ -132,6 +136,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 4:11  root stylesheet
 
+<===> nested/through_forward/warning-libsass
+
 <===>
 ================================================================================
 <===> shadowing/through_forward/input.scss
@@ -178,6 +184,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^^^^^
   '
     input.scss 4:9  root stylesheet
+
+<===> shadowing/through_forward/warning-libsass
 
 <===>
 ================================================================================
@@ -228,6 +236,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 5:11  root stylesheet
 
+<===> shadowing/nested/global/through_forward/warning-libsass
+
 <===>
 ================================================================================
 <===> shadowing/nested/local/through_forward/input.scss
@@ -276,3 +286,5 @@ More info and automated migrator: https://sass-lang.com/d/import
   |           ^^^^^^^^^^^
   '
     input.scss 5:11  root stylesheet
+
+<===> shadowing/nested/local/through_forward/warning-libsass
