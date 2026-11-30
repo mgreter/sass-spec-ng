@@ -15,10 +15,17 @@ a {
   var-channel: color(srgb var(--r) 0.2 0.3);
   srgb-var-alpha: color(srgb 0.1 0.2 0.3/var(--a));
 }
-<===>
-================================================================================
+
 <===> var_space_invalid_channel/input.scss
 a {b: color(var(--s) 0.1 red 0.3)}
+<===> var_space_invalid_channel/error-dart-sass
+Error: $description: Expected channel 2 to be a number, was red.
+  ,
+1 | a {b: color(var(--s) 0.1 red 0.3)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
 <===> var_space_invalid_channel/error-libsass
 Error: $description: Expected channel 2 to be a number, was red.
   ,

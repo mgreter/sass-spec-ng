@@ -13,8 +13,7 @@ a {
   value: ["a", "b", ""];
   length: 3;
 }
-<===>
-================================================================================
+
 <===> only_separator/input.scss
 @use "sass:list";
 @use "sass:meta";
@@ -29,8 +28,7 @@ a {
   value: ["", ""];
   length: 2;
 }
-<===>
-================================================================================
+
 <===> double_trailing_separator/input.scss
 @use "sass:meta";
 @use "sass:string";
@@ -39,8 +37,7 @@ a {b: meta.inspect(string.split("a,,", ","))}
 a {
   b: ["a", "", ""];
 }
-<===>
-================================================================================
+
 <===> limit_with_trailing_separator/input.scss
 @use "sass:meta";
 @use "sass:string";
@@ -49,8 +46,7 @@ a {b: meta.inspect(string.split("a,b,", ",", 2))}
 a {
   b: ["a", "b", ""];
 }
-<===>
-================================================================================
+
 <===> multi_char_trailing_separator/input.scss
 @use "sass:meta";
 @use "sass:string";

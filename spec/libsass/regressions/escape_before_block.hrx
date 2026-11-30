@@ -14,8 +14,7 @@ spaces in expanded output, like dart-sass.
     d: e;
   }
 }
-<===>
-================================================================================
+
 <===> media_interpolated/input.scss
 @media #{screen\9} {
   a {b: c}
@@ -26,8 +25,7 @@ spaces in expanded output, like dart-sass.
     b: c;
   }
 }
-<===>
-================================================================================
+
 <===> media_type/input.scss
 @media screen\9 {
   a {b: c}
@@ -38,8 +36,7 @@ spaces in expanded output, like dart-sass.
     b: c;
   }
 }
-<===>
-================================================================================
+
 <===> nested_selector/input.scss
 a {
   b\9 {
@@ -50,8 +47,7 @@ a {
 a b\9  {
   c: d;
 }
-<===>
-================================================================================
+
 <===> selector/input.scss
 selector\9 {
   a: b;
@@ -60,8 +56,7 @@ selector\9 {
 selector\9  {
   a: b;
 }
-<===>
-================================================================================
+
 <===> selector_list/input.scss
 a, b\9 {
   c: d;

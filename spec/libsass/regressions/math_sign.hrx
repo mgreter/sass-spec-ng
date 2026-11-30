@@ -23,6 +23,15 @@ a {
   fuzzy: 1;
   infinity: -1;
 }
+
+<===> values/error-dart-sass
+Error: Undefined function.
+  ,
+3 |   positive: math.sign(3);
+  |             ^^^^^^^^^^^^
+  '
+  input.scss 3:13  root stylesheet
+
 <===>
 ================================================================================
 <===> is_number/input.scss
@@ -37,6 +46,15 @@ a {
   type: number;
   math: -3;
 }
+
+<===> is_number/error-dart-sass
+Error: Undefined function.
+  ,
+4 |   type: meta.type-of(math.sign(-2));
+  |                      ^^^^^^^^^^^^^
+  '
+  input.scss 4:22  root stylesheet
+
 <===>
 ================================================================================
 <===> signed_zero/input.scss
@@ -50,6 +68,15 @@ a {
   zero: calc(infinity);
   negative-zero: calc(-infinity);
 }
+
+<===> signed_zero/error-dart-sass
+Error: Undefined function.
+  ,
+3 |   zero: math.div(1, math.sign(0));
+  |                     ^^^^^^^^^^^^
+  '
+  input.scss 3:21  root stylesheet
+
 <===>
 ================================================================================
 <===> nan/input.scss
@@ -59,3 +86,11 @@ a {b: math.sign(math.div(0, 0))}
 a {
   b: calc(NaN);
 }
+
+<===> nan/error-dart-sass
+Error: Undefined function.
+  ,
+2 | a {b: math.sign(math.div(0, 0))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet

@@ -19,8 +19,7 @@ a {
   b: c; /* after b */
   d: e;
 }
-<===>
-================================================================================
+
 <===> after_import/input.scss
 @import url(foo.css); /* after import */
 a {b: c}
@@ -29,8 +28,7 @@ a {b: c}
 a {
   b: c;
 }
-<===>
-================================================================================
+
 <===> after_invisible_variable/input.scss
 a {
   $v: 1; /* after variable */
@@ -41,8 +39,7 @@ a {
   /* after variable */
   b: c;
 }
-<===>
-================================================================================
+
 <===> after_last_rule/input.scss
 a {
   b: c;
@@ -51,8 +48,7 @@ a {
 a {
   b: c;
 } /* last */
-<===>
-================================================================================
+
 <===> after_media/input.scss
 @media print {
   a {b: c}
@@ -63,8 +59,7 @@ a {
     b: c;
   }
 } /* after */
-<===>
-================================================================================
+
 <===> after_mixin_from_other_file/input.scss
 @use "other";
 a {
@@ -79,8 +74,7 @@ a {
   /* after mixin */
   b: c;
 }
-<===>
-================================================================================
+
 <===> after_style_rule/input.scss
 a {
   b: c;
@@ -93,8 +87,7 @@ a {
 d {
   e: f;
 }
-<===>
-================================================================================
+
 <===> first_child/input.scss
 a { /* first */
   b: c;
@@ -103,8 +96,7 @@ a { /* first */
 a { /* first */
   b: c;
 }
-<===>
-================================================================================
+
 <===> imported_twice/input.scss
 @import "banner";
 @import "banner";
@@ -117,6 +109,28 @@ a {b: c}
 a {
   b: c;
 }
+
+<===> imported_twice/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @import "banner";
+  |         ^^^^^^^^
+  '
+    input.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | @import "banner";
+  |         ^^^^^^^^
+  '
+    input.scss 2:9  root stylesheet
+
 <===>
 ================================================================================
 <===> nested_rule/input.scss
@@ -132,8 +146,7 @@ a b {
 a {
   /* after b */
 }
-<===>
-================================================================================
+
 <===> only_child/input.scss
 a {/**/}
 b {c: d}
@@ -143,14 +156,12 @@ a { /**/ }
 b {
   c: d;
 }
-<===>
-================================================================================
+
 <===> only_child_at_rule/input.scss
 @media screen { /* m */ }
 <===> only_child_at_rule/output.css
 @media screen { /* m */ }
-<===>
-================================================================================
+
 <===> own_line/input.scss
 a {
   b: c;
@@ -163,8 +174,7 @@ a {
   /* own line */
   d: e;
 }
-<===>
-================================================================================
+
 <===> several_on_line/input.scss
 a {b: c} /* one */ /* two */
 /* own line */

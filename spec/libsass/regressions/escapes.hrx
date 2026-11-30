@@ -12,8 +12,7 @@ a {
   same-code-point: true;
   length: 1;
 }
-<===>
-================================================================================
+
 <===> escaped_non_ascii/input.scss
 // An escaped multi-byte character is read as a whole
 @use "sass:string";
@@ -28,8 +27,7 @@ a {
   length: 3;
   index: 1;
 }
-<===>
-================================================================================
+
 <===> escaped_keyword/input.scss
 // `\74 ` is the letter "t", so this is the keyword `through`
 a {
@@ -40,13 +38,20 @@ a {
   b: 1;
   b: 2;
 }
-<===>
-================================================================================
+
 <===> error/escaped_keyword_truncated/input.scss
 // `\174 ` is U+0174, not "t" (it must not match `through`)
 a {
   @for $i from 1 \174 hrough 2 { b: $i; }
 }
+<===> error/escaped_keyword_truncated/error-dart-sass
+Error: Expected "to" or "through".
+  ,
+3 |   @for $i from 1 \174 hrough 2 { b: $i; }
+  |                                ^
+  '
+  input.scss 3:32  root stylesheet
+
 <===> error/escaped_keyword_truncated/error-libsass
 Error: Expected "to" or "through".
   ,

@@ -1,3 +1,5 @@
+<===> input.scss
+$x: "a#{1}b
 <===> error
 Error: Expected ".
   ,
@@ -5,5 +7,4 @@ Error: Expected ".
   |            ^
   '
   input.scss 1:12  root stylesheet
-<===> input.scss
-$x: "a#{1}b
+

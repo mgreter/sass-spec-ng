@@ -11,8 +11,7 @@
     y: z;
   }
 }
-<===>
-================================================================================
+
 <===> type_mixed_case/input.scss
 @media Screen {
   @media sCreen {x {y: z}}
@@ -23,8 +22,7 @@
     y: z;
   }
 }
-<===>
-================================================================================
+
 <===> type_upper_outer/input.scss
 @media SCREEN {
   @media screen and (a: b) {x {y: z}}
@@ -35,8 +33,7 @@
     y: z;
   }
 }
-<===>
-================================================================================
+
 <===> both_not/input.scss
 @media not screen and (a: b) {
   @media not SCREEN and (a: b) and (c: d) {x {y: z}}

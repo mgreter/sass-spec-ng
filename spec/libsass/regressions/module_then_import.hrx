@@ -28,8 +28,21 @@ b {
 a {
   b: 0;
 }
+
+<===> load_css_then_import/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+3 | @import "f";
+  |         ^^^
+  '
+    input.scss 3:9  root stylesheet
+
 <===>
 ================================================================================
+
 <===> nested_import/assign_outer/input.scss
 a {$o: 1; @import "r"; d: $o}
 <===> nested_import/assign_outer/_r.scss
@@ -42,8 +55,21 @@ a b {
 a {
   d: 2;
 }
+
+<===> nested_import/assign_outer/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {$o: 1; @import "r"; d: $o}
+  |                   ^^^
+  '
+    input.scss 1:19  root stylesheet
+
 <===>
 ================================================================================
+
 <===> nested_import/default/input.scss
 a {@import "d"}
 <===> nested_import/default/_d.scss
@@ -53,8 +79,21 @@ b {c: $a}
 a b {
   c: 0;
 }
+
+<===> nested_import/default/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {@import "d"}
+  |            ^^^
+  '
+    input.scss 1:12  root stylesheet
+
 <===>
 ================================================================================
+
 <===> nested_import/default_outer/input.scss
 a {$a: 5; @import "d"}
 <===> nested_import/default_outer/_d.scss
@@ -64,8 +103,21 @@ b {c: $a}
 a b {
   c: 5;
 }
+
+<===> nested_import/default_outer/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {$a: 5; @import "d"}
+  |                   ^^^
+  '
+    input.scss 1:19  root stylesheet
+
 <===>
 ================================================================================
+
 <===> nested_import/function/input.scss
 a {@import "f"}
 <===> nested_import/function/_f.scss
@@ -76,8 +128,21 @@ b {c: ff()}
 a b {
   c: 1;
 }
+
+<===> nested_import/function/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {@import "f"}
+  |            ^^^
+  '
+    input.scss 1:12  root stylesheet
+
 <===>
 ================================================================================
+
 <===> nested_import/media/input.scss
 @media screen {a {b {@import "n"}}}
 <===> nested_import/media/_n.scss
@@ -89,8 +154,21 @@ c {d: $a}
     d: 0;
   }
 }
+
+<===> nested_import/media/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @media screen {a {b {@import "n"}}}
+  |                              ^^^
+  '
+    input.scss 1:30  root stylesheet
+
 <===>
 ================================================================================
+
 <===> nested_import/mixin/input.scss
 a {@import "m"}
 <===> nested_import/mixin/_m.scss
@@ -101,8 +179,21 @@ b {@include mm}
 a b {
   m: 1;
 }
+
+<===> nested_import/mixin/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {@import "m"}
+  |            ^^^
+  '
+    input.scss 1:12  root stylesheet
+
 <===>
 ================================================================================
+
 <===> nested_import/twice/input.scss
 a {@import "n"}
 c {@import "n"}
@@ -117,8 +208,31 @@ a b {
 c b {
   c: 0;
 }
+
+<===> nested_import/twice/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {@import "n"}
+  |            ^^^
+  '
+    input.scss 1:12  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | c {@import "n"}
+  |            ^^^
+  '
+    input.scss 2:12  root stylesheet
+
 <===>
 ================================================================================
+
 <===> nested_import/variable/input.scss
 a {@import "n"}
 <===> nested_import/variable/_n.scss
@@ -128,8 +242,21 @@ b {c: $a}
 a b {
   c: 0;
 }
+
+<===> nested_import/variable/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {@import "n"}
+  |            ^^^
+  '
+    input.scss 1:12  root stylesheet
+
 <===>
 ================================================================================
+
 <===> use_then_import/forwarded/input.scss
 @use "f";
 @import "f";
@@ -146,8 +273,21 @@ a {
   m: x;
   c: fx;
 }
+
+<===> use_then_import/forwarded/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | @import "f";
+  |         ^^^
+  '
+    input.scss 2:9  root stylesheet
+
 <===>
 ================================================================================
+
 <===> use_then_import/forwarded_show/input.scss
 @use "s";
 @import "s";
@@ -162,8 +302,21 @@ $a: 0 !default;
 a {
   b: 0;
 }
+
+<===> use_then_import/forwarded_show/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | @import "s";
+  |         ^^^
+  '
+    input.scss 2:9  root stylesheet
+
 <===>
 ================================================================================
+
 <===> use_then_import/own_members/input.scss
 @use "g";
 @import "g";
@@ -178,8 +331,21 @@ a {
   m: g;
   c: fg;
 }
+
+<===> use_then_import/own_members/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | @import "g";
+  |         ^^^
+  '
+    input.scss 2:9  root stylesheet
+
 <===>
 ================================================================================
+
 <===> use_then_nested_import/input.scss
 @use "x";
 a {@import "x"}
@@ -199,3 +365,15 @@ a b {
 d {
   e: 0;
 }
+
+<===> use_then_nested_import/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | a {@import "x"}
+  |            ^^^
+  '
+    input.scss 2:12  root stylesheet
+

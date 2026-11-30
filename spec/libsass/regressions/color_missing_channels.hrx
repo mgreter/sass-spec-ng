@@ -14,8 +14,7 @@ a {
   b: lab(none none none);
   c: lch(none none none);
 }
-<===>
-================================================================================
+
 <===> analogous/hwb/input.scss
 @use 'sass:color';
 a {
@@ -29,8 +28,7 @@ a {
   c: hsl(120, 0%, 0%);
   d: lch(none none 134.3838563618deg);
 }
-<===>
-================================================================================
+
 <===> analogous/lab_lch/input.scss
 @use 'sass:color';
 a {
@@ -46,8 +44,7 @@ a {
   d: oklab(50% none none);
   e: oklch(56.8965517241% none none);
 }
-<===>
-================================================================================
+
 <===> rec2020_gamma/input.scss
 @use 'sass:color';
 a {b: color.to-space(color(rec2020 0.1 0.3 0.2), xyz)}

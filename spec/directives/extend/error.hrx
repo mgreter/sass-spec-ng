@@ -217,6 +217,7 @@ Error: You may not @extend the same selector from within different media queries
     |      ^^^^^^^^^^^^^^^^^^^ second extension
     '
   input.scss 6:6  root stylesheet
+
 <===> cross_media/merged/error-libsass
 Error: You may not @extend the same selector from within different media queries.
   ,

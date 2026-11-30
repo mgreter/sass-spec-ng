@@ -8,8 +8,19 @@ a {b: selector.replace("> .c, .c", ".c", ".d")}
 a {
   b: > .d, .d;
 }
-<===>
-================================================================================
+
+<===> replace/warning
+DEPRECATION WARNING [bogus-combinators]: $selector: > .c, .c is not valid CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+5 | a {b: selector.replace("> .c, .c", ".c", ".d")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 5:7  root stylesheet
+
 <===> append/input.scss
 // The leading combinators of one parent selector must not leak into the
 // next one (this used to give `> .c.e, > .c.e`)
@@ -19,8 +30,7 @@ a {b: selector.append("> .c, .c", ".e")}
 a {
   b: > .c.e, .c.e;
 }
-<===>
-================================================================================
+
 <===> nested_suffix/input.scss
 > .c, .c {
   &.x {y: z}
@@ -29,8 +39,19 @@ a {
 > .c.x, .c.x {
   y: z;
 }
-<===>
-================================================================================
+
+<===> nested_suffix/warning
+DEPRECATION WARNING [bogus-combinators]: The selector "> .c.x" is invalid CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+2 |   &.x {y: z}
+  |   ^^^
+  '
+    input.scss 2:3  root stylesheet
+
 <===> nested_descendant/input.scss
 > .c, .c {
   & .x {y: z}
@@ -39,8 +60,19 @@ a {
 > .c .x, .c .x {
   y: z;
 }
-<===>
-================================================================================
+
+<===> nested_descendant/warning
+DEPRECATION WARNING [bogus-combinators]: The selector "> .c .x" is invalid CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+2 |   & .x {y: z}
+  |   ^^^^
+  '
+    input.scss 2:3  root stylesheet
+
 <===> nested_three/input.scss
 // This used to output only `+ .c.x`
 + .c, > .c, .c {
@@ -50,3 +82,27 @@ a {
 + .c.x, > .c.x, .c.x {
   y: z;
 }
+
+<===> nested_three/warning
+DEPRECATION WARNING [bogus-combinators]: The selector "+ .c.x" is invalid CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+3 |   &.x {y: z}
+  |   ^^^
+  '
+    input.scss 3:3  root stylesheet
+
+DEPRECATION WARNING [bogus-combinators]: The selector "> .c.x" is invalid CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+3 |   &.x {y: z}
+  |   ^^^
+  '
+    input.scss 3:3  root stylesheet
+

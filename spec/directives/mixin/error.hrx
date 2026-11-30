@@ -30,6 +30,7 @@ Error: Duplicate parameter.
   |              ===== second
   '
   input.scss 1:10  root stylesheet
+
 <===> duplicate_parameter/rest/error-libsass
 Error: Duplicate parameter.
   ,

@@ -50,6 +50,14 @@ a {
   early-return: 4;
   early-return-down: 2;
 }
+<===> bounds/error-dart-sass
+Error: 0.99999999999 is not an int.
+   ,
+11 |   @for $i from 0.99999999999 through 3.00000000001 { fuzzy: $i; }
+   |                ^^^^^^^^^^^^^
+   '
+  input.scss 11:16  root stylesheet
+
 <===>
 ================================================================================
 <===> int32_boundary/input.scss
