@@ -257,7 +257,8 @@ This option controls the compiler's output formatting. Dart Sass runs use
 `--style` with `expanded` or `compressed`. LibSass/SassC runs use `-t` and
 support `expanded`, `compressed`, `nested`, and `compact`. The `nested` and
 `compact` values are ignored for Dart Sass. Other values are rejected. If this
-option is absent, both implementations use `expanded`.
+option is absent, Dart Sass uses `expanded` and LibSass uses its native
+`nested` style.
 
 ### Spec Style
 
