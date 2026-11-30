@@ -18,6 +18,19 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
+<===> nest/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use selector.nest instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: selector-nest(c, d)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> append/input.scss
@@ -30,6 +43,19 @@ a {
 
 <===> append/warning
 DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use selector.append instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: selector-append(c, d)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> append/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use selector.append instead.
 
 More info and automated migrator: https://sass-lang.com/d/import
@@ -62,6 +88,19 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
+<===> replace/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use selector.replace instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: selector-replace(c, c, d)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> extend/input.scss
@@ -74,6 +113,19 @@ a {
 
 <===> extend/warning
 DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use selector.extend instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: selector-extend(c, c, d)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> extend/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use selector.extend instead.
 
 More info and automated migrator: https://sass-lang.com/d/import
@@ -106,6 +158,19 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
+<===> unify/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use selector.unify instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: selector-unify(".c", ".d")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> is_superselector/input.scss
@@ -118,6 +183,19 @@ a {
 
 <===> is_superselector/warning
 DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use selector.is-superselector instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: is-superselector(c, d)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> is_superselector/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use selector.is-superselector instead.
 
 More info and automated migrator: https://sass-lang.com/d/import
@@ -150,6 +228,19 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
+<===> simple_selectors/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use selector.simple-selectors instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: simple-selectors(".c.d")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> parse/input.scss
@@ -162,6 +253,19 @@ a {
 
 <===> parse/warning
 DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use selector.parse instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: selector-parse(".c, .d")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> parse/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use selector.parse instead.
 
 More info and automated migrator: https://sass-lang.com/d/import

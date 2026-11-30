@@ -20,6 +20,20 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 2:7  root stylesheet
 
+<===> max/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.saturation() is deprecated. Suggestion:
+
+color.channel($color, "saturation", $space: hsl)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: color.saturation(hsl(0, 100%, 50%))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> min/input.scss
@@ -33,6 +47,20 @@ a {
 
 <===> min/warning
 DEPRECATION WARNING [color-functions]: color.saturation() is deprecated. Suggestion:
+
+color.channel($color, "saturation", $space: hsl)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: color.saturation(hsl(0, 0%, 50%))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> min/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.saturation() is deprecated. Suggestion:
 
 color.channel($color, "saturation", $space: hsl)
 
@@ -68,6 +96,20 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 2:7  root stylesheet
 
+<===> middle/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.saturation() is deprecated. Suggestion:
+
+color.channel($color, "saturation", $space: hsl)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: color.saturation(hsl(0, 50%, 50%))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> fraction/input.scss
@@ -92,6 +134,20 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 2:7  root stylesheet
 
+<===> fraction/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.saturation() is deprecated. Suggestion:
+
+color.channel($color, "saturation", $space: hsl)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: color.saturation(hsl(0, 0.5%, 50%))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> named/input.scss
@@ -105,6 +161,20 @@ a {
 
 <===> named/warning
 DEPRECATION WARNING [color-functions]: color.saturation() is deprecated. Suggestion:
+
+color.channel($color, "saturation", $space: hsl)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: color.saturation($color: hsl(0, 42%, 50%))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> named/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.saturation() is deprecated. Suggestion:
 
 color.channel($color, "saturation", $space: hsl)
 

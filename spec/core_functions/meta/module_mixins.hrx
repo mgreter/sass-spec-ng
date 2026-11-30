@@ -166,6 +166,8 @@ More info and automated migrator: https://sass-lang.com/d/import
     _used.scss 1:9  @use
     input.scss 3:1  root stylesheet
 
+<===> through_import/warning-libsass
+
 <===>
 ================================================================================
 <===> core_module/input.scss

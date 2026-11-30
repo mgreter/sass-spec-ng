@@ -21,3 +21,15 @@ More info: https://sass-lang.com/d/feature-exists
   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
     input.scss 2:5  root stylesheet
+
+<===> warning-libsass
+DEPRECATION WARNING on line 2, column 5 of input.scss:
+The feature-exists() function is deprecated.
+
+More info: https://sass-lang.com/d/feature-exists
+
+  ,
+2 | @if meta.feature-exists(at-error) {
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:5  root stylesheet

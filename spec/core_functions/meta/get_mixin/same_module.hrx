@@ -55,6 +55,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:9  root stylesheet
 
+<===> through_import/warning-libsass
+
 <===>
 ================================================================================
 <===> dash_insensitive/dash_to_underscore/input.scss

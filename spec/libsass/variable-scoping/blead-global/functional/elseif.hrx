@@ -130,3 +130,34 @@ Recommendation: add `$check_default: null` at the stylesheet root.
    '
     input.scss 31:3  fn()
     input.scss 36:7  root stylesheet
+
+<===> warning-libsass
+DEPRECATION WARNING on line 4, column 1 of input.scss:
+As of LibSass 5.0.0, !global assignments won't be able to declare new variables.
+
+Since this assignment is at the root of the stylesheet, the !global flag is
+unnecessary and can safely be removed.
+
+  ,
+4 | $root_explicit: initial !global;
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 4:1  root stylesheet
+
+DEPRECATION WARNING on line 15, column 5 of input.scss:
+As of LibSass 5.0.0, !global assignments won't be able to declare new variables.
+
+Recommendation: add `$local_explicit: null` at the stylesheet root.
+
+   ,
+15 |     $local_explicit: outer !global;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   '
+    input.scss 15:5  fn()
+   ,
+36 |   fn: fn();
+   |       ^^^^
+   '
+    input.scss 36:7  root stylesheet
+
+Additionally, 3 similar warnings were suppressed!

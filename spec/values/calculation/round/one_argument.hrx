@@ -53,6 +53,20 @@ See https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
+<===> preserves_units/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+In future versions of Sass, round() will be interpreted as a CSS round()
+calculation. This requires an explicit modulus when rounding numbers with units.
+If you want to use the Sass function, call math.round() instead.
+
+See https://sass-lang.com/d/import
+
+  ,
+1 | a {b: round(-7px / 4em) * 1em}
+  |       ^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> preserves_single_unit/input.scss
@@ -83,6 +97,22 @@ See https://sass-lang.com/d/import
   |       ^^^^^^^^^^^^^^
   '
     input.scss 1:7  root stylesheet
+
+<===> preserves_single_unit/warning-libsass
+DEPRECATION WARNING on line 1, column 13 of input.scss:
+In future versions of Sass, round() will be interpreted as the CSS round()
+calculation. This doesn't allow unitless numbers to be mixed with numbers with
+units. If you want to use the Sass function, call math.round() instead.
+
+See https://sass-lang.com/d/import
+
+  ,
+1 | a {b: round(1 + 1px)}
+  |             ^^^^^^^
+  '
+    input.scss 1:13  root stylesheet
+
+Additionally, one similar warning was suppressed!
 
 <===>
 ================================================================================
@@ -118,6 +148,19 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
+<===> sass_script/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use math.round instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: round($number: -3)}
+  |       ^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> math/slash_as_division/input.scss
@@ -132,6 +175,21 @@ b {
 
 <===> math/slash_as_division/warning
 DEPRECATION WARNING [slash-div]: Using / for division outside of calc() is deprecated and will be removed in Dart Sass 2.0.0.
+
+Recommendation: math.div(2px, round(1.5)) or calc(2px / round(1.5))
+
+More info and automated migrator: https://sass-lang.com/d/slash-div
+
+  ,
+2 |   a: 2px / round(1.5);
+  |      ^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:6  root stylesheet
+
+<===> math/slash_as_division/warning-libsass
+DEPRECATION WARNING on line 2, column 6 of input.scss:
+Using the division operator `/` outside of calc() is deprecated.
+This will be removed in LibSass 5.0.0.
 
 Recommendation: math.div(2px, round(1.5)) or calc(2px / round(1.5))
 
@@ -158,6 +216,19 @@ b {
 
 <===> calc_unsafe_in_binary_operator/warning
 DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use math.round instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+3 |   a: round(-(1) + 2);
+  |      ^^^^^^^^^^^^^^^
+  '
+    input.scss 3:6  root stylesheet
+
+<===> calc_unsafe_in_binary_operator/warning-libsass
+DEPRECATION WARNING on line 3, column 6 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.round instead.
 
 More info and automated migrator: https://sass-lang.com/d/import

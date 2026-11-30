@@ -18,6 +18,19 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
+<===> unquote/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use string.unquote instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: unquote("c")}
+  |       ^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> quote/input.scss
@@ -30,6 +43,19 @@ a {
 
 <===> quote/warning
 DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use string.quote instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: quote(c)}
+  |       ^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> quote/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use string.quote instead.
 
 More info and automated migrator: https://sass-lang.com/d/import
@@ -62,6 +88,19 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
+<===> length/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use string.length instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: str-length("c")}
+  |       ^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> insert/input.scss
@@ -74,6 +113,19 @@ a {
 
 <===> insert/warning
 DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use string.insert instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: str-insert("c", "d", 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> insert/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use string.insert instead.
 
 More info and automated migrator: https://sass-lang.com/d/import
@@ -106,6 +158,19 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
+<===> index/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use string.index instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: str-index("c", "c")}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> slice/input.scss
@@ -118,6 +183,19 @@ a {
 
 <===> slice/warning
 DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use string.slice instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: str-slice("c", 1, 1)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> slice/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use string.slice instead.
 
 More info and automated migrator: https://sass-lang.com/d/import
@@ -150,6 +228,19 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
+<===> to_upper_case/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use string.to-upper-case instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: to-upper-case("c")}
+  |       ^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> unique_id/input.scss
@@ -172,3 +263,21 @@ More info and automated migrator: https://sass-lang.com/d/import
   |                    ^^^^^^^^^^^
   '
     input.scss 2:20  root stylesheet
+
+<===> unique_id/warning-libsass
+DEPRECATION WARNING on line 2, column 20 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use string.unique-id instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | a {b: meta.type-of(unique-id())}
+  |                    ^^^^^^^^^^^
+  '
+    input.scss 2:20  type-of()
+  ,
+2 | a {b: meta.type-of(unique-id())}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7   root stylesheet

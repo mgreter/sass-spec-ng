@@ -19,3 +19,17 @@ More info: https://sass-lang.com/d/color-functions
   |       ^^^^^^^^^^^^^^^^^^^^
   '
     input.scss 2:7  root stylesheet
+
+<===> warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+color.green() is deprecated. Suggestion:
+
+color.channel($color, "green", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+
+  ,
+2 | a {b: color.green(#abcdef)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet

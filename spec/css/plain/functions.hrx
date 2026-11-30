@@ -22,6 +22,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 3:9  root stylesheet
 
+<===> defined_elsewhere/warning-libsass
+
 <===>
 ================================================================================
 <===> hsl/input.scss

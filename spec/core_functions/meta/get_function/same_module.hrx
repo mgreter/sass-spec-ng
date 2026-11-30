@@ -54,6 +54,24 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 4:7  root stylesheet
 
+<===> built_in/warning-libsass
+DEPRECATION WARNING on line 4, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use math.round instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+4 | a {b: meta.call($round-fn, 0.6)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 4:7  call()
+  ,
+4 | a {b: meta.call($round-fn, 0.6)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 4:7  root stylesheet
+
 <===>
 ================================================================================
 <===> through_use/input.scss
@@ -94,6 +112,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:9  root stylesheet
 
+<===> through_import/warning-libsass
+
 <===>
 ================================================================================
 <===> plain_css/ident/input.scss
@@ -118,6 +138,24 @@ Use math.round instead.
 
 More info and automated migrator: https://sass-lang.com/d/import
 
+  ,
+6 |   sass-fn: meta.call($sass-fn, 0.6);
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 6:12  root stylesheet
+
+<===> plain_css/ident/warning-libsass
+DEPRECATION WARNING on line 6, column 12 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use math.round instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+6 |   sass-fn: meta.call($sass-fn, 0.6);
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 6:12  call()
   ,
 6 |   sass-fn: meta.call($sass-fn, 0.6);
   |            ^^^^^^^^^^^^^^^^^^^^^^^^

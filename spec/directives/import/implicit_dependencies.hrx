@@ -36,6 +36,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:9  root stylesheet
 
+<===> no_forward/no_use/warning-libsass
+
 <===>
 ================================================================================
 <===> no_forward/use_in_first/input.scss
@@ -78,6 +80,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:9  root stylesheet
 
+<===> no_forward/use_in_first/warning-libsass
+
 <===>
 ================================================================================
 <===> no_forward/use_in_second/input.scss
@@ -119,6 +123,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^^
   '
     input.scss 2:9  root stylesheet
+
+<===> no_forward/use_in_second/warning-libsass
 
 <===>
 ================================================================================
@@ -164,6 +170,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:9  root stylesheet
 
+<===> no_forward/use_in_both/warning-libsass
+
 <===>
 ================================================================================
 <===> forwarded_first/no_use/input.scss
@@ -206,6 +214,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^^
   '
     input.scss 2:9  root stylesheet
+
+<===> forwarded_first/no_use/warning-libsass
 
 <===>
 ================================================================================
@@ -252,6 +262,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:9  root stylesheet
 
+<===> forwarded_first/use_in_first/warning-libsass
+
 <===>
 ================================================================================
 <===> forwarded_first/use_in_second/input.scss
@@ -296,6 +308,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^^
   '
     input.scss 2:9  root stylesheet
+
+<===> forwarded_first/use_in_second/warning-libsass
 
 <===>
 ================================================================================
@@ -343,3 +357,5 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^^
   '
     input.scss 2:9  root stylesheet
+
+<===> forwarded_first/use_in_both/warning-libsass

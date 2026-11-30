@@ -131,6 +131,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:9  root stylesheet
 
+<===> use_into_use_and_import_into_use/warning-libsass
+
 <===>
 ================================================================================
 <===> use_into_use_and_import_into_import/input.scss
@@ -184,6 +186,8 @@ More info and automated migrator: https://sass-lang.com/d/import
     _imported.scss 1:9  @import
     input.scss 2:9      root stylesheet
 
+<===> use_into_use_and_import_into_import/warning-libsass
+
 <===>
 ================================================================================
 <===> use_into_use_and_use_into_import/input.scss
@@ -226,6 +230,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     _importer.scss 1:9  @use
     input.scss 2:1      root stylesheet
+
+<===> use_into_use_and_use_into_import/warning-libsass
 
 <===>
 ================================================================================
@@ -272,6 +278,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     _importer.scss 1:9  @use
     input.scss 1:1      root stylesheet
+
+<===> use_into_use_and_use_into_import_into_use/warning-libsass
 
 <===>
 ================================================================================
@@ -340,6 +348,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 3:9  root stylesheet
 
+<===> use_and_import_into_diamond_extend/warning-libsass
+
 <===>
 ================================================================================
 <===> isolated_through_import/input.scss
@@ -384,3 +394,5 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^^^^
   '
     input.scss 2:9  root stylesheet
+
+<===> isolated_through_import/warning-libsass

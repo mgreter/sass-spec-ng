@@ -258,6 +258,20 @@ More info: https://sass-lang.com/d/if-function
   '
     input.scss 1:12  root stylesheet
 
+<===> function/if/warning-libsass
+DEPRECATION WARNING on line 1, column 12 of input.scss:
+The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+Suggestion: if(sass(true): 1; else: $undefined)
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | b {c: calc(if(true, 1, $undefined))}
+  |            ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:12  root stylesheet
+
 <===>
 ================================================================================
 <===> function/min/input.scss
@@ -280,6 +294,19 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:12  root stylesheet
 
+<===> function/min/warning-libsass
+DEPRECATION WARNING on line 1, column 12 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use math.min instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | b {c: calc(min(1 2 3...))}
+  |            ^^^^^^^^^^^^^
+  '
+    input.scss 1:12  root stylesheet
+
 <===>
 ================================================================================
 <===> function/max/input.scss
@@ -292,6 +319,19 @@ b {
 
 <===> function/max/warning
 DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use math.max instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | b {c: calc(max(1 2 3...))}
+  |            ^^^^^^^^^^^^^
+  '
+    input.scss 1:12  root stylesheet
+
+<===> function/max/warning-libsass
+DEPRECATION WARNING on line 1, column 12 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.max instead.
 
 More info and automated migrator: https://sass-lang.com/d/import

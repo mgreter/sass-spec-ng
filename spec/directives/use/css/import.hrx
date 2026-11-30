@@ -36,6 +36,8 @@ More info and automated migrator: https://sass-lang.com/d/import
     _used.scss 1:9  @use
     input.scss 1:1  root stylesheet
 
+<===> use_into_import/warning-libsass
+
 <===>
 ================================================================================
 <===> use_into_import_into_use/input.scss
@@ -85,6 +87,8 @@ More info and automated migrator: https://sass-lang.com/d/import
     _used-downstream.scss 1:9  @use
     input.scss 1:1             root stylesheet
 
+<===> use_into_import_into_use/warning-libsass
+
 <===>
 ================================================================================
 <===> use_and_import_same/input.scss
@@ -123,6 +127,10 @@ More info and automated migrator: https://sass-lang.com/d/import
 
 _other.scss:3 DEBUG: evaluating other
 _other.scss:3 DEBUG: evaluating other
+
+<===> use_and_import_same/warning-libsass
+3: DEBUG: evaluating other
+3: DEBUG: evaluating other
 
 <===>
 ================================================================================
@@ -164,6 +172,9 @@ More info and automated migrator: https://sass-lang.com/d/import
 
 _shared.scss:3 DEBUG: evaluating shared
 
+<===> use_module_used_by_import/warning-libsass
+3: DEBUG: evaluating shared
+
 <===>
 ================================================================================
 <===> import_into_use/input.scss
@@ -203,6 +214,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:9  root stylesheet
 
+<===> import_into_use/warning-libsass
+
 <===>
 ================================================================================
 <===> nested_import_into_use/input.scss
@@ -239,6 +252,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   |                ^^^^^^^^^^
   '
     input.scss 1:16  root stylesheet
+
+<===> nested_import_into_use/warning-libsass
 
 <===>
 ================================================================================
@@ -300,6 +315,8 @@ More info and automated migrator: https://sass-lang.com/d/import
     _imported-downstream.scss 1:1  @import
     input.scss 1:9                 root stylesheet
 
+<===> import_into_use_into_import/warning-libsass
+
 <===>
 ================================================================================
 <===> import_module_imported_by_use/input.scss
@@ -349,3 +366,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 
 _shared.scss:3 DEBUG: evaluating shared
 _shared.scss:3 DEBUG: evaluating shared
+
+<===> import_module_imported_by_use/warning-libsass
+3: DEBUG: evaluating shared
+3: DEBUG: evaluating shared

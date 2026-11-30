@@ -18,6 +18,21 @@ More info: https://sass-lang.com/d/adjacent-compounds
   | ^^^^
   '
 
+<===> stylesheet/warning-libsass
+DEPRECATION WARNING on line 1, column 1 of input.scss:
+Adjacent compound selectors must be separated by whitespace. This will be an
+error in LibSass 5.0.0. Suggestion:
+
+[a] b
+
+More info: https://sass-lang.com/d/adjacent-compounds
+
+  ,
+1 | [a]b {c: d}
+  | ^^^^
+  '
+    input.scss 1:1  root stylesheet
+
 <===>
 ================================================================================
 <===> function/input.scss
@@ -44,3 +59,28 @@ More info: https://sass-lang.com/d/adjacent-compounds
   |      ^^^^^^^^^^^^^^^^^^^^^^
   '
     input.scss 4:6  root stylesheet
+
+<===> function/warning-libsass
+DEPRECATION WARNING on line 4, column 21 of input.scss:
+Adjacent compound selectors must be separated by whitespace. This will be an
+error in LibSass 5.0.0. Suggestion:
+
+[c] d
+
+More info: https://sass-lang.com/d/adjacent-compounds
+
+  ,
+4 |   b: selector.parse([c]d);
+  |                     ^^^^
+  '
+    input.scss 4:21  selector-parse()
+  ,
+4 |   b: selector.parse("[c]d");
+  |                     ^^^^^^
+  '
+    input.scss 4:21  selector-parse()
+  ,
+4 |   b: selector.parse("[c]d");
+  |      ^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 4:6   root stylesheet

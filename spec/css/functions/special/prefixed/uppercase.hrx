@@ -150,6 +150,22 @@ More info: https://sass-lang.com/d/function-name
   '
     input.scss 1:7  root stylesheet
 
+<===> expression/punctuation/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Vendor-prefixed expression() functions will no longer have special parsing in a
+future release of LibSass. Once that happens, this argument will no longer be
+valid syntax. To preserve current behavior:
+
+-c-expression(#{"@#$%^&*({[]})_-+=|\\\\:\"\"''<>,.?/"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -C-EXPRESSION(@#$%^&*({[]})_-+=|\\:""''<>,.?/)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> expression/script_like/input.scss
@@ -162,6 +178,22 @@ a {
 
 <===> expression/script_like/warning
 DEPRECATION WARNING [function-name]: Vendor-prefixed expression() functions will no longer have special parsing in a future release of Dart Sass. Once that happens, this argument will be parsed as SassScript. To preserve current behavior:
+
+-c-expression(#{"$d"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -C-EXPRESSION($d)}
+  |       ^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> expression/script_like/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Vendor-prefixed expression() functions will no longer have special parsing in a
+future release of LibSass. Once that happens, this argument will be parsed as
+SassScript. To preserve current behavior:
 
 -c-expression(#{"$d"})
 
@@ -206,6 +238,21 @@ More info: https://sass-lang.com/d/function-name
   '
     input.scss 1:7  root stylesheet
 
+<===> progid/number/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Vendor-prefixed progid:...() functions will no longer be supported in a future
+release of LibSass. To preserve current behavior:
+
+#{"-c-progid:D(0)"}
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -C-PROGID:D(0)}
+  |       ^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> progid/punctuation/input.scss
@@ -218,6 +265,21 @@ a {
 
 <===> progid/punctuation/warning
 DEPRECATION WARNING [function-name]: Vendor-prefixed progid:...() functions will no longer be supported in a future release of Dart Sass. To preserve current behavior:
+
+#{"-c-progid:D(@#$%^&*({[]})_-+=|\\\\:\"\"''<>,.?/)"}
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -C-PROGID:D(@#$%^&*({[]})_-+=|\\:""''<>,.?/)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> progid/punctuation/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Vendor-prefixed progid:...() functions will no longer be supported in a future
+release of LibSass. To preserve current behavior:
 
 #{"-c-progid:D(@#$%^&*({[]})_-+=|\\\\:\"\"''<>,.?/)"}
 
@@ -252,6 +314,21 @@ More info: https://sass-lang.com/d/function-name
   '
     input.scss 1:7  root stylesheet
 
+<===> progid/script_like/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Vendor-prefixed progid:...() functions will no longer be supported in a future
+release of LibSass. To preserve current behavior:
+
+#{"-c-progid:D($d)"}
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -C-PROGID:D($d)}
+  |       ^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> progid/interpolation/input.scss
@@ -264,6 +341,21 @@ a {
 
 <===> progid/interpolation/warning
 DEPRECATION WARNING [function-name]: Vendor-prefixed progid:...() functions will no longer be supported in a future release of Dart Sass. To preserve current behavior:
+
+#{"-c-progid:D(#{0})"}
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -C-PROGID:D(#{0})}
+  |       ^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> progid/interpolation/warning-libsass
+DEPRECATION WARNING on line 1, column 7 of input.scss:
+Vendor-prefixed progid:...() functions will no longer be supported in a future
+release of LibSass. To preserve current behavior:
 
 #{"-c-progid:D(#{0})"}
 

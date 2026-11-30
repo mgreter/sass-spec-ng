@@ -24,6 +24,18 @@ More info: https://sass-lang.com/d/feature-exists
   '
     input.scss 2:7  root stylesheet
 
+<===> global_variable_shadowing/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+The feature-exists() function is deprecated.
+
+More info: https://sass-lang.com/d/feature-exists
+
+  ,
+2 | a {b: meta.feature-exists(global-variable-shadowing)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> extend_selector_pseudoclass/input.scss
@@ -37,6 +49,18 @@ a {
 
 <===> extend_selector_pseudoclass/warning
 DEPRECATION WARNING [feature-exists]: The feature-exists() function is deprecated.
+
+More info: https://sass-lang.com/d/feature-exists
+
+  ,
+2 | a {b: meta.feature-exists(extend-selector-pseudoclass)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> extend_selector_pseudoclass/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+The feature-exists() function is deprecated.
 
 More info: https://sass-lang.com/d/feature-exists
 
@@ -68,6 +92,18 @@ More info: https://sass-lang.com/d/feature-exists
   '
     input.scss 2:7  root stylesheet
 
+<===> units_level_3/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+The feature-exists() function is deprecated.
+
+More info: https://sass-lang.com/d/feature-exists
+
+  ,
+2 | a {b: meta.feature-exists(units-level-3)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> at_error/input.scss
@@ -81,6 +117,18 @@ a {
 
 <===> at_error/warning
 DEPRECATION WARNING [feature-exists]: The feature-exists() function is deprecated.
+
+More info: https://sass-lang.com/d/feature-exists
+
+  ,
+2 | a {b: meta.feature-exists(at-error)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> at_error/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+The feature-exists() function is deprecated.
 
 More info: https://sass-lang.com/d/feature-exists
 
@@ -112,6 +160,18 @@ More info: https://sass-lang.com/d/feature-exists
   '
     input.scss 2:7  root stylesheet
 
+<===> custom_property/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+The feature-exists() function is deprecated.
+
+More info: https://sass-lang.com/d/feature-exists
+
+  ,
+2 | a {b: meta.feature-exists(custom-property)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> unknown/input.scss
@@ -125,6 +185,18 @@ a {
 
 <===> unknown/warning
 DEPRECATION WARNING [feature-exists]: The feature-exists() function is deprecated.
+
+More info: https://sass-lang.com/d/feature-exists
+
+  ,
+2 | a {b: meta.feature-exists(unknown)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> unknown/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+The feature-exists() function is deprecated.
 
 More info: https://sass-lang.com/d/feature-exists
 
@@ -156,6 +228,18 @@ More info: https://sass-lang.com/d/feature-exists
   '
     input.scss 2:7  root stylesheet
 
+<===> dash_sensitive/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+The feature-exists() function is deprecated.
+
+More info: https://sass-lang.com/d/feature-exists
+
+  ,
+2 | a {b: meta.feature-exists(at_error)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> quote_insensitive/input.scss
@@ -178,6 +262,18 @@ More info: https://sass-lang.com/d/feature-exists
   '
     input.scss 2:7  root stylesheet
 
+<===> quote_insensitive/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+The feature-exists() function is deprecated.
+
+More info: https://sass-lang.com/d/feature-exists
+
+  ,
+2 | a {b: meta.feature-exists("at-error")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> named/input.scss
@@ -191,6 +287,18 @@ a {
 
 <===> named/warning
 DEPRECATION WARNING [feature-exists]: The feature-exists() function is deprecated.
+
+More info: https://sass-lang.com/d/feature-exists
+
+  ,
+2 | a {b: meta.feature-exists($feature: at-error)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> named/warning-libsass
+DEPRECATION WARNING on line 2, column 7 of input.scss:
+The feature-exists() function is deprecated.
 
 More info: https://sass-lang.com/d/feature-exists
 

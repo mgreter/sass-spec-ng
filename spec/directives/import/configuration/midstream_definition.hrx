@@ -26,6 +26,8 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:9  root stylesheet
 
+<===> with_config/warning-libsass
+
 <===>
 ================================================================================
 <===> no_config/input.scss
@@ -54,3 +56,5 @@ More info and automated migrator: https://sass-lang.com/d/import
   |         ^^^^^^^^^^^
   '
     input.scss 1:9  root stylesheet
+
+<===> no_config/warning-libsass
