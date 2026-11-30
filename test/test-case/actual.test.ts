@@ -112,5 +112,51 @@ OUTPUT
         expect.arrayContaining(['--precision', '6']),
       );
     });
+
+    it('passes supported output styles to Dart Sass', async () => {
+      const contents = `
+<===> options.yml
+:output_style: compressed
+<===> input.scss
+stdout: OUTPUT
+status: 0
+<===> output.css
+OUTPUT
+`.trim();
+      const compile = jest.fn(async () => ({
+        stdout: '',
+        stderr: '',
+        status: 0,
+      }));
+      const dir = await fromContents(contents);
+      await TestCase.create(dir, 'dart-sass', {compile, shutdown() {}});
+      expect(compile).toHaveBeenCalledWith(
+        expect.anything(),
+        expect.arrayContaining(['--style', 'compressed']),
+      );
+    });
+
+    it('does not pass LibSass-only output styles to Dart Sass', async () => {
+      const contents = `
+<===> options.yml
+:output_style: nested
+<===> input.scss
+stdout: OUTPUT
+status: 0
+<===> output.css
+OUTPUT
+`.trim();
+      const compile = jest.fn(async () => ({
+        stdout: '',
+        stderr: '',
+        status: 0,
+      }));
+      const dir = await fromContents(contents);
+      await TestCase.create(dir, 'dart-sass', {compile, shutdown() {}});
+      expect(compile).not.toHaveBeenCalledWith(
+        expect.anything(),
+        expect.arrayContaining(['--style']),
+      );
+    });
   });
 });

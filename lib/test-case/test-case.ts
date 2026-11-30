@@ -77,9 +77,12 @@ export default class TestCase {
   // Run the compiler and calculate the actual result
   private async calcActualResult(): Promise<SassResult> {
     const precision = (await this.dir.options()).precision();
+    const outputStyle = (await this.dir.options()).outputStyle(this.impl);
 
     const cmdArgs = [];
-    // Pass in the indented option to the command
+    if (this.impl === 'dart-sass' && outputStyle) {
+      cmdArgs.push('--style', outputStyle);
+    }
     if (precision) {
       cmdArgs.push('--precision');
       cmdArgs.push(`${precision}`);

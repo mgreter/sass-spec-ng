@@ -1,4 +1,5 @@
 import {fromContents} from '../../lib/spec-directory';
+import SpecOptions from '../../lib/spec-directory/options';
 
 describe('SpecDirectory options', () => {
   it('works in the basic case', async () => {
@@ -10,12 +11,14 @@ describe('SpecDirectory options', () => {
 :ignore_for:
   - libsass
 :precision: 3
+:output_style: compressed
 `.trimStart(),
     );
     const options = await dir.options();
     expect(options.getMode('dart-sass')).toEqual('todo');
     expect(options.getMode('libsass')).toEqual('ignore');
     expect(options.precision()).toEqual(3);
+    expect(options.outputStyle('dart-sass')).toEqual('compressed');
   });
 
   it('overrides parent options correctly', async () => {
@@ -35,6 +38,7 @@ describe('SpecDirectory options', () => {
 :warning_todo:
   - libsass
 :precision: 4
+:output_style: expanded
 `.trimStart(),
     );
     const childDir = await dir.atPath('child');
@@ -43,6 +47,21 @@ describe('SpecDirectory options', () => {
     expect(options.getMode('dart-sass')).toEqual('ignore');
     expect(options.isWarningTodo('libsass')).toEqual(true);
     expect(options.precision()).toEqual(4);
+    expect(options.outputStyle('dart-sass')).toEqual('expanded');
+  });
+
+  it('ignores output styles unsupported by Dart Sass', () => {
+    for (const style of ['nested', 'compact']) {
+      const options = SpecOptions.fromYaml(`:output_style: ${style}`);
+      expect(options.outputStyle('dart-sass')).toBeUndefined();
+      expect(options.outputStyle('libsass')).toEqual(style);
+    }
+  });
+
+  it('rejects unknown output styles', () => {
+    expect(() => SpecOptions.fromYaml(':output_style: crunched')).toThrow(
+      'Unknown :output_style value: crunched',
+    );
   });
 
   it('overrides more than one layer deep', async () => {
@@ -50,6 +69,7 @@ describe('SpecDirectory options', () => {
       `
 <===> options.yml
 :precision: 3
+:output_style: compressed
 <===> deep/child/options.yml
 :precision: 4
 `.trimStart(),
@@ -69,6 +89,7 @@ describe('SpecDirectory options', () => {
 :ignore_for:
   - libsass
 :precision: 3
+:output_style: compressed
 `.trimStart(),
     );
     const options = await dir.options();
@@ -80,6 +101,7 @@ describe('SpecDirectory options', () => {
 :ignore_for:
   - libsass
 :precision: 3
+:output_style: compressed
 `.trimStart(),
     );
   });
