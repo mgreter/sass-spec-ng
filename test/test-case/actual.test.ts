@@ -182,7 +182,7 @@ OUTPUT
       );
     });
 
-    it('defaults LibSass output to expanded', async () => {
+    it('defaults LibSass output to nested', async () => {
       const contents = `
 <===> input.scss
 stdout: OUTPUT
@@ -199,7 +199,7 @@ OUTPUT
       await TestCase.create(dir, 'libsass', {compile, shutdown() {}});
       expect(compile).toHaveBeenCalledWith(
         expect.anything(),
-        expect.arrayContaining(['-t', 'expanded']),
+        expect.arrayContaining(['-t', 'nested']),
       );
     });
   });
