@@ -1,7 +1,3 @@
-<===> options.yml
-:todo:
-  - libsass#quotes
-
 <===> input.scss
 .foo {
     filter: progid:DXImageTransform.Microsoft.AlphaImageLoader(
