@@ -29,18 +29,12 @@ export function extractErrorMessage(msg: string): string {
  * Extract the warning message(s) of a Sass compiler.
  */
 export function extractWarningMessages(msg: string): string {
-  // TODO fix warning extraction
-  // This implementation replicates behavior in the ruby runner, which is broken right now
-  // and compares only the first line of the first warning.
-  // return (
-  //   normalizeOutput(msg)
-  //     .split("\n\n")
-  //     .filter((line) => /^\s*(DEPRECATION )?WARNING/.test(line))
-  //     .join("\n\n")
-  return (
+  const warning =
     normalizeOutput(msg)
       .split('\n')
-      .find(line => /^\s*(DEPRECATION )?WARNING/.test(line)) ?? ''
+      .find(line => /^\s*(DEPRECATION )?WARNING/.test(line)) ?? '';
+  return (
+    warning.match(/^\s*(DEPRECATION WARNING \[[^\]]+\])/)?.[1] ?? warning
   );
 }
 

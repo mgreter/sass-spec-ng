@@ -73,8 +73,24 @@ WARNING: warning
       expect(extractWarningMessages(input)).toEqual('WARNING: warning');
     });
 
-    // TODO deprecation warning parsing is broken right now.
-    // fixing it would require updating a lot of the tests.
-    it.todo('extracts DEPRECATION WARNING messages');
+    it('extracts Dart Sass deprecation identifiers', () => {
+      const input = `
+DEPRECATION WARNING [bogus-combinators]: The selector is invalid CSS.
+  ,
+1 | > a
+  | ^`;
+      expect(extractWarningMessages(input)).toEqual(
+        'DEPRECATION WARNING [bogus-combinators]',
+      );
+    });
+
+    it('extracts LibSass deprecation identifiers', () => {
+      const input = `
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of input.scss:
+The selector is invalid CSS.`;
+      expect(extractWarningMessages(input)).toEqual(
+        'DEPRECATION WARNING [bogus-combinators]',
+      );
+    });
   });
 });
