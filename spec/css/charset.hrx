@@ -17,5 +17,3 @@ Error: Expected string.
   |         ^
   '
   input.sass 1:9  root stylesheet
-
-<===> error/whitespace/sass/output-libsass.css
