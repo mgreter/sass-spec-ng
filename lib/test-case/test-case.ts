@@ -89,6 +89,7 @@ export default class TestCase {
     }
     if (precision) {
       if (this.impl === 'libsass') {
+        // SassC parses a separate negative value as another option.
         cmdArgs.push(`--precision=${precision}`);
       } else {
         cmdArgs.push('--precision');
