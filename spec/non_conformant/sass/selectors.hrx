@@ -97,7 +97,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.sass 7:3  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 3, column 3 of input.sass:
+DEPRECATION WARNING [bogus-combinators] on line 3, column 3 of input.sass:
 The selector ".test ~" is only valid for nesting
 It shouldn't have children other than style rules.
 It will be omitted from the generated CSS.

@@ -100,7 +100,7 @@ More info: https://sass-lang.com/d/function-name
     input.scss 1:11  root stylesheet
 
 <===> special/expression/uppercase/warning-libsass
-DEPRECATION WARNING on line 1, column 11 of input.scss:
+DEPRECATION WARNING [function-name] on line 1, column 11 of input.scss:
 Custom functions with this name are deprecated and will be removed in a future
 release. Please choose a different name.
 More info: https://sass-lang.com/d/function-name
@@ -149,7 +149,7 @@ More info: https://sass-lang.com/d/function-name
     input.scss 1:11  root stylesheet
 
 <===> special/url/uppercase/warning-libsass
-DEPRECATION WARNING on line 1, column 11 of input.scss:
+DEPRECATION WARNING [function-name] on line 1, column 11 of input.scss:
 Custom functions with this name are deprecated and will be removed in a future
 release. Please choose a different name.
 More info: https://sass-lang.com/d/function-name
@@ -187,7 +187,7 @@ More info: https://sass-lang.com/d/function-name
     input.scss 3:6  root stylesheet
 
 <===> special/url/prefix/warning-libsass
-DEPRECATION WARNING on line 3, column 6 of input.scss:
+DEPRECATION WARNING [function-name] on line 3, column 6 of input.scss:
 Vendor-prefixed url() functions will no longer have special parsing in a future
 release of LibSass. Once that happens, this argument will be parsed as
 SassScript. To preserve current behavior:
@@ -304,7 +304,7 @@ More info: https://sass-lang.com/d/function-name
     input.scss 1:11  root stylesheet
 
 <===> special/element/no_prefix/uppercase/warning-libsass
-DEPRECATION WARNING on line 1, column 11 of input.scss:
+DEPRECATION WARNING [function-name] on line 1, column 11 of input.scss:
 Custom functions with this name are deprecated and will be removed in a future
 release. Please choose a different name.
 More info: https://sass-lang.com/d/function-name
@@ -340,7 +340,7 @@ More info: https://sass-lang.com/d/function-name
     input.scss 1:11  root stylesheet
 
 <===> special/element/prefix/uppercase/warning-libsass
-DEPRECATION WARNING on line 1, column 11 of input.scss:
+DEPRECATION WARNING [function-name] on line 1, column 11 of input.scss:
 Custom functions with this name are deprecated and will be removed in a future
 release. Please choose a different name.
 More info: https://sass-lang.com/d/function-name

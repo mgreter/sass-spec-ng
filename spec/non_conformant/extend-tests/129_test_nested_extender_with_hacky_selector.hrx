@@ -21,7 +21,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:1  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 2, column 1 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 1 of input.scss:
 The selector "foo + > > + bar" is invalid CSS.
 Therefore, it can't be an extender.
 This will be an error in LibSass 5.0.0.

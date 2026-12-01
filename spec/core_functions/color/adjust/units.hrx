@@ -43,7 +43,7 @@ See https://sass-lang.com/d/function-units
     input.scss 2:7  root stylesheet
 
 <===> hue/unknown/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [function-units] on line 2, column 7 of input.scss:
 $hue: Passing a unit other than deg (60in) is deprecated.
 
 To preserve current behavior: calc($hue / 1in)
@@ -103,7 +103,7 @@ More info: https://sass-lang.com/d/function-units
     input.scss 2:7  root stylesheet
 
 <===> saturation/unitless/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [function-units] on line 2, column 7 of input.scss:
 $saturation: Passing a number without unit % (-10) is deprecated.
 
 To preserve current behavior: $saturation * 1%
@@ -141,7 +141,7 @@ More info: https://sass-lang.com/d/function-units
     input.scss 2:7  root stylesheet
 
 <===> saturation/unknown/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [function-units] on line 2, column 7 of input.scss:
 $saturation: Passing a number without unit % (-10in) is deprecated.
 
 To preserve current behavior: calc($saturation / 1in * 1%)
@@ -190,7 +190,7 @@ More info: https://sass-lang.com/d/function-units
     input.scss 2:7  root stylesheet
 
 <===> lightness/unitless/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [function-units] on line 2, column 7 of input.scss:
 $lightness: Passing a number without unit % (10) is deprecated.
 
 To preserve current behavior: $lightness * 1%
@@ -228,7 +228,7 @@ More info: https://sass-lang.com/d/function-units
     input.scss 2:7  root stylesheet
 
 <===> lightness/unknown/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [function-units] on line 2, column 7 of input.scss:
 $lightness: Passing a number without unit % (10in) is deprecated.
 
 To preserve current behavior: calc($lightness / 1in * 1%)
@@ -277,7 +277,7 @@ More info: https://sass-lang.com/d/function-units
     input.scss 2:7  root stylesheet
 
 <===> alpha/percent/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [function-units] on line 2, column 7 of input.scss:
 $alpha: Passing a number with unit % is deprecated.
 
 To preserve current behavior: calc($alpha / 1%)
@@ -315,7 +315,7 @@ More info: https://sass-lang.com/d/function-units
     input.scss 2:7  root stylesheet
 
 <===> alpha/unknown/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [function-units] on line 2, column 7 of input.scss:
 $alpha: Passing a number with unit px is deprecated.
 
 To preserve current behavior: calc($alpha / 1px)

@@ -143,7 +143,7 @@ Recommendation: call(get-function("bar_"))
     input.scss 37:8  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 23, column 18 of input.scss:
+DEPRECATION WARNING [call-string] on line 23, column 18 of input.scss:
 Passing a string to call() is deprecated and will be illegal in LibSass 5.0.0.
 
 Recommendation: call(get-function("foo"))

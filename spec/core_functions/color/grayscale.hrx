@@ -149,7 +149,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:17  root stylesheet
 
 <===> global/with_unquoted_calc/warning-libsass
-DEPRECATION WARNING on line 1, column 17 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 17 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use string.unquote instead.
 
@@ -189,7 +189,7 @@ Recommendation: grayscale(1)
     input.scss 2:7  root stylesheet
 
 <===> number/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-module-compat] on line 2, column 7 of input.scss:
 Passing a number (1) to color.grayscale() is deprecated.
 
 Recommendation: grayscale(1)

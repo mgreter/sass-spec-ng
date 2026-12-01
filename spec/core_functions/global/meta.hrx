@@ -19,7 +19,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> inspect/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use meta.inspect instead.
 
@@ -64,7 +64,7 @@ More info: https://sass-lang.com/d/feature-exists
     input.scss 1:7  root stylesheet
 
 <===> feature_exists/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use meta.feature-exists instead.
 
@@ -76,7 +76,7 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [feature-exists] on line 1, column 7 of input.scss:
 The feature-exists() function is deprecated.
 
 More info: https://sass-lang.com/d/feature-exists
@@ -110,7 +110,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> variable_exists/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use meta.variable-exists instead.
 
@@ -145,7 +145,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> global_variable_exists/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use meta.global-variable-exists instead.
 
@@ -180,7 +180,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> function_exists/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use meta.function-exists instead.
 
@@ -215,7 +215,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> mixin_exists/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use meta.mixin-exists instead.
 
@@ -251,7 +251,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 2:20  root stylesheet
 
 <===> get_function/warning-libsass
-DEPRECATION WARNING on line 2, column 20 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 2, column 20 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use meta.get-function instead.
 
@@ -291,7 +291,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> type_of/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use meta.type-of instead.
 
@@ -327,7 +327,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 2:7  root stylesheet
 
 <===> call/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 2, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use meta.call instead.
 
@@ -367,7 +367,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 5:1  root stylesheet
 
 <===> content_exists/warning-libsass
-DEPRECATION WARNING on line 2, column 9 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 2, column 9 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use meta.content-exists instead.
 
@@ -414,7 +414,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 7:20  root stylesheet
 
 <===> keywords/warning-libsass
-DEPRECATION WARNING on line 4, column 11 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 4, column 11 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use meta.keywords instead.
 

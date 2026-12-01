@@ -55,7 +55,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 4:7  root stylesheet
 
 <===> built_in/warning-libsass
-DEPRECATION WARNING on line 4, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 4, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.round instead.
 
@@ -145,7 +145,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 6:12  root stylesheet
 
 <===> plain_css/ident/warning-libsass
-DEPRECATION WARNING on line 6, column 12 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 6, column 12 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.round instead.
 

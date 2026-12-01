@@ -21,7 +21,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> max/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.green() is deprecated. Suggestion:
 
 color.channel($color, "green", $space: rgb)
@@ -59,7 +59,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> min/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.green() is deprecated. Suggestion:
 
 color.channel($color, "green", $space: rgb)
@@ -97,7 +97,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> middle/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.green() is deprecated. Suggestion:
 
 color.channel($color, "green", $space: rgb)
@@ -135,7 +135,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> named/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.green() is deprecated. Suggestion:
 
 color.channel($color, "green", $space: rgb)

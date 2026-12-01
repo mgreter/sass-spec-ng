@@ -30,6 +30,16 @@ WARNING: This selector doesn't have any properties and won't be rendered.
   '
     input.sass 3:3  root stylesheet
 
+<===> else_if/before_if/sass/warning-libsass
+WARNING on line 3, column 3 of input.sass:
+This selector doesn't have any properties and won't be rendered.
+
+  ,
+3 |   if true
+  |   ^^^^^^^
+  '
+    input.sass 3:3  root stylesheet
+
 <===>
 ================================================================================
 <===> else_if/before_condition/scss/input.scss
@@ -84,6 +94,16 @@ WARNING: This selector doesn't have any properties and won't be rendered.
 
 <===> condition/before_and/sass/warning
 WARNING: This selector doesn't have any properties and won't be rendered.
+
+  ,
+2 |   and true
+  |   ^^^^^^^^
+  '
+    input.sass 2:3  root stylesheet
+
+<===> condition/before_and/sass/warning-libsass
+WARNING on line 2, column 3 of input.sass:
+This selector doesn't have any properties and won't be rendered.
 
   ,
 2 |   and true

@@ -21,7 +21,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> max/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.lightness() is deprecated. Suggestion:
 
 color.channel($color, "lightness", $space: hsl)
@@ -59,7 +59,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> min/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.lightness() is deprecated. Suggestion:
 
 color.channel($color, "lightness", $space: hsl)
@@ -97,7 +97,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> middle/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.lightness() is deprecated. Suggestion:
 
 color.channel($color, "lightness", $space: hsl)
@@ -135,7 +135,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> fraction/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.lightness() is deprecated. Suggestion:
 
 color.channel($color, "lightness", $space: hsl)
@@ -173,7 +173,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> named/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.lightness() is deprecated. Suggestion:
 
 color.channel($color, "lightness", $space: hsl)

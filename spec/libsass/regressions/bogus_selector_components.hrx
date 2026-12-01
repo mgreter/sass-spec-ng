@@ -24,7 +24,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 1:1  root stylesheet
 
 <===> first_component/warning-libsass
-DEPRECATION WARNING on line 1, column 1 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of input.scss:
 The selector ".w > > .x .y" is invalid CSS.
 It will be omitted from the generated CSS.
 This will be an error in LibSass 5.0.0.
@@ -72,7 +72,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 1:1  root stylesheet
 
 <===> is_leading/warning-libsass
-DEPRECATION WARNING on line 1, column 1 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of input.scss:
 The selector ":is(> .a)" is invalid CSS.
 It will be omitted from the generated CSS.
 This will be an error in LibSass 5.0.0.
@@ -106,7 +106,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 1:5  root stylesheet
 
 <===> later_component/warning-libsass
-DEPRECATION WARNING on line 1, column 5 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 1, column 5 of input.scss:
 The selector "a .w .x > > .y" is invalid CSS.
 It will be omitted from the generated CSS.
 This will be an error in LibSass 5.0.0.
@@ -140,7 +140,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 1:1  root stylesheet
 
 <===> later_pseudo/warning-libsass
-DEPRECATION WARNING on line 1, column 1 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of input.scss:
 The selector "a .b :is(.c > > .d)" is invalid CSS.
 It will be omitted from the generated CSS.
 This will be an error in LibSass 5.0.0.
@@ -174,7 +174,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 1:1  root stylesheet
 
 <===> not_leading/warning-libsass
-DEPRECATION WARNING on line 1, column 1 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of input.scss:
 The selector ":not(> .a)" is invalid CSS.
 It will be omitted from the generated CSS.
 This will be an error in LibSass 5.0.0.
@@ -208,7 +208,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 1:1  root stylesheet
 
 <===> useless_pseudo/warning-libsass
-DEPRECATION WARNING on line 1, column 1 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of input.scss:
 The selector ".a :is(> .b) .c" is invalid CSS.
 It will be omitted from the generated CSS.
 This will be an error in LibSass 5.0.0.

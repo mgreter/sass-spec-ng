@@ -37,7 +37,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 4:53  root stylesheet
 
 <===> deep_merge/warning-libsass
-DEPRECATION WARNING on line 4, column 53 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 4, column 53 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use list.length instead.
 
@@ -172,7 +172,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 4:27  root stylesheet
 
 <===> merge/warning-libsass
-DEPRECATION WARNING on line 4, column 27 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 4, column 27 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use list.length instead.
 
@@ -219,7 +219,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 3:77  root stylesheet
 
 <===> non_empty_lists/warning-libsass
-DEPRECATION WARNING on line 3, column 77 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 3, column 77 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use list.length instead.
 

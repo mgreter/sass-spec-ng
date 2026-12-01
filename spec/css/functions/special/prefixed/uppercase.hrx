@@ -151,7 +151,7 @@ More info: https://sass-lang.com/d/function-name
     input.scss 1:7  root stylesheet
 
 <===> expression/punctuation/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [function-name] on line 1, column 7 of input.scss:
 Vendor-prefixed expression() functions will no longer have special parsing in a
 future release of LibSass. Once that happens, this argument will no longer be
 valid syntax. To preserve current behavior:
@@ -190,7 +190,7 @@ More info: https://sass-lang.com/d/function-name
     input.scss 1:7  root stylesheet
 
 <===> expression/script_like/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [function-name] on line 1, column 7 of input.scss:
 Vendor-prefixed expression() functions will no longer have special parsing in a
 future release of LibSass. Once that happens, this argument will be parsed as
 SassScript. To preserve current behavior:
@@ -239,7 +239,7 @@ More info: https://sass-lang.com/d/function-name
     input.scss 1:7  root stylesheet
 
 <===> progid/number/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [function-name] on line 1, column 7 of input.scss:
 Vendor-prefixed progid:...() functions will no longer be supported in a future
 release of LibSass. To preserve current behavior:
 
@@ -277,7 +277,7 @@ More info: https://sass-lang.com/d/function-name
     input.scss 1:7  root stylesheet
 
 <===> progid/punctuation/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [function-name] on line 1, column 7 of input.scss:
 Vendor-prefixed progid:...() functions will no longer be supported in a future
 release of LibSass. To preserve current behavior:
 
@@ -315,7 +315,7 @@ More info: https://sass-lang.com/d/function-name
     input.scss 1:7  root stylesheet
 
 <===> progid/script_like/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [function-name] on line 1, column 7 of input.scss:
 Vendor-prefixed progid:...() functions will no longer be supported in a future
 release of LibSass. To preserve current behavior:
 
@@ -353,7 +353,7 @@ More info: https://sass-lang.com/d/function-name
     input.scss 1:7  root stylesheet
 
 <===> progid/interpolation/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [function-name] on line 1, column 7 of input.scss:
 Vendor-prefixed progid:...() functions will no longer be supported in a future
 release of LibSass. To preserve current behavior:
 

@@ -59,7 +59,7 @@ More info: https://sass-lang.com/d/if-function
     input.scss 24:11  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 24, column 11 of input.scss:
+DEPRECATION WARNING [if-function] on line 24, column 11 of input.scss:
 The Sass if() syntax is deprecated in favor of the modern CSS syntax.
 
 Suggestion: if(not sass($break-point-width == 0px): -$break-point-name)

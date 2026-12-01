@@ -73,7 +73,7 @@ Recommendation: add `$local_explicit: null` at the stylesheet root.
     input.scss 11:3  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 4, column 1 of input.scss:
+DEPRECATION WARNING [new-global] on line 4, column 1 of input.scss:
 As of LibSass 5.0.0, !global assignments won't be able to declare new variables.
 
 Since this assignment is at the root of the stylesheet, the !global flag is
@@ -85,7 +85,7 @@ unnecessary and can safely be removed.
   '
     input.scss 4:1  root stylesheet
 
-DEPRECATION WARNING on line 11, column 3 of input.scss:
+DEPRECATION WARNING [new-global] on line 11, column 3 of input.scss:
 As of LibSass 5.0.0, !global assignments won't be able to declare new variables.
 
 Recommendation: add `$local_explicit: null` at the stylesheet root.

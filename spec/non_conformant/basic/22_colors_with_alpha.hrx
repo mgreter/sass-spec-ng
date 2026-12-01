@@ -77,7 +77,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 18:8  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 16, column 8 of input.scss:
+DEPRECATION WARNING [color-functions] on line 16, column 8 of input.scss:
 color.red() is deprecated. Suggestion:
 
 color.channel($color, "red", $space: rgb)

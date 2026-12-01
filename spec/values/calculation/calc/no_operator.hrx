@@ -259,7 +259,7 @@ More info: https://sass-lang.com/d/if-function
     input.scss 1:12  root stylesheet
 
 <===> function/if/warning-libsass
-DEPRECATION WARNING on line 1, column 12 of input.scss:
+DEPRECATION WARNING [if-function] on line 1, column 12 of input.scss:
 The Sass if() syntax is deprecated in favor of the modern CSS syntax.
 
 Suggestion: if(sass(true): 1; else: $undefined)
@@ -295,7 +295,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:12  root stylesheet
 
 <===> function/min/warning-libsass
-DEPRECATION WARNING on line 1, column 12 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 12 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.min instead.
 
@@ -330,7 +330,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:12  root stylesheet
 
 <===> function/max/warning-libsass
-DEPRECATION WARNING on line 1, column 12 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 12 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.max instead.
 

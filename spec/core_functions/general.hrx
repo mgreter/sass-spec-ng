@@ -8,7 +8,7 @@ a {
 }
 
 <===> global/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 2, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.compatible instead.
 
