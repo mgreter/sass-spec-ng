@@ -29,3 +29,5 @@ If you really want to use the color value here, use '"" + $var'.
   |    ^^^^
   '
     input.scss 7:4  root stylesheet
+
+<===> warning-libsass
