@@ -113,6 +113,29 @@ OUTPUT
       );
     });
 
+    it('passes negative precision to SassC as one argument', async () => {
+      const contents = `
+<===> options.yml
+:precision: -5
+<===> input.scss
+stdout: OUTPUT
+status: 0
+<===> output.css
+OUTPUT
+`.trim();
+      const compile = jest.fn(async () => ({
+        stdout: '',
+        stderr: '',
+        status: 0,
+      }));
+      const dir = await fromContents(contents);
+      await TestCase.create(dir, 'libsass', {compile, shutdown() {}});
+      expect(compile).toHaveBeenCalledWith(
+        expect.anything(),
+        expect.arrayContaining(['--precision=-5']),
+      );
+    });
+
     it('passes supported output styles to Dart Sass', async () => {
       const contents = `
 <===> options.yml

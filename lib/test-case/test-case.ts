@@ -88,8 +88,12 @@ export default class TestCase {
       }
     }
     if (precision) {
-      cmdArgs.push('--precision');
-      cmdArgs.push(`${precision}`);
+      if (this.impl === 'libsass') {
+        cmdArgs.push(`--precision=${precision}`);
+      } else {
+        cmdArgs.push('--precision');
+        cmdArgs.push(`${precision}`);
+      }
     }
     cmdArgs.push(this.inputFile());
 
