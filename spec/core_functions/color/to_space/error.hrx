@@ -10,6 +10,19 @@ Error: $space: Unknown color space "c".
   '
   input.scss 2:7  root stylesheet
 
+<===> undefined_space/error-libsass
+Error: $space: Unknown color space "c".
+  ,
+2 | a {b: color.to-space(#abc, c)}
+  |                            ^
+  '
+  input.scss 2:28  to-space()
+  ,
+2 | a {b: color.to-space(#abc, c)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
 <===>
 ================================================================================
 <===> quoted_space/input.scss
@@ -23,6 +36,19 @@ Error: $space: Expected "hsl" to be an unquoted string.
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+
+<===> quoted_space/error-libsass
+Error: $space: Expected "hsl" to be an unquoted string.
+  ,
+2 | a {b: color.to-space(#abc, "hsl")}
+  |                            ^^^^^
+  '
+  input.scss 2:28  to-space()
+  ,
+2 | a {b: color.to-space(#abc, "hsl")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
 
 <===>
 ================================================================================
@@ -39,6 +65,14 @@ Error: Missing argument $space.
   ,--> sass:color
 1 | @function to-space($color, $space) {
   |           ======================== declaration
+  '
+  input.scss 2:7  root stylesheet
+
+<===> too_few_args/error-libsass
+Error: Missing argument $space.
+  ,
+2 | a {b: color.to-space(#abc)}
+  |       ^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
 
@@ -60,6 +94,14 @@ Error: Only 2 arguments allowed, but 3 were passed.
   '
   input.scss 2:7  root stylesheet
 
+<===> too_many_args/error-libsass
+Error: Only 2 arguments allowed, but 3 were passed.
+  ,
+2 | a {b: color.to-space(#abc, rgb, hsl)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
 <===>
 ================================================================================
 <===> type/color/input.scss
@@ -74,6 +116,19 @@ Error: $color: 1 is not a color.
   '
   input.scss 2:7  root stylesheet
 
+<===> type/color/error-libsass
+Error: $color: 1 is not a color.
+  ,
+2 | a {b: color.to-space(1, rgb)}
+  |                      ^
+  '
+  input.scss 2:22  to-space()
+  ,
+2 | a {b: color.to-space(1, rgb)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
+
 <===>
 ================================================================================
 <===> type/space/input.scss
@@ -87,3 +142,16 @@ Error: $space: #def is not a string.
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+
+<===> type/space/error-libsass
+Error: $space: #def is not a string.
+  ,
+2 | a {b: color.to-space(#abc, #def)}
+  |                            ^^^^
+  '
+  input.scss 2:28  to-space()
+  ,
+2 | a {b: color.to-space(#abc, #def)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7   root stylesheet
