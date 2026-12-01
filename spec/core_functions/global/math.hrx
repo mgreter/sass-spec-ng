@@ -19,7 +19,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> percentage/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.percentage instead.
 
@@ -64,7 +64,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> ceil/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.ceil instead.
 
@@ -99,7 +99,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> floor/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.floor instead.
 
@@ -164,7 +164,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> random/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.random instead.
 
@@ -199,7 +199,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> unit/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.unit instead.
 
@@ -234,7 +234,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> unitless/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.is-unitless instead.
 
@@ -269,7 +269,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> comparable/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.compatible instead.
 

@@ -60,7 +60,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 2:17  root stylesheet
 
 <===> one_denominator/warning-libsass
-DEPRECATION WARNING on line 2, column 17 of input.scss:
+DEPRECATION WARNING [slash-div] on line 2, column 17 of input.scss:
 Using the division operator `/` is deprecated.
 This will be removed in LibSass 5.0.0.
 
@@ -104,7 +104,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 2:17  root stylesheet
 
 <===> multiple_denominators/warning-libsass
-DEPRECATION WARNING on line 2, column 17 of input.scss:
+DEPRECATION WARNING [slash-div] on line 2, column 17 of input.scss:
 Using the division operator `/` is deprecated.
 This will be removed in LibSass 5.0.0.
 
@@ -148,7 +148,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 2:17  root stylesheet
 
 <===> numerator_and_denominator/single/warning-libsass
-DEPRECATION WARNING on line 2, column 17 of input.scss:
+DEPRECATION WARNING [slash-div] on line 2, column 17 of input.scss:
 Using the division operator `/` is deprecated.
 This will be removed in LibSass 5.0.0.
 
@@ -204,7 +204,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 2:17  root stylesheet
 
 <===> numerator_and_denominator/multiple/warning-libsass
-DEPRECATION WARNING on line 2, column 17 of input.scss:
+DEPRECATION WARNING [slash-div] on line 2, column 17 of input.scss:
 Using the division operator `/` outside of calc() is deprecated.
 This will be removed in LibSass 5.0.0.
 

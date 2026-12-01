@@ -171,7 +171,7 @@ More info: https://sass-lang.com/d/function-units
     input.scss 2:7  root stylesheet
 
 <===> units/warning-libsass
-DEPRECATION WARNING on line 2, column 25 of input.scss:
+DEPRECATION WARNING [function-units] on line 2, column 25 of input.scss:
 $n: Passing a number with unit px is deprecated.
 
 To preserve current behavior: calc($n / 1px)

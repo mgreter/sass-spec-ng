@@ -417,6 +417,20 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.scss 5:1  root stylesheet
 
+<===> error/commented_closing_comment_in_interpolation/warning-libsass
+DEPRECATION WARNING [bogus-combinators] on line 5, column 1 of input.scss:
+The selector "+ +" is invalid CSS.
+It will be omitted from the generated CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+5 | ++ {a: b}
+  | ^^
+  '
+    input.scss 5:1  root stylesheet
+
 <===>
 ================================================================================
 <===> error/sass/initial_indent/first_line/input.sass

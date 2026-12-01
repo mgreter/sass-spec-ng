@@ -385,7 +385,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 4:13  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 4, column 13 of input.scss:
+DEPRECATION WARNING [color-functions] on line 4, column 13 of input.scss:
 color.hue() is deprecated. Suggestion:
 
 color.channel($color, "hue", $space: hsl)

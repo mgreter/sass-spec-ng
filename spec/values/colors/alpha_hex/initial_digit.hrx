@@ -128,7 +128,7 @@ More info: https://sass-lang.com/d/color-opacity
     input.scss 15:22  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 7, column 19 of input.scss:
+DEPRECATION WARNING [color-functions] on line 7, column 19 of input.scss:
 color.red() is deprecated. Suggestion:
 
 color.channel($color, "red", $space: rgb)
@@ -141,7 +141,7 @@ More info: https://sass-lang.com/d/color-functions
   '
     input.scss 7:19  root stylesheet
 
-DEPRECATION WARNING on line 10, column 21 of input.scss:
+DEPRECATION WARNING [color-opacity] on line 10, column 21 of input.scss:
 color.alpha() is deprecated. Suggestion:
 
 color.channel($color, "alpha")

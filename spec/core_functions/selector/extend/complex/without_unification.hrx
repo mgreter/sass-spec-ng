@@ -86,7 +86,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> leading_combinator/selector/warning-libsass
-DEPRECATION WARNING on line 2, column 23 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 23 of input.scss:
 $selector: > .c is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -127,7 +127,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> leading_combinator/extender/warning-libsass
-DEPRECATION WARNING on line 2, column 35 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 35 of input.scss:
 $extender: + .d is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -179,7 +179,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> leading_combinator/both/warning-libsass
-DEPRECATION WARNING on line 2, column 23 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 23 of input.scss:
 $selector: ~ .c is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -222,7 +222,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> trailing_combinator/selector/warning-libsass
-DEPRECATION WARNING on line 2, column 23 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 23 of input.scss:
 $selector: .c + is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -263,7 +263,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> trailing_combinator/extender/child/warning-libsass
-DEPRECATION WARNING on line 2, column 38 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 38 of input.scss:
 $extender: .e > is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -304,7 +304,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> trailing_combinator/extender/sibling/warning-libsass
-DEPRECATION WARNING on line 2, column 38 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 38 of input.scss:
 $extender: .e ~ is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -345,7 +345,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> trailing_combinator/extender/next_sibling/warning-libsass
-DEPRECATION WARNING on line 2, column 38 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 38 of input.scss:
 $extender: .e + is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -397,7 +397,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> trailing_combinator/both/warning-libsass
-DEPRECATION WARNING on line 2, column 23 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 23 of input.scss:
 $selector: .c ~ is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -440,7 +440,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> multiple_combinators/middle/selector/warning-libsass
-DEPRECATION WARNING on line 2, column 23 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 23 of input.scss:
 $selector: .c ~ ~ .d is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -481,7 +481,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> multiple_combinators/middle/extender/warning-libsass
-DEPRECATION WARNING on line 2, column 35 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 35 of input.scss:
 $extender: .d ~ + .e is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -522,7 +522,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> multiple_combinators/leading/selector/warning-libsass
-DEPRECATION WARNING on line 2, column 23 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 23 of input.scss:
 $selector: > + .c is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -563,7 +563,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> multiple_combinators/leading/extender/warning-libsass
-DEPRECATION WARNING on line 2, column 35 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 35 of input.scss:
 $extender: + ~ .d is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -604,7 +604,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> multiple_combinators/trailing/selector/warning-libsass
-DEPRECATION WARNING on line 2, column 23 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 23 of input.scss:
 $selector: .c > ~ is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -645,7 +645,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> multiple_combinators/trailing/extender/warning-libsass
-DEPRECATION WARNING on line 2, column 35 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 35 of input.scss:
 $extender: .d + + is not valid CSS.
 This will be an error in LibSass 5.0.0.
 

@@ -27,7 +27,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> only_one/selector1/warning-libsass
-DEPRECATION WARNING on line 2, column 22 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 22 of input.scss:
 $selector1: > .c is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -68,7 +68,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> only_one/selector2/warning-libsass
-DEPRECATION WARNING on line 2, column 28 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 28 of input.scss:
 $selector2: ~ .d is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -120,7 +120,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:7  root stylesheet
 
 <===> same/warning-libsass
-DEPRECATION WARNING on line 2, column 22 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 22 of input.scss:
 $selector1: + .c is not valid CSS.
 This will be an error in LibSass 5.0.0.
 
@@ -170,6 +170,26 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.scss 2:7  root stylesheet
 
+<===> supersequence/contiguous/warning-libsass
+DEPRECATION WARNING [bogus-combinators] on line 2, column 22 of input.scss:
+$selector1: + ~ > .c is not valid CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+2 | a {b: selector.unify(+ ~ > .c, "> + ~ > > .d")}
+  |                      ^^^^^^^^
+  '
+    input.scss 2:22  selector-unify()
+  ,
+2 | a {b: selector.unify("+ ~ > .c", "> + ~ > > .d")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7   root stylesheet
+
+Additionally, one similar warning was suppressed!
+
 <===>
 ================================================================================
 <===> supersequence/non_contiguous/input.scss
@@ -200,6 +220,26 @@ More info: https://sass-lang.com/d/bogus-combinators
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
     input.scss 2:7  root stylesheet
+
+<===> supersequence/non_contiguous/warning-libsass
+DEPRECATION WARNING [bogus-combinators] on line 2, column 22 of input.scss:
+$selector1: + ~ > .c is not valid CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+2 | a {b: selector.unify(+ ~ > .c, "+ > ~ ~ > .d")}
+  |                      ^^^^^^^^
+  '
+    input.scss 2:22  selector-unify()
+  ,
+2 | a {b: selector.unify("+ ~ > .c", "+ > ~ ~ > .d")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7   root stylesheet
+
+Additionally, one similar warning was suppressed!
 
 <===>
 ================================================================================
@@ -237,7 +277,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 3:20  root stylesheet
 
 <===> different/warning-libsass
-DEPRECATION WARNING on line 3, column 35 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 3, column 35 of input.scss:
 $selector1: + ~ > .c is not valid CSS.
 This will be an error in LibSass 5.0.0.
 

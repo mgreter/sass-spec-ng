@@ -16,7 +16,7 @@ For details, see https://sass-lang.com/d/moz-document.
     input.scss 1:1  root stylesheet
 
 <===> before_arg/loud/warning-libsass
-DEPRECATION WARNING on line 1, column 1 of input.scss:
+DEPRECATION WARNING [moz-document] on line 1, column 1 of input.scss:
 @-moz-document is deprecated and support will be removed in LibSass 5.0.0.
 For details, see http://bit.ly/moz-document.
 
@@ -47,7 +47,7 @@ For details, see https://sass-lang.com/d/moz-document.
     input.scss 1:1  root stylesheet
 
 <===> before_arg/silent/warning-libsass
-DEPRECATION WARNING on line 1, column 1 of input.scss:
+DEPRECATION WARNING [moz-document] on line 1, column 1 of input.scss:
 @-moz-document is deprecated and support will be removed in LibSass 5.0.0.
 For details, see http://bit.ly/moz-document.
 
@@ -77,7 +77,7 @@ For details, see https://sass-lang.com/d/moz-document.
     input.scss 1:1  root stylesheet
 
 <===> after_arg/loud/warning-libsass
-DEPRECATION WARNING on line 1, column 1 of input.scss:
+DEPRECATION WARNING [moz-document] on line 1, column 1 of input.scss:
 @-moz-document is deprecated and support will be removed in LibSass 5.0.0.
 For details, see http://bit.ly/moz-document.
 
@@ -108,7 +108,7 @@ For details, see https://sass-lang.com/d/moz-document.
     input.scss 1:1  root stylesheet
 
 <===> after_arg/silent/warning-libsass
-DEPRECATION WARNING on line 1, column 1 of input.scss:
+DEPRECATION WARNING [moz-document] on line 1, column 1 of input.scss:
 @-moz-document is deprecated and support will be removed in LibSass 5.0.0.
 For details, see http://bit.ly/moz-document.
 

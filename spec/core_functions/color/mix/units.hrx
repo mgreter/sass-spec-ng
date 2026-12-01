@@ -21,7 +21,7 @@ More info: https://sass-lang.com/d/function-units
     input.scss 2:7  root stylesheet
 
 <===> weight/unitless/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [function-units] on line 2, column 7 of input.scss:
 $weight: Passing a number without unit % (50) is deprecated.
 
 To preserve current behavior: $weight * 1%
@@ -59,7 +59,7 @@ More info: https://sass-lang.com/d/function-units
     input.scss 2:7  root stylesheet
 
 <===> weight/unknown/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [function-units] on line 2, column 7 of input.scss:
 $weight: Passing a number without unit % (50px) is deprecated.
 
 To preserve current behavior: calc($weight / 1px * 1%)

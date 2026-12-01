@@ -19,7 +19,7 @@ More info: https://sass-lang.com/d/adjacent-compounds
   '
 
 <===> stylesheet/warning-libsass
-DEPRECATION WARNING on line 1, column 1 of input.scss:
+DEPRECATION WARNING [adjacent-compounds] on line 1, column 1 of input.scss:
 Adjacent compound selectors must be separated by whitespace. This will be an
 error in LibSass 5.0.0. Suggestion:
 
@@ -61,7 +61,7 @@ More info: https://sass-lang.com/d/adjacent-compounds
     input.scss 4:6  root stylesheet
 
 <===> function/warning-libsass
-DEPRECATION WARNING on line 4, column 21 of input.scss:
+DEPRECATION WARNING [adjacent-compounds] on line 4, column 21 of input.scss:
 Adjacent compound selectors must be separated by whitespace. This will be an
 error in LibSass 5.0.0. Suggestion:
 

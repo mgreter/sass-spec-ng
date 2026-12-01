@@ -91,7 +91,7 @@ Recommendation: call(get-function("a"))
     input.scss 3:7  root stylesheet
 
 <===> string/local/warning-libsass
-DEPRECATION WARNING on line 3, column 17 of input.scss:
+DEPRECATION WARNING [call-string] on line 3, column 17 of input.scss:
 Passing a string to call() is deprecated and will be illegal in LibSass 5.0.0.
 
 Recommendation: call(get-function("a"))
@@ -130,7 +130,7 @@ Recommendation: call(get-function("rgb"))
     input.scss 2:7  root stylesheet
 
 <===> string/built_in/warning-libsass
-DEPRECATION WARNING on line 2, column 17 of input.scss:
+DEPRECATION WARNING [call-string] on line 2, column 17 of input.scss:
 Passing a string to call() is deprecated and will be illegal in LibSass 5.0.0.
 
 Recommendation: call(get-function("rgb"))
@@ -170,7 +170,7 @@ Recommendation: call(get-function(\$))
     input.scss 3:7  root stylesheet
 
 <===> string/escape/unquoted/normalized/warning-libsass
-DEPRECATION WARNING on line 3, column 17 of input.scss:
+DEPRECATION WARNING [call-string] on line 3, column 17 of input.scss:
 Passing a string to call() is deprecated and will be illegal in LibSass 5.0.0.
 
 Recommendation: call(get-function(\$))
@@ -211,7 +211,7 @@ Recommendation: call(get-function(\24))
     input.scss 4:7  root stylesheet
 
 <===> string/escape/unquoted/non_normalized/warning-libsass
-DEPRECATION WARNING on line 4, column 32 of input.scss:
+DEPRECATION WARNING [call-string] on line 4, column 32 of input.scss:
 Passing a string to call() is deprecated and will be illegal in LibSass 5.0.0.
 
 Recommendation: call(get-function(\24))
@@ -252,7 +252,7 @@ Recommendation: call(get-function(c\5f d))
     input.scss 4:7  root stylesheet
 
 <===> string/escape/unquoted/dash_insensitive/warning-libsass
-DEPRECATION WARNING on line 4, column 32 of input.scss:
+DEPRECATION WARNING [call-string] on line 4, column 32 of input.scss:
 Passing a string to call() is deprecated and will be illegal in LibSass 5.0.0.
 
 Recommendation: call(get-function(c\5f d))
@@ -293,7 +293,7 @@ Recommendation: call(get-function($))
     input.scss 4:7  root stylesheet
 
 <===> string/escape/unquoted/semantic/warning-libsass
-DEPRECATION WARNING on line 4, column 32 of input.scss:
+DEPRECATION WARNING [call-string] on line 4, column 32 of input.scss:
 Passing a string to call() is deprecated and will be illegal in LibSass 5.0.0.
 
 Recommendation: call(get-function($))
@@ -333,7 +333,7 @@ Recommendation: call(get-function("\\$"))
     input.scss 3:7  root stylesheet
 
 <===> string/escape/quoted/normalized/warning-libsass
-DEPRECATION WARNING on line 3, column 17 of input.scss:
+DEPRECATION WARNING [call-string] on line 3, column 17 of input.scss:
 Passing a string to call() is deprecated and will be illegal in LibSass 5.0.0.
 
 Recommendation: call(get-function("\\$"))
@@ -373,7 +373,7 @@ Recommendation: call(get-function("\\24"))
     input.scss 3:7  root stylesheet
 
 <===> string/escape/quoted/non_normalized/warning-libsass
-DEPRECATION WARNING on line 3, column 17 of input.scss:
+DEPRECATION WARNING [call-string] on line 3, column 17 of input.scss:
 Passing a string to call() is deprecated and will be illegal in LibSass 5.0.0.
 
 Recommendation: call(get-function("\\24"))
@@ -413,7 +413,7 @@ Recommendation: call(get-function("a\\5f b"))
     input.scss 3:7  root stylesheet
 
 <===> string/escape/quoted/dash_insensitive/warning-libsass
-DEPRECATION WARNING on line 3, column 17 of input.scss:
+DEPRECATION WARNING [call-string] on line 3, column 17 of input.scss:
 Passing a string to call() is deprecated and will be illegal in LibSass 5.0.0.
 
 Recommendation: call(get-function("a\\5f b"))
@@ -453,7 +453,7 @@ Recommendation: call(get-function("$"))
     input.scss 3:7  root stylesheet
 
 <===> string/escape/quoted/semantic/warning-libsass
-DEPRECATION WARNING on line 3, column 17 of input.scss:
+DEPRECATION WARNING [call-string] on line 3, column 17 of input.scss:
 Passing a string to call() is deprecated and will be illegal in LibSass 5.0.0.
 
 Recommendation: call(get-function("$"))

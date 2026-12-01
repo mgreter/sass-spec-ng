@@ -54,7 +54,7 @@ See https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> preserves_units/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 In future versions of Sass, round() will be interpreted as a CSS round()
 calculation. This requires an explicit modulus when rounding numbers with units.
 If you want to use the Sass function, call math.round() instead.
@@ -99,7 +99,7 @@ See https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> preserves_single_unit/warning-libsass
-DEPRECATION WARNING on line 1, column 13 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 13 of input.scss:
 In future versions of Sass, round() will be interpreted as the CSS round()
 calculation. This doesn't allow unitless numbers to be mixed with numbers with
 units. If you want to use the Sass function, call math.round() instead.
@@ -149,7 +149,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> sass_script/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.round instead.
 
@@ -187,7 +187,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 2:6  root stylesheet
 
 <===> math/slash_as_division/warning-libsass
-DEPRECATION WARNING on line 2, column 6 of input.scss:
+DEPRECATION WARNING [slash-div] on line 2, column 6 of input.scss:
 Using the division operator `/` outside of calc() is deprecated.
 This will be removed in LibSass 5.0.0.
 
@@ -227,7 +227,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 3:6  root stylesheet
 
 <===> calc_unsafe_in_binary_operator/warning-libsass
-DEPRECATION WARNING on line 3, column 6 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 3, column 6 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use math.round instead.
 

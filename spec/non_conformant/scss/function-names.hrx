@@ -25,7 +25,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 2:10  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 2, column 10 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 2, column 10 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use string.unquote instead.
 

@@ -81,6 +81,16 @@ WARNING: This selector doesn't have any properties and won't be rendered.
   '
     input.sass 4:3  root stylesheet
 
+<===> include/plus/space_before_name/sass/warning-libsass
+WARNING on line 4, column 3 of input.sass:
+This selector doesn't have any properties and won't be rendered.
+
+  ,
+4 |   + a
+  |   ^^^
+  '
+    input.sass 4:3  root stylesheet
+
 <===>
 ================================================================================
 <===> include/plus/newline_before_name/sass/input.sass
@@ -101,6 +111,16 @@ WARNING: This selector doesn't have any properties and won't be rendered.
   '
     input.sass 5:5  root stylesheet
 
+<===> include/plus/newline_before_name/sass/warning-libsass
+WARNING on line 5, column 5 of input.sass:
+This selector doesn't have any properties and won't be rendered.
+
+  ,
+5 |     a
+  |     ^
+  '
+    input.sass 5:5  root stylesheet
+
 <===>
 ================================================================================
 <===> include/plus/before_name/sass/input.sass
@@ -113,6 +133,16 @@ b
 
 <===> include/plus/before_name/sass/warning
 WARNING: This selector doesn't have any properties and won't be rendered.
+
+  ,
+4 |     a
+  |     ^
+  '
+    input.sass 4:5  root stylesheet
+
+<===> include/plus/before_name/sass/warning-libsass
+WARNING on line 4, column 5 of input.sass:
+This selector doesn't have any properties and won't be rendered.
 
   ,
 4 |     a

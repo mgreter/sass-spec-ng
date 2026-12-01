@@ -19,7 +19,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> append/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use list.append instead.
 
@@ -54,7 +54,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> index/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use list.index instead.
 
@@ -89,7 +89,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> is-bracketed/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use list.is-bracketed instead.
 
@@ -124,7 +124,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> join/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use list.join instead.
 
@@ -159,7 +159,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> length/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use list.length instead.
 
@@ -194,7 +194,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> nth/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use list.nth instead.
 
@@ -229,7 +229,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> list-separator/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use list.separator instead.
 
@@ -264,7 +264,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> set-nth/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use list.set-nth instead.
 
@@ -299,7 +299,7 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 1:7  root stylesheet
 
 <===> zip/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use list.zip instead.
 

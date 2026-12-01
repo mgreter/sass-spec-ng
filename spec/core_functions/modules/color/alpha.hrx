@@ -21,7 +21,7 @@ More info: https://sass-lang.com/d/color-opacity
     input.scss 2:7  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-opacity] on line 2, column 7 of input.scss:
 color.alpha() is deprecated. Suggestion:
 
 color.channel($color, "alpha")

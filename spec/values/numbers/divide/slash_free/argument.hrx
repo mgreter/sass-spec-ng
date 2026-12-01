@@ -22,7 +22,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 3:9  root stylesheet
 
 <===> function/user_defined/warning-libsass
-DEPRECATION WARNING on line 3, column 9 of input.scss:
+DEPRECATION WARNING [slash-div] on line 3, column 9 of input.scss:
 Using the division operator `/` is deprecated.
 This will be removed in LibSass 5.0.0.
 
@@ -78,7 +78,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 2:22  root stylesheet
 
 <===> function/built_in/warning-libsass
-DEPRECATION WARNING on line 2, column 17 of input.scss:
+DEPRECATION WARNING [slash-div] on line 2, column 17 of input.scss:
 Using the division operator `/` is deprecated.
 This will be removed in LibSass 5.0.0.
 
@@ -136,7 +136,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 2:38  root stylesheet
 
 <===> function/named/warning-libsass
-DEPRECATION WARNING on line 2, column 25 of input.scss:
+DEPRECATION WARNING [slash-div] on line 2, column 25 of input.scss:
 Using the division operator `/` is deprecated.
 This will be removed in LibSass 5.0.0.
 
@@ -194,7 +194,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 2:22  root stylesheet
 
 <===> function/rest/single/warning-libsass
-DEPRECATION WARNING on line 2, column 17 of input.scss:
+DEPRECATION WARNING [slash-div] on line 2, column 17 of input.scss:
 Using the division operator `/` is deprecated.
 This will be removed in LibSass 5.0.0.
 
@@ -252,7 +252,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 2:17  root stylesheet
 
 <===> function/rest/list/warning-libsass
-DEPRECATION WARNING on line 2, column 17 of input.scss:
+DEPRECATION WARNING [slash-div] on line 2, column 17 of input.scss:
 Using the division operator `/` is deprecated.
 This will be removed in LibSass 5.0.0.
 
@@ -310,7 +310,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 2:41  root stylesheet
 
 <===> function/rest/map/warning-libsass
-DEPRECATION WARNING on line 2, column 27 of input.scss:
+DEPRECATION WARNING [slash-div] on line 2, column 27 of input.scss:
 Using the division operator `/` outside of calc() is deprecated.
 This will be removed in LibSass 5.0.0.
 
@@ -368,7 +368,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 2:35  root stylesheet
 
 <===> function/rest/kwargs/warning-libsass
-DEPRECATION WARNING on line 2, column 17 of input.scss:
+DEPRECATION WARNING [slash-div] on line 2, column 17 of input.scss:
 Using the division operator `/` is deprecated.
 This will be removed in LibSass 5.0.0.
 
@@ -425,7 +425,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 1:16  root stylesheet
 
 <===> macro/positional/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [if-function] on line 1, column 7 of input.scss:
 The Sass if() syntax is deprecated in favor of the modern CSS syntax.
 
 Suggestion: if(sass(true): 1 / 2)
@@ -438,7 +438,7 @@ More info: https://sass-lang.com/d/if-function
   '
     input.scss 1:7  root stylesheet
 
-DEPRECATION WARNING on line 1, column 16 of input.scss:
+DEPRECATION WARNING [slash-div] on line 1, column 16 of input.scss:
 Using the division operator `/` is deprecated.
 This will be removed in LibSass 5.0.0.
 
@@ -491,7 +491,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 1:26  root stylesheet
 
 <===> macro/named/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [if-function] on line 1, column 7 of input.scss:
 The Sass if() syntax is deprecated in favor of the modern CSS syntax.
 
 More info: https://sass-lang.com/d/if-function
@@ -502,7 +502,7 @@ More info: https://sass-lang.com/d/if-function
   '
     input.scss 1:7  root stylesheet
 
-DEPRECATION WARNING on line 1, column 26 of input.scss:
+DEPRECATION WARNING [slash-div] on line 1, column 26 of input.scss:
 Using the division operator `/` is deprecated.
 This will be removed in LibSass 5.0.0.
 
@@ -555,7 +555,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 1:16  root stylesheet
 
 <===> macro/rest/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [if-function] on line 1, column 7 of input.scss:
 The Sass if() syntax is deprecated in favor of the modern CSS syntax.
 
 More info: https://sass-lang.com/d/if-function
@@ -566,7 +566,7 @@ More info: https://sass-lang.com/d/if-function
   '
     input.scss 1:7  root stylesheet
 
-DEPRECATION WARNING on line 1, column 16 of input.scss:
+DEPRECATION WARNING [slash-div] on line 1, column 16 of input.scss:
 Using the division operator `/` is deprecated.
 This will be removed in LibSass 5.0.0.
 
@@ -611,7 +611,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 3:12  root stylesheet
 
 <===> mixin/user_defined/warning-libsass
-DEPRECATION WARNING on line 3, column 12 of input.scss:
+DEPRECATION WARNING [slash-div] on line 3, column 12 of input.scss:
 Using the division operator `/` is deprecated.
 This will be removed in LibSass 5.0.0.
 
@@ -657,7 +657,7 @@ More info and automated migrator: https://sass-lang.com/d/slash-div
     input.scss 3:1   root stylesheet
 
 <===> mixin/default/warning-libsass
-DEPRECATION WARNING on line 1, column 14 of input.scss:
+DEPRECATION WARNING [slash-div] on line 1, column 14 of input.scss:
 Using the division operator `/` is deprecated.
 This will be removed in LibSass 5.0.0.
 

@@ -17,6 +17,21 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.scss 1:1  root stylesheet
 
+<===> single/child/warning-libsass
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of input.scss:
+The selector "a >" is only valid for nesting
+It shouldn't have children other than style rules.
+It will be omitted from the generated CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | a > {b: c}
+  | ^^^
+  '
+    input.scss 1:1  root stylesheet
+
 <===>
 ================================================================================
 <===> single/next_sibling/input.scss
@@ -35,6 +50,21 @@ More info: https://sass-lang.com/d/bogus-combinators
 1 | a + {b: c}
   | ^^^ invalid selector
   |      ==== this is not a style rule
+  '
+    input.scss 1:1  root stylesheet
+
+<===> single/next_sibling/warning-libsass
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of input.scss:
+The selector "a +" is only valid for nesting
+It shouldn't have children other than style rules.
+It will be omitted from the generated CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | a + {b: c}
+  | ^^^
   '
     input.scss 1:1  root stylesheet
 
@@ -59,6 +89,21 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.scss 1:1  root stylesheet
 
+<===> single/sibling/warning-libsass
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of input.scss:
+The selector "a ~" is only valid for nesting
+It shouldn't have children other than style rules.
+It will be omitted from the generated CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | a ~ {b: c}
+  | ^^^
+  '
+    input.scss 1:1  root stylesheet
+
 <===>
 ================================================================================
 <===> multiple/whitespace/input.scss
@@ -78,6 +123,20 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.scss 1:1  root stylesheet
 
+<===> multiple/whitespace/warning-libsass
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of input.scss:
+The selector "a + ~" is invalid CSS.
+It will be omitted from the generated CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | a + ~ {b: c}
+  | ^^^^^
+  '
+    input.scss 1:1  root stylesheet
+
 <===>
 ================================================================================
 <===> multiple/no_whitespace/input.scss
@@ -88,6 +147,19 @@ a > > {b: c}
 <===> multiple/no_whitespace/warning
 DEPRECATION WARNING [bogus-combinators]: The selector "a > >" is invalid CSS. It will be omitted from the generated CSS.
 This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | a > > {b: c}
+  | ^^^^^
+  '
+    input.scss 1:1  root stylesheet
+<===> multiple/no_whitespace/warning-libsass
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of input.scss:
+The selector "a > >" is invalid CSS.
+It will be omitted from the generated CSS.
+This will be an error in LibSass 5.0.0.
 
 More info: https://sass-lang.com/d/bogus-combinators
 

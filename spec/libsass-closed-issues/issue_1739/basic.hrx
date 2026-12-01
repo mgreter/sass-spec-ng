@@ -92,7 +92,7 @@ More info and automated migrator: https://sass-lang.com/d/strict-unary
     input.scss 11:8  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 11, column 11 of input.scss:
+DEPRECATION WARNING [strict-unary] on line 11, column 11 of input.scss:
 This operation is parsed as:
 
     2 + 3

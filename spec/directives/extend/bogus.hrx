@@ -21,7 +21,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:1  root stylesheet
 
 <===> leading/warning-libsass
-DEPRECATION WARNING on line 2, column 1 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 1 of input.scss:
 The selector "> d" is invalid CSS.
 Therefore, it shouldn't be an extender.
 This will be an error in LibSass 5.0.0.
@@ -59,7 +59,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:1  root stylesheet
 
 <===> trailing/warning-libsass
-DEPRECATION WARNING on line 2, column 1 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 1 of input.scss:
 The selector "d +" is invalid CSS.
 Therefore, it shouldn't be an extender.
 This will be an error in LibSass 5.0.0.
@@ -97,7 +97,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:1  root stylesheet
 
 <===> multi/leading/warning-libsass
-DEPRECATION WARNING on line 2, column 1 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 1 of input.scss:
 The selector "+ ~ d" is invalid CSS.
 Therefore, it can't be an extender.
 This will be an error in LibSass 5.0.0.
@@ -135,7 +135,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:1  root stylesheet
 
 <===> multi/trailing/warning-libsass
-DEPRECATION WARNING on line 2, column 1 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 1 of input.scss:
 The selector "d > +" is invalid CSS.
 Therefore, it can't be an extender.
 This will be an error in LibSass 5.0.0.
@@ -173,7 +173,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:1  root stylesheet
 
 <===> multi/middle/warning-libsass
-DEPRECATION WARNING on line 2, column 1 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 1 of input.scss:
 The selector "d ~ > c" is invalid CSS.
 Therefore, it can't be an extender.
 This will be an error in LibSass 5.0.0.
@@ -211,7 +211,7 @@ More info: https://sass-lang.com/d/bogus-combinators
     input.scss 2:1  root stylesheet
 
 <===> only/warning-libsass
-DEPRECATION WARNING on line 2, column 1 of input.scss:
+DEPRECATION WARNING [bogus-combinators] on line 2, column 1 of input.scss:
 The selector "+" is invalid CSS.
 Therefore, it shouldn't be an extender.
 This will be an error in LibSass 5.0.0.

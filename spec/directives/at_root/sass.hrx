@@ -25,3 +25,13 @@ WARNING: This selector doesn't have any properties and won't be rendered.
   |          ^
   '
     input.sass 1:10  root stylesheet
+
+<===> empty/selector/warning-libsass
+WARNING on line 1, column 10 of input.sass:
+This selector doesn't have any properties and won't be rendered.
+
+  ,
+1 | @at-root a
+  |          ^
+  '
+    input.sass 1:10  root stylesheet

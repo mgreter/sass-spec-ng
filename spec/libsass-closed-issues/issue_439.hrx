@@ -28,3 +28,21 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.scss 7:5   odd()
     input.scss 12:3  root stylesheet
+<===> warning-libsass
+DEPRECATION WARNING [bogus-combinators] on line 7, column 5 of input.scss:
+The selector "ul > + li + li:first-child + li + li" is invalid CSS.
+Therefore, it can't be an extender.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+7 |     & + li + li { @extend %#{$placeholder}; }
+  |     ^^^^^^^^^^^
+  '
+    input.scss 7:5   odd()
+   ,
+12 |   @include odd( li, 5 ) { background: #ccc;  }
+   |   ^^^^^^^^^^^^^^^^^^^^^
+   '
+    input.scss 12:3  root stylesheet

@@ -111,7 +111,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 1:7  root stylesheet
 
 <===> two_args/max/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use color.adjust instead.
 
@@ -123,7 +123,7 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 1, column 7 of input.scss:
 saturate() is deprecated. Suggestions:
 
 color.scale($color, $saturation: 100%)
@@ -173,7 +173,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 1:7  root stylesheet
 
 <===> two_args/max_remaining/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use color.adjust instead.
 
@@ -185,7 +185,7 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 1, column 7 of input.scss:
 saturate() is deprecated. Suggestions:
 
 color.scale($color, $saturation: 100%)
@@ -234,7 +234,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 1:7  root stylesheet
 
 <===> two_args/min/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use color.adjust instead.
 
@@ -246,7 +246,7 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 1, column 7 of input.scss:
 saturate() is deprecated. Suggestion:
 
 color.adjust($color, $saturation: 0%)
@@ -295,7 +295,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 1:7  root stylesheet
 
 <===> two_args/middle/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use color.adjust instead.
 
@@ -307,7 +307,7 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 1, column 7 of input.scss:
 saturate() is deprecated. Suggestions:
 
 color.scale($color, $saturation: 26.5588235294%)
@@ -357,7 +357,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 1:7  root stylesheet
 
 <===> two_args/alpha/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use color.adjust instead.
 
@@ -369,7 +369,7 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 1, column 7 of input.scss:
 saturate() is deprecated. Suggestions:
 
 color.scale($color, $saturation: 100%)
@@ -419,7 +419,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 1:7  root stylesheet
 
 <===> two_args/named/warning-libsass
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use color.adjust instead.
 
@@ -431,7 +431,7 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 1:7  root stylesheet
 
-DEPRECATION WARNING on line 1, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 1, column 7 of input.scss:
 saturate() is deprecated. Suggestions:
 
 color.scale($color, $saturation: 26.5588235294%)

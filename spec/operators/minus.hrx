@@ -48,7 +48,7 @@ More info and automated migrator: https://sass-lang.com/d/strict-unary
     input.scss 1:7  root stylesheet
 
 <===> syntax/whitespace/left/space/warning-libsass
-DEPRECATION WARNING on line 1, column 9 of input.scss:
+DEPRECATION WARNING [strict-unary] on line 1, column 9 of input.scss:
 This operation is parsed as:
 
     c - (d)
@@ -106,7 +106,7 @@ More info and automated migrator: https://sass-lang.com/d/strict-unary
     input.scss 1:7  root stylesheet
 
 <===> syntax/whitespace/left/tab/warning-libsass
-DEPRECATION WARNING on line 1, column 9 of input.scss:
+DEPRECATION WARNING [strict-unary] on line 1, column 9 of input.scss:
 This operation is parsed as:
 
     c - (d)
@@ -167,7 +167,7 @@ More info and automated migrator: https://sass-lang.com/d/strict-unary
     input.scss 1:7  root stylesheet
 
 <===> syntax/whitespace/left/newline/warning-libsass
-DEPRECATION WARNING on line 2, column 1 of input.scss:
+DEPRECATION WARNING [strict-unary] on line 2, column 1 of input.scss:
 This operation is parsed as:
 
     c - (d)

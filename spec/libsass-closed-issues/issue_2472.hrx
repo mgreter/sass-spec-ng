@@ -235,7 +235,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 21:14  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 14, column 7 of input.scss:
+DEPRECATION WARNING [global-builtin] on line 14, column 7 of input.scss:
 Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
 Use list.join instead.
 
@@ -247,7 +247,7 @@ More info and automated migrator: https://sass-lang.com/d/import
    '
     input.scss 14:7  root stylesheet
 
-DEPRECATION WARNING on line 17, column 11 of input.scss:
+DEPRECATION WARNING [color-functions] on line 17, column 11 of input.scss:
 darken() is deprecated. Suggestions:
 
 color.scale($color, $lightness: -39.84375%)
@@ -261,7 +261,7 @@ More info: https://sass-lang.com/d/color-functions
    '
     input.scss 17:11  root stylesheet
 
-DEPRECATION WARNING on line 19, column 14 of input.scss:
+DEPRECATION WARNING [call-string] on line 19, column 14 of input.scss:
 Passing a string to call() is deprecated and will be illegal in LibSass 5.0.0.
 
 Recommendation: call(get-function("darken"))

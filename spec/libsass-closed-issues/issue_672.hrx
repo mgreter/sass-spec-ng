@@ -42,7 +42,7 @@ More info: https://sass-lang.com/d/if-function
     input.scss 4:13  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 4, column 13 of input.scss:
+DEPRECATION WARNING [if-function] on line 4, column 13 of input.scss:
 The Sass if() syntax is deprecated in favor of the modern CSS syntax.
 
 Suggestion: if(sass($map): "Yep"; else: "Nope")

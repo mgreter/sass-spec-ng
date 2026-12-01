@@ -21,7 +21,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> max/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.blackness() is deprecated. Suggestion:
 
 color.channel($color, "blackness", $space: hwb)
@@ -59,7 +59,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> min/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.blackness() is deprecated. Suggestion:
 
 color.channel($color, "blackness", $space: hwb)
@@ -97,7 +97,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> middle/zero_whiteness/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.blackness() is deprecated. Suggestion:
 
 color.channel($color, "blackness", $space: hwb)
@@ -135,7 +135,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> middle/half_whiteness/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.blackness() is deprecated. Suggestion:
 
 color.channel($color, "blackness", $space: hwb)
@@ -173,7 +173,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> middle/high_whiteness/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.blackness() is deprecated. Suggestion:
 
 color.channel($color, "blackness", $space: hwb)
@@ -211,7 +211,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> fraction/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.blackness() is deprecated. Suggestion:
 
 color.channel($color, "blackness", $space: hwb)
@@ -249,7 +249,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> named/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.blackness() is deprecated. Suggestion:
 
 color.channel($color, "blackness", $space: hwb)

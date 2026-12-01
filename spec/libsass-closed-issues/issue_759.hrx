@@ -187,7 +187,7 @@ unnecessary and can safely be removed.
     input.scss 5:1  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 3, column 19 of input.scss:
+DEPRECATION WARNING [duplicate-var-flags] on line 3, column 19 of input.scss:
 !default should only be written once for each variable.
 This will be an error in LibSass 5.0.0.
 
@@ -197,7 +197,7 @@ This will be an error in LibSass 5.0.0.
   '
     input.scss 3:19  root stylesheet
 
-DEPRECATION WARNING on line 1, column 1 of input.scss:
+DEPRECATION WARNING [new-global] on line 1, column 1 of input.scss:
 As of LibSass 5.0.0, !global assignments won't be able to declare new variables.
 
 Since this assignment is at the root of the stylesheet, the !global flag is

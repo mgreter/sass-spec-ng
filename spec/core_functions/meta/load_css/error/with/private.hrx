@@ -27,7 +27,7 @@ This will be an error in Dart Sass 2.0.0.
     input.scss 2:1  root stylesheet
 
 <===> matching/dash/warning-libsass
-DEPRECATION WARNING on line 2, column 1 of input.scss:
+DEPRECATION WARNING [with-private] on line 2, column 1 of input.scss:
 Configuring private variables (such as $-a) is deprecated.
 This will be an error in LibSass 5.0.0.
 
@@ -63,7 +63,7 @@ This will be an error in Dart Sass 2.0.0.
     input.scss 2:1  root stylesheet
 
 <===> matching/underscore/warning-libsass
-DEPRECATION WARNING on line 2, column 1 of input.scss:
+DEPRECATION WARNING [with-private] on line 2, column 1 of input.scss:
 Configuring private variables (such as $_a) is deprecated.
 This will be an error in LibSass 5.0.0.
 
@@ -99,7 +99,7 @@ This will be an error in Dart Sass 2.0.0.
     input.scss 2:1  root stylesheet
 
 <===> different/warning-libsass
-DEPRECATION WARNING on line 2, column 1 of input.scss:
+DEPRECATION WARNING [with-private] on line 2, column 1 of input.scss:
 Configuring private variables (such as $-a) is deprecated.
 This will be an error in LibSass 5.0.0.
 

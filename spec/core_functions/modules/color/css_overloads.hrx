@@ -25,7 +25,7 @@ Recommendation: grayscale(1)
     input.scss 2:7  root stylesheet
 
 <===> grayscale/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-module-compat] on line 2, column 7 of input.scss:
 Passing a number (1) to color.grayscale() is deprecated.
 
 Recommendation: grayscale(1)
@@ -59,7 +59,7 @@ Recommendation: invert(1)
     input.scss 2:7  root stylesheet
 
 <===> invert/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-module-compat] on line 2, column 7 of input.scss:
 Passing a number (1) to color.invert() is deprecated.
 
 Recommendation: invert(1)
@@ -93,7 +93,7 @@ Recommendation: alpha(c=d)
     input.scss 2:7  root stylesheet
 
 <===> alpha/one_arg/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-module-compat] on line 2, column 7 of input.scss:
 Using color.alpha() for a Microsoft filter is deprecated.
 
 Recommendation: alpha(c=d)
@@ -127,7 +127,7 @@ Recommendation: alpha(c=d, e=f, g=h)
     input.scss 2:7  root stylesheet
 
 <===> alpha/multi_arg/warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-module-compat] on line 2, column 7 of input.scss:
 Using color.alpha() for a Microsoft filter is deprecated.
 
 Recommendation: alpha(c=d, e=f, g=h)
@@ -161,7 +161,7 @@ Recommendation: opacity(1)
     input.scss 2:7  root stylesheet
 
 <===> opacity/warning-libsass
-DEPRECATION WARNING on line 2, column 21 of input.scss:
+DEPRECATION WARNING [color-module-compat] on line 2, column 21 of input.scss:
 Passing a number (1) to color.opacity() is deprecated.
 
 Recommendation: opacity(1)

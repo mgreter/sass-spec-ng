@@ -21,7 +21,7 @@ More info: https://sass-lang.com/d/color-functions
     input.scss 2:7  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 2, column 7 of input.scss:
+DEPRECATION WARNING [color-functions] on line 2, column 7 of input.scss:
 color.blue() is deprecated. Suggestion:
 
 color.channel($color, "blue", $space: rgb)

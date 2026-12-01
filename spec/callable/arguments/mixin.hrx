@@ -183,6 +183,17 @@ This will be an error in Dart Sass 2.0.0.
   '
     input.scss 3:23  root stylesheet
 
+<===> error/splat/before_positional/warning-libsass
+DEPRECATION WARNING [misplaced-rest] on line 3, column 23 of input.scss:
+Positional arguments must come before rest arguments.
+This will be an error in LibSass 5.0.0.
+
+  ,
+3 | @include a([1, 2]..., 3);
+  |                       ^
+  '
+    input.scss 3:23  root stylesheet
+
 <===>
 ================================================================================
 <===> error/splat/before_named/input.scss
@@ -200,5 +211,15 @@ This will be an error in Dart Sass 2.0.0.
 3 | @include a([1, 2]..., $c: 3);
   |                       ^^^^^ named argument
   |            ====== rest argument
+  '
+    input.scss 3:23  root stylesheet
+<===> error/splat/before_named/warning-libsass
+DEPRECATION WARNING [misplaced-rest] on line 3, column 23 of input.scss:
+Named arguments must come before rest arguments.
+This will be an error in LibSass 5.0.0.
+
+  ,
+3 | @include a([1, 2]..., $c: 3);
+  |                       ^^^^^
   '
     input.scss 3:23  root stylesheet

@@ -54,6 +54,17 @@ This will be an error in Dart Sass 2.0.0.
   '
     input.scss 2:3  root stylesheet
 
+<===> between_double_default/scss/warning-libsass
+DEPRECATION WARNING [duplicate-var-flags] on line 2, column 3 of input.scss:
+!default should only be written once for each variable.
+This will be an error in LibSass 5.0.0.
+
+  ,
+2 |   !default;
+  |   ^^^^^^^^
+  '
+    input.scss 2:3  root stylesheet
+
 <===>
 ================================================================================
 <===> before_global/scss/input.scss
@@ -72,6 +83,20 @@ unnecessary and can safely be removed.
 1 | / $a: b
 2 | |   !global;
   | '---------^
+  '
+    input.scss 1:1  root stylesheet
+
+<===> before_global/scss/warning-libsass
+DEPRECATION WARNING [new-global] on line 1, column 1 of input.scss:
+As of LibSass 5.0.0, !global assignments won't be able to declare new variables.
+
+Since this assignment is at the root of the stylesheet, the !global flag is
+unnecessary and can safely be removed.
+
+  ,
+1 | / $a: b
+2 | |   !global;
+  | \---------^
   '
     input.scss 1:1  root stylesheet
 

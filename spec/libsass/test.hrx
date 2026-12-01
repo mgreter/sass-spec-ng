@@ -191,7 +191,7 @@ More info: https://sass-lang.com/d/function-units
     input.scss 49:9  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 55, column 9 of input.scss:
+DEPRECATION WARNING [if-function] on line 55, column 9 of input.scss:
 The Sass if() syntax is deprecated in favor of the modern CSS syntax.
 
 Suggestion: if(sass(red): yellow; else:  taken)
@@ -204,7 +204,7 @@ More info: https://sass-lang.com/d/if-function
    '
     input.scss 55:9  root stylesheet
 
-DEPRECATION WARNING on line 49, column 25 of input.scss:
+DEPRECATION WARNING [function-units] on line 49, column 25 of input.scss:
 $n: Passing a number with unit px is deprecated.
 
 To preserve current behavior: calc($n / 1px)

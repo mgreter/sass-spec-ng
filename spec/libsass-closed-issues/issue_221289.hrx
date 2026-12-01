@@ -22,7 +22,7 @@ More info: https://sass-lang.com/d/if-function
     input.scss 2:8  root stylesheet
 
 <===> warning-libsass
-DEPRECATION WARNING on line 2, column 8 of input.scss:
+DEPRECATION WARNING [if-function] on line 2, column 8 of input.scss:
 The Sass if() syntax is deprecated in favor of the modern CSS syntax.
 
 Suggestion: if(sass(0): 0 < 0; else: 0)
