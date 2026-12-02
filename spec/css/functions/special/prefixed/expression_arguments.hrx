@@ -1,0 +1,430 @@
+<===> function/input.scss
+a {b: -pfx-expression(var(--x))}
+
+<===> function/output.css
+a {
+  b: -pfx-expression(var(--x));
+}
+
+<===>
+================================================================================
+<===> keyword_argument/input.scss
+a {b: -pfx-expression(foo($x: 1))}
+
+<===> keyword_argument/output.css
+a {
+  b: -pfx-expression(foo($x: 1));
+}
+
+<===> keyword_argument/warning
+DEPRECATION WARNING [function-name]: Vendor-prefixed expression() functions will no longer have special parsing in a future release of Dart Sass. Once that happens, this argument will be parsed as SassScript. To preserve current behavior:
+
+-pfx-expression(#{"foo($x: 1)"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression(foo($x: 1))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> keyword_argument/warning-libsass
+DEPRECATION WARNING [function-name] on line 1, column 7 of input.scss:
+Vendor-prefixed expression() functions will no longer have special parsing in a
+future release of LibSass. Once that happens, this argument will be parsed as
+SassScript. To preserve current behavior:
+
+-pfx-expression(#{"foo($x: 1)"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression(foo($x: 1))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
+<===> rest_argument/input.scss
+a {b: -pfx-expression(foo((1, 2)...))}
+
+<===> rest_argument/output.css
+a {
+  b: -pfx-expression(foo((1, 2)...));
+}
+
+<===> rest_argument/warning
+DEPRECATION WARNING [function-name]: Vendor-prefixed expression() functions will no longer have special parsing in a future release of Dart Sass. Once that happens, this argument will be parsed as SassScript. To preserve current behavior:
+
+-pfx-expression(#{"foo((1, 2)...)"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression(foo((1, 2)...))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> rest_argument/warning-libsass
+DEPRECATION WARNING [function-name] on line 1, column 7 of input.scss:
+Vendor-prefixed expression() functions will no longer have special parsing in a
+future release of LibSass. Once that happens, this argument will be parsed as
+SassScript. To preserve current behavior:
+
+-pfx-expression(#{"foo((1, 2)...)"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression(foo((1, 2)...))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
+<===> module_function/input.scss
+@use "sass:map";
+a {b: -pfx-expression(map.get((a: 1), a))}
+
+<===> module_function/output.css
+a {
+  b: -pfx-expression(map.get((a: 1), a));
+}
+
+<===> module_function/warning
+DEPRECATION WARNING [function-name]: Vendor-prefixed expression() functions will no longer have special parsing in a future release of Dart Sass. Once that happens, this argument will be parsed as SassScript. To preserve current behavior:
+
+-pfx-expression(#{"map.get((a: 1), a)"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+2 | a {b: -pfx-expression(map.get((a: 1), a))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> module_function/warning-libsass
+DEPRECATION WARNING [function-name] on line 2, column 7 of input.scss:
+Vendor-prefixed expression() functions will no longer have special parsing in a
+future release of LibSass. Once that happens, this argument will be parsed as
+SassScript. To preserve current behavior:
+
+-pfx-expression(#{"map.get((a: 1), a)"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+2 | a {b: -pfx-expression(map.get((a: 1), a))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
+<===> bracketed_list/input.scss
+a {b: -pfx-expression([a b])}
+
+<===> bracketed_list/output.css
+a {
+  b: -pfx-expression([a b]);
+}
+
+<===>
+================================================================================
+<===> empty_list/input.scss
+a {b: -pfx-expression(())}
+
+<===> empty_list/output.css
+a {
+  b: -pfx-expression(());
+}
+
+<===> empty_list/warning
+DEPRECATION WARNING [function-name]: Vendor-prefixed expression() functions will no longer have special parsing in a future release of Dart Sass. Once that happens, this argument will be parsed as SassScript. To preserve current behavior:
+
+-pfx-expression(#{"()"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression(())}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> empty_list/warning-libsass
+DEPRECATION WARNING [function-name] on line 1, column 7 of input.scss:
+Vendor-prefixed expression() functions will no longer have special parsing in a
+future release of LibSass. Once that happens, this argument will be parsed as
+SassScript. To preserve current behavior:
+
+-pfx-expression(#{"()"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression(())}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
+<===> parenthesized/input.scss
+a {b: -pfx-expression((1px))}
+
+<===> parenthesized/output.css
+a {
+  b: -pfx-expression((1px));
+}
+
+<===>
+================================================================================
+<===> css_if/input.scss
+a {b: -pfx-expression(if(media(width > 1px): 1; else: 2))}
+
+<===> css_if/output.css
+a {
+  b: -pfx-expression(if(media(width > 1px): 1; else: 2));
+}
+
+<===>
+================================================================================
+<===> sass_condition/input.scss
+a {b: -pfx-expression(if(sass(true): 1; else: 2))}
+
+<===> sass_condition/output.css
+a {
+  b: -pfx-expression(if(sass(true): 1; else: 2));
+}
+
+<===> sass_condition/warning
+DEPRECATION WARNING [function-name]: Vendor-prefixed expression() functions will no longer have special parsing in a future release of Dart Sass. Once that happens, this argument will be parsed as SassScript. To preserve current behavior:
+
+-pfx-expression(#{"if(sass(true): 1; else: 2)"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression(if(sass(true): 1; else: 2))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> sass_condition/warning-libsass
+DEPRECATION WARNING [function-name] on line 1, column 7 of input.scss:
+Vendor-prefixed expression() functions will no longer have special parsing in a
+future release of LibSass. Once that happens, this argument will be parsed as
+SassScript. To preserve current behavior:
+
+-pfx-expression(#{"if(sass(true): 1; else: 2)"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression(if(sass(true): 1; else: 2))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
+<===> nested_condition/input.scss
+a {b: -pfx-expression(if((media(width > 1px) or supports(display: grid)): 1; else: 2))}
+
+<===> nested_condition/output.css
+a {
+  b: -pfx-expression(if((media(width > 1px) or supports(display: grid)): 1; else: 2));
+}
+
+<===>
+================================================================================
+<===> interpolated_function/input.scss
+$name: foo;
+a {b: -pfx-expression(#{$name}(1))}
+
+<===> interpolated_function/output.css
+a {
+  b: -pfx-expression(foo(1));
+}
+
+<===>
+================================================================================
+<===> function_sass_argument/input.scss
+a {b: -pfx-expression(foo(true))}
+
+<===> function_sass_argument/output.css
+a {
+  b: -pfx-expression(foo(true));
+}
+
+<===> function_sass_argument/warning
+DEPRECATION WARNING [function-name]: Vendor-prefixed expression() functions will no longer have special parsing in a future release of Dart Sass. Once that happens, this argument will be parsed as SassScript. To preserve current behavior:
+
+-pfx-expression(#{"foo(true)"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression(foo(true))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> function_sass_argument/warning-libsass
+DEPRECATION WARNING [function-name] on line 1, column 7 of input.scss:
+Vendor-prefixed expression() functions will no longer have special parsing in a
+future release of LibSass. Once that happens, this argument will be parsed as
+SassScript. To preserve current behavior:
+
+-pfx-expression(#{"foo(true)"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression(foo(true))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
+<===> list_sass_item/input.scss
+a {b: -pfx-expression([a true])}
+
+<===> list_sass_item/output.css
+a {
+  b: -pfx-expression([a true]);
+}
+
+<===> list_sass_item/warning
+DEPRECATION WARNING [function-name]: Vendor-prefixed expression() functions will no longer have special parsing in a future release of Dart Sass. Once that happens, this argument will be parsed as SassScript. To preserve current behavior:
+
+-pfx-expression(#{"[a true]"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression([a true])}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> list_sass_item/warning-libsass
+DEPRECATION WARNING [function-name] on line 1, column 7 of input.scss:
+Vendor-prefixed expression() functions will no longer have special parsing in a
+future release of LibSass. Once that happens, this argument will be parsed as
+SassScript. To preserve current behavior:
+
+-pfx-expression(#{"[a true]"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression([a true])}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
+<===> css_if_sass_value/input.scss
+a {b: -pfx-expression(if(media(width > 1px): true; else: 2))}
+
+<===> css_if_sass_value/output.css
+a {
+  b: -pfx-expression(if(media(width > 1px): true; else: 2));
+}
+
+<===> css_if_sass_value/warning
+DEPRECATION WARNING [function-name]: Vendor-prefixed expression() functions will no longer have special parsing in a future release of Dart Sass. Once that happens, this argument will be parsed as SassScript. To preserve current behavior:
+
+-pfx-expression(#{"if(media(width > 1px): true; else: 2)"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression(if(media(width > 1px): true; else: 2))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> css_if_sass_value/warning-libsass
+DEPRECATION WARNING [function-name] on line 1, column 7 of input.scss:
+Vendor-prefixed expression() functions will no longer have special parsing in a
+future release of LibSass. Once that happens, this argument will be parsed as
+SassScript. To preserve current behavior:
+
+-pfx-expression(#{"if(media(width > 1px): true; else: 2)"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression(if(media(width > 1px): true; else: 2))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
+<===> negated_sass_condition/input.scss
+a {b: -pfx-expression(if(not sass(true): 1; else: 2))}
+
+<===> negated_sass_condition/output.css
+a {
+  b: -pfx-expression(if(not sass(true): 1; else: 2));
+}
+
+<===> negated_sass_condition/warning
+DEPRECATION WARNING [function-name]: Vendor-prefixed expression() functions will no longer have special parsing in a future release of Dart Sass. Once that happens, this argument will be parsed as SassScript. To preserve current behavior:
+
+-pfx-expression(#{"if(not sass(true): 1; else: 2)"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression(if(not sass(true): 1; else: 2))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> negated_sass_condition/warning-libsass
+DEPRECATION WARNING [function-name] on line 1, column 7 of input.scss:
+Vendor-prefixed expression() functions will no longer have special parsing in a
+future release of LibSass. Once that happens, this argument will be parsed as
+SassScript. To preserve current behavior:
+
+-pfx-expression(#{"if(not sass(true): 1; else: 2)"})
+
+More info: https://sass-lang.com/d/function-name
+
+  ,
+1 | a {b: -pfx-expression(if(not sass(true): 1; else: 2))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
+<===> empty_bracketed_list/input.scss
+a {b: -pfx-expression([])}
+
+<===> empty_bracketed_list/output.css
+a {
+  b: -pfx-expression([]);
+}
+
+<===>
+================================================================================
+<===> color/input.scss
+a {b: -pfx-expression(#abcdef)}
+
+<===> color/output.css
+a {
+  b: -pfx-expression(#abcdef);
+}
