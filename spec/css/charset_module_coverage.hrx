@@ -1,0 +1,39 @@
+<===> nested/input.scss
+@use "other";
+
+<===> nested/_other.css
+@charset "UTF-8";
+a {@charset "UTF-8";}
+
+<===> nested/output.css
+a {
+  @charset "UTF-8";
+}
+
+<===>
+================================================================================
+<===> nested_unquoted/input.scss
+@use "other";
+
+<===> nested_unquoted/_other.css
+a {@charset custom-value;}
+
+<===> nested_unquoted/output.css
+a {
+  @charset custom-value;
+}
+
+<===>
+================================================================================
+<===> nested_block/input.scss
+@use "other";
+
+<===> nested_block/_other.css
+a {@charset "other" {color: red;}}
+
+<===> nested_block/output.css
+@charset "other" {
+  a {
+    color: red;
+  }
+}
