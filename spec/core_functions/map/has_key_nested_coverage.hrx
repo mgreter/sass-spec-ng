@@ -1,0 +1,63 @@
+<===> missing_first/input.scss
+@use "sass:map";
+a {b: map.has-key((c: d), missing, e)}
+
+<===> missing_first/output.css
+a {
+  b: false;
+}
+
+<===>
+================================================================================
+<===> scalar_first/input.scss
+@use "sass:map";
+a {b: map.has-key((c: d), c, e)}
+
+<===> scalar_first/output.css
+a {
+  b: false;
+}
+
+<===>
+================================================================================
+<===> missing_intermediate/input.scss
+@use "sass:map";
+a {b: map.has-key((c: (d: e)), c, missing, f)}
+
+<===> missing_intermediate/output.css
+a {
+  b: false;
+}
+
+<===>
+================================================================================
+<===> scalar_intermediate/input.scss
+@use "sass:map";
+a {b: map.has-key((c: (d: e)), c, d, f)}
+
+<===> scalar_intermediate/output.css
+a {
+  b: false;
+}
+
+<===>
+================================================================================
+<===> missing_last/input.scss
+@use "sass:map";
+a {b: map.has-key((c: (d: (e: null))), c, d, missing)}
+
+<===> missing_last/output.css
+a {
+  b: false;
+}
+
+<===>
+================================================================================
+<===> present_null/input.scss
+@use "sass:map";
+a {b: map.has-key((c: (d: (e: null))), c, d, e)}
+
+<===> present_null/output.css
+a {
+  b: true;
+}
