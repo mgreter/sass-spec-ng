@@ -1,0 +1,22 @@
+<===> input.scss
+@example a {
+  @media screen {
+    b {
+      @supports (display: grid) {
+        @at-root (without: example rule) {
+          c {d: e}
+        }
+      }
+    }
+  }
+}
+
+<===> output.css
+@example a {}
+@media screen {
+  @supports (display: grid) {
+    c {
+      d: e;
+    }
+  }
+}
