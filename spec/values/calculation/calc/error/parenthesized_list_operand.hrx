@@ -1,0 +1,23 @@
+<===> input.scss
+a {b: calc((1px 2px) + 1px)}
+
+<===> error
+Error: Missing math operator.
+  ,
+1 | a {b: calc((1px 2px) + 1px)}
+  |             ^^^^^^^
+  '
+  input.scss 1:13  root stylesheet
+
+<===> error-libsass
+Error: Missing math operator.
+  ,
+1 | a {b: calc((1px 2px) + 1px)}
+  |             ^^^^^^^
+  '
+  input.scss 1:13  root stylesheet
+  ,
+1 | a {b: calc((1px 2px) + 1px)}
+  |            ^^^^^^^^^^^^^^^
+  '
+  input.scss 1:12  root stylesheet
