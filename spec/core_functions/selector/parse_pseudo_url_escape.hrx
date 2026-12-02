@@ -1,0 +1,57 @@
+<===> closing_parenthesis/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":foo(url(a\\)b))"))}
+
+<===> closing_parenthesis/output.css
+a {
+  b: (:foo(url(a\)b)),);
+}
+
+<===>
+================================================================================
+<===> uppercase_url/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":foo(URL(a\\)b))"))}
+
+<===> uppercase_url/output.css
+a {
+  b: (:foo(url(a\)b)),);
+}
+
+<===>
+================================================================================
+<===> hex_escape/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":foo(url(a\\20 b))"))}
+
+<===> hex_escape/output.css
+a {
+  b: (:foo(url(a\20 b)),);
+}
+
+<===>
+================================================================================
+<===> escaped_backslash/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":foo(url(a\\\\b))"))}
+
+<===> escaped_backslash/output.css
+a {
+  b: (:foo(url(a\\b)),);
+}
+
+<===>
+================================================================================
+<===> fallback/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":foo(url(a\\)b c))"))}
+
+<===> fallback/output.css
+a {
+  b: (:foo(url(a\)b c)),);
+}
