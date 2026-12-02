@@ -1,0 +1,7 @@
+<===> input.scss
+a {--b: \75rl-prefix(a)}
+
+<===> output.css
+a {
+  --b: \75rl-prefix(a);
+}
