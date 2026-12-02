@@ -1,0 +1,11 @@
+<===> input.scss
+%target, :not(%target) {a: b}
+@for $i from 1 through 251 {
+  %item-#{$i} {@extend %target}
+}
+.last {@extend %target}
+
+<===> output.css
+.last, :not(.last) {
+  a: b;
+}
