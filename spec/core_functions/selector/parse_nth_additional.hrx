@@ -1,0 +1,33 @@
+<===> even_with_selector/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":nth-child(even of .x)"))}
+
+<===> even_with_selector/output.css
+a {
+  b: (:nth-child(even of .x),);
+}
+
+<===>
+================================================================================
+<===> integer/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":nth-child(5)"))}
+
+<===> integer/output.css
+a {
+  b: (:nth-child(5),);
+}
+
+<===>
+================================================================================
+<===> no_offset/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":nth-child(n)"))}
+
+<===> no_offset/output.css
+a {
+  b: (:nth-child(n),);
+}
