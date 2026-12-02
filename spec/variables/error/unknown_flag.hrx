@@ -1,0 +1,10 @@
+<===> input.scss
+$foo: 1 !invalid;
+
+<===> error
+Error: Expected "important".
+  ,
+1 | $foo: 1 !invalid;
+  |          ^
+  '
+  input.scss 1:10  root stylesheet
