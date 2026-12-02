@@ -1,0 +1,31 @@
+<===> error/input.scss
+@mixin m {@content}
+a {font: {@include m {b {c: d}}}}
+
+<===> error/error
+Error: Style rules may not be used within nested declarations.
+  ,
+2 | a {font: {@include m {b {c: d}}}}
+  |                       ^^^^^^^^
+  '
+  input.scss 2:23  @content
+  input.scss 1:11  m()
+  input.scss 2:11  root stylesheet
+
+<===> error/error-libsass
+Error: Style rules may not be used within nested declarations.
+  ,
+2 | a {font: {@include m {b {c: d}}}}
+  |                       ^^^^^^^^
+  '
+  input.scss 2:23  @content
+  ,
+1 | @mixin m {@content}
+  |           ^^^^^^^^
+  '
+  input.scss 1:11  m()
+  ,
+2 | a {font: {@include m {b {c: d}}}}
+  |           ^^^^^^^^^^
+  '
+  input.scss 2:11  root stylesheet
