@@ -1,0 +1,36 @@
+<===> error/input.scss
+@use "other";
+
+<===> error/_other.scss
+@forward "one" show $value;
+@forward "two" show $value;
+
+<===> error/_one.scss
+$value: 1;
+
+<===> error/_two.scss
+$value: 2;
+
+<===> error/error
+Error: Two forwarded modules both define a variable named $value.
+  ,
+1 | @forward "one" show $value;
+  | ========================== original @forward
+2 | @forward "two" show $value;
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^ new @forward
+  '
+  _other.scss 2:1  @use
+  input.scss 1:1   root stylesheet
+
+<===> error/error-libsass
+Error: Two forwarded modules both define a variable named $value.
+  ,
+2 | @forward "two" show $value;
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _other.scss 2:1  @use
+  ,
+1 | @use "other";
+  | ^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet
