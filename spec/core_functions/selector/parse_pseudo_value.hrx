@@ -1,0 +1,81 @@
+<===> url/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":foo(url(test))"))}
+
+<===> url/output.css
+a {
+  b: (:foo(url(test)),);
+}
+
+<===>
+================================================================================
+<===> escape/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":foo(hello\\ world)"))}
+
+<===> escape/output.css
+a {
+  b: (:foo(hello\ world),);
+}
+
+<===>
+================================================================================
+<===> nested_semicolon/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":foo(a(b;c))"))}
+
+<===> nested_semicolon/output.css
+a {
+  b: (:foo(a(b;c)),);
+}
+
+<===>
+================================================================================
+<===> quoted/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(':foo("quoted")'))}
+
+<===> quoted/output.css
+a {
+  b: (:foo("quoted"),);
+}
+
+<===>
+================================================================================
+<===> comment/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":foo(a/* x */b)"))}
+
+<===> comment/output.css
+a {
+  b: (:foo(a/* x */b),);
+}
+
+<===>
+================================================================================
+<===> escaped_url/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":foo(url(a\\ b))"))}
+
+<===> escaped_url/output.css
+a {
+  b: (:foo(url(a\ b)),);
+}
+
+<===>
+================================================================================
+<===> identifier_not_url/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":foo(UPPER)"))}
+
+<===> identifier_not_url/output.css
+a {
+  b: (:foo(UPPER),);
+}
