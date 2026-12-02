@@ -1,0 +1,10 @@
+<===> input.scss
+@use "sass:map";
+@use "sass:math";
+$keys: (math.div(1in, 1s): found);
+a {b: map.get($keys, math.div(96px, 1s))}
+
+<===> output.css
+a {
+  b: found;
+}
