@@ -1,0 +1,10 @@
+<===> input.scss
+$missing.foo: 1;
+
+<===> error
+Error: expected ":".
+  ,
+1 | $missing.foo: 1;
+  |         ^
+  '
+  input.scss 1:9  root stylesheet
