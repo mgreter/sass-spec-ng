@@ -1,0 +1,327 @@
+<===> map/input.scss
+$args: (condition: true, if-true: yes, if-false: no);
+a {b: if($args...)}
+
+<===> map/output.css
+a {
+  b: yes;
+}
+
+<===> map/warning
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+2 | a {b: if($args...)}
+  |       ^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> map/warning-libsass
+DEPRECATION WARNING [if-function] on line 2, column 7 of input.scss:
+The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+2 | a {b: if($args...)}
+  |       ^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
+<===> repeated/input.scss
+@for $i from 1 through 2 {
+  .item-#{$i} {value: if((condition: $i == 1, if-true: first, if-false: second)...)}
+}
+
+<===> repeated/output.css
+.item-1 {
+  value: first;
+}
+
+.item-2 {
+  value: second;
+}
+
+<===> repeated/warning
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+2 |   .item-#{$i} {value: if((condition: $i == 1, if-true: first, if-false: second)...)}
+  |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:23  root stylesheet
+
+<===> repeated/warning-libsass
+DEPRECATION WARNING [if-function] on line 2, column 23 of input.scss:
+The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+2 |   .item-#{$i} {value: if((condition: $i == 1, if-true: first, if-false: second)...)}
+  |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:23  root stylesheet
+
+<===>
+================================================================================
+<===> forwarded/input.scss
+@function f($args...) {@return if($args...)}
+a {b: f($condition: false, $if-true: yes, $if-false: no)}
+
+<===> forwarded/output.css
+a {
+  b: no;
+}
+
+<===> forwarded/warning
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | @function f($args...) {@return if($args...)}
+  |                                ^^^^^^^^^^^^
+  '
+    input.scss 1:32  root stylesheet
+
+<===> forwarded/warning-libsass
+DEPRECATION WARNING [if-function] on line 1, column 32 of input.scss:
+The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | @function f($args...) {@return if($args...)}
+  |                                ^^^^^^^^^^^^
+  '
+    input.scss 1:32  root stylesheet
+
+<===>
+================================================================================
+<===> positional/input.scss
+a {b: if(true, (if-true: yes, if-false: no)...)}
+
+<===> positional/output.css
+a {
+  b: yes;
+}
+
+<===> positional/warning
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | a {b: if(true, (if-true: yes, if-false: no)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> positional/warning-libsass
+DEPRECATION WARNING [if-function] on line 1, column 7 of input.scss:
+The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | a {b: if(true, (if-true: yes, if-false: no)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
+<===> two_splats/input.scss
+a {b: if((true, yes)..., (if-false: no)...)}
+
+<===> two_splats/output.css
+a {
+  b: yes;
+}
+
+<===> two_splats/warning
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | a {b: if((true, yes)..., (if-false: no)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> two_splats/warning-libsass
+DEPRECATION WARNING [if-function] on line 1, column 7 of input.scss:
+The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | a {b: if((true, yes)..., (if-false: no)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
+<===> override/input.scss
+a {b: if($condition: true, (condition: false, if-true: yes, if-false: no)...)}
+
+<===> override/output.css
+a {
+  b: no;
+}
+
+<===> override/warning
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | a {b: if($condition: true, (condition: false, if-true: yes, if-false: no)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> override/warning-libsass
+DEPRECATION WARNING [if-function] on line 1, column 7 of input.scss:
+The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | a {b: if($condition: true, (condition: false, if-true: yes, if-false: no)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
+<===> lazy/input.scss
+a {b: if($condition: true, $if-true: yes, $if-false: $undefined)}
+
+<===> lazy/output.css
+a {
+  b: yes;
+}
+
+<===> lazy/warning
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | a {b: if($condition: true, $if-true: yes, $if-false: $undefined)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===> lazy/warning-libsass
+DEPRECATION WARNING [if-function] on line 1, column 7 of input.scss:
+The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | a {b: if($condition: true, $if-true: yes, $if-false: $undefined)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
+<===> error/non_string_key/input.scss
+a {b: if((1: true, if-true: yes, if-false: no)...)}
+
+<===> error/non_string_key/error
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | a {b: if((1: true, if-true: yes, if-false: no)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+Error: Variable keyword argument map must have string keys.
+1 is not a string in (1: true, if-true: yes, if-false: no).
+  ,
+1 | a {b: if((1: true, if-true: yes, if-false: no)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===> error/non_string_key/error-libsass
+DEPRECATION WARNING [if-function] on line 1, column 7 of input.scss:
+The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | a {b: if((1: true, if-true: yes, if-false: no)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+Error: Variable keyword argument map must have string keys.
+1 is not a string in (1: true, if-true: yes, if-false: no).
+  ,
+1 | a {b: if((1: true, if-true: yes, if-false: no)...)}
+  |          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:10  root stylesheet
+  ,
+1 | a {b: if((1: true, if-true: yes, if-false: no)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7   root stylesheet
+
+<===>
+================================================================================
+<===> error/duplicate_condition/input.scss
+a {b: if(true, (condition: false, if-true: yes, if-false: no)...)}
+
+<===> error/duplicate_condition/error
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | a {b: if(true, (condition: false, if-true: yes, if-false: no)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+Error: Argument $condition was passed both by position and by name.
+  ,
+1 | a {b: if(true, (condition: false, if-true: yes, if-false: no)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===> error/duplicate_condition/error-libsass
+DEPRECATION WARNING [if-function] on line 1, column 7 of input.scss:
+The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | a {b: if(true, (condition: false, if-true: yes, if-false: no)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+Error: Argument $condition was passed both by position and by name.
+  ,
+1 | a {b: if(true, (condition: false, if-true: yes, if-false: no)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
