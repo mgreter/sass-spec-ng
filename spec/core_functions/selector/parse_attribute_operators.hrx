@@ -1,0 +1,45 @@
+<===> empty_namespace_modifier/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse("[|name=value i]"))}
+
+<===> empty_namespace_modifier/output.css
+a {
+  b: ([|name=value i],);
+}
+
+<===>
+================================================================================
+<===> named_namespace_prefix/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse("[ns|name^=value]"))}
+
+<===> named_namespace_prefix/output.css
+a {
+  b: ([ns|name^=value],);
+}
+
+<===>
+================================================================================
+<===> dash_match/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse("[name|=value]"))}
+
+<===> dash_match/output.css
+a {
+  b: ([name|=value],);
+}
+
+<===>
+================================================================================
+<===> substring_match/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse("[name*=value]"))}
+
+<===> substring_match/output.css
+a {
+  b: ([name*=value],);
+}
