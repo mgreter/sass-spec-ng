@@ -1,0 +1,41 @@
+<===> adjacent_parenthesized/input.scss
+a {b: calc((1px + 1%) var(--x))}
+
+<===> adjacent_parenthesized/output.css
+a {
+  b: calc((1px + 1%) var(--x));
+}
+
+<===>
+================================================================================
+<===> error/keyword/input.scss
+a {b: calc($x: 1)}
+
+<===> error/keyword/error
+Error: Keyword arguments can't be used with calculations.
+  ,
+1 | a {b: calc($x: 1)}
+  |       ^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet
+
+<===>
+================================================================================
+<===> error/comma_list/input.scss
+a {b: calc((1, 2))}
+
+<===> error/comma_list/error
+Error: This expression can't be used in a calculation.
+  ,
+1 | a {b: calc((1, 2))}
+  |             ^^^^
+  '
+  input.scss 1:13  root stylesheet
+
+<===> error/comma_list/error-libsass
+Error: This expression can't be used in a calculation.
+  ,
+1 | a {b: calc((1, 2))}
+  |            ^^^^^^
+  '
+  input.scss 1:12  root stylesheet
