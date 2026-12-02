@@ -1,0 +1,119 @@
+<===> missing_first/input.scss
+@use "sass:map";
+@use "sass:meta";
+a {b: meta.inspect(map.deep-remove((c: d), missing, e))}
+
+<===> missing_first/output.css
+a {
+  b: (c: d, missing: null);
+}
+
+<===>
+================================================================================
+<===> missing_intermediate/input.scss
+@use "sass:map";
+@use "sass:meta";
+a {b: meta.inspect(map.deep-remove((c: (d: e)), c, missing, f))}
+
+<===> missing_intermediate/output.css
+a {
+  b: (c: (d: e, missing: null));
+}
+
+<===>
+================================================================================
+<===> missing_earlier/input.scss
+@use "sass:map";
+@use "sass:meta";
+a {b: meta.inspect(map.deep-remove((c: d), missing, e, f))}
+
+<===> missing_earlier/output.css
+a {
+  b: (c: d);
+}
+
+<===>
+================================================================================
+<===> missing_last/input.scss
+@use "sass:map";
+@use "sass:meta";
+a {b: meta.inspect(map.deep-remove((c: (d: e)), c, missing))}
+
+<===> missing_last/output.css
+a {
+  b: (c: (d: e));
+}
+
+<===>
+================================================================================
+<===> scalar_intermediate/input.scss
+@use "sass:map";
+@use "sass:meta";
+a {b: meta.inspect(map.deep-remove((c: (d: e)), c, d, f))}
+
+<===> scalar_intermediate/output.css
+a {
+  b: (c: (d: e));
+}
+
+<===>
+================================================================================
+<===> empty_list/input.scss
+@use "sass:map";
+@use "sass:meta";
+a {b: meta.inspect(map.deep-remove((c: ()), c, d, e))}
+
+<===> empty_list/output.css
+a {
+  b: (c: (d: null));
+}
+
+<===>
+================================================================================
+<===> empty_bracketed/input.scss
+@use "sass:map";
+@use "sass:meta";
+a {b: meta.inspect(map.deep-remove((c: []), c, d, e))}
+
+<===> empty_bracketed/output.css
+a {
+  b: (c: (d: null));
+}
+
+<===>
+================================================================================
+<===> nested_empty/input.scss
+@use "sass:map";
+@use "sass:meta";
+a {b: meta.inspect(map.deep-remove((c: (d: [])), c, d, e, f))}
+
+<===> nested_empty/output.css
+a {
+  b: (c: (d: (e: null)));
+}
+
+<===>
+================================================================================
+<===> preserve_brackets/input.scss
+@use "sass:map";
+@use "sass:meta";
+a {b: meta.inspect(map.deep-remove((c: []), c, d))}
+
+<===> preserve_brackets/output.css
+a {
+  b: (c: []);
+}
+
+<===>
+================================================================================
+<===> original/input.scss
+@use "sass:map";
+@use "sass:meta";
+$map: (c: (d: e));
+$result: map.deep-remove($map, c, missing, f);
+a {b: meta.inspect($map)}
+
+<===> original/output.css
+a {
+  b: (c: (d: e));
+}
