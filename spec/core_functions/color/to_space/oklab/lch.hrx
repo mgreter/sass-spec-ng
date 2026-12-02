@@ -64,13 +64,11 @@ a {
 
 
 <===> out_of_range/far/options.yml
-# PORTABILITY NOTE: This is a synthetic far-out-of-range Oklab-to-LCH conversion, not a normal Sass color value.
-# The GCC/MinGW LibSass build returns XYZ -76842630337607488 3781391037808793 5284387533012736, while dart-sass/MSVC returns -76842630370707152 3781391026799106.5 5284386836914415.
-# The chain passes through Oklab/LMS, linear matrix conversion to XYZ, and LCH conversion. Virtual ColorSpace::convertLinear calls and sass::pow/libm operations can be platform-dependent.
-# The observed difference is only in extreme synthetic values, but C/C++ libm and compiler code generation do not guarantee identical binary64 ULP results across platforms.
-# Therefore this exact synthetic result is not portable across toolchains. It is marked only on this far case; nearby and normal cases are not affected.
-:todo:
-- libsass
+# PORTABILITY NOTE: This synthetic far-out-of-range conversion exposes
+# differences in sine and cosine near a quadrantal angle when LCH is
+# converted back to XYZ for serialization. MinGW/UCRT uses UCRT trig
+# to match the reference; other math libraries may round differently.
+{}
 <===>
 ================================================================================
 <===> alpha/partial/input.scss

@@ -64,13 +64,11 @@ a {
 
 
 <===> out_of_range/far/options.yml
-# PORTABILITY NOTE: This is a synthetic far-out-of-range sRGB-to-ProPhoto-RGB conversion, not a normal Sass color value.
-# The GCC/MinGW LibSass build returns -65386295.19325329 at precision 10 (raw double -65386295.193253293633), while dart-sass/MSVC returns -65386295.193253286 (raw double -65386295.193253286183).
-# The chain reaches ColorSpace::convertLinear and virtual toLinear/fromLinear. The exact divergence was traced to sass::pow with exponent 1/1.8 in ProPhotoRgbColorSpace::fromLinear, not number formatting.
-# GCC/MinGW pow/powl and a 128-bit powq fallback are not universally guaranteed to match MSVC/dart-sass at one ULP for every extreme binary64 input; libm behavior can differ by rounding and compiler code generation.
-# Therefore this exact synthetic result is not portable across toolchains. It is marked only on this far case; nearby and normal cases are not affected.
-:todo:
-- libsass
+# PORTABILITY NOTE: This synthetic far-out-of-range conversion exposes
+# differences in pow for the ProPhoto-RGB transfer function. MinGW/UCRT
+# uses UCRT pow to match the reference; other math libraries may round
+# differently for extreme inputs.
+{}
 <===>
 ================================================================================
 <===> alpha/partial/input.scss
