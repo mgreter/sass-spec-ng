@@ -1,0 +1,45 @@
+<===> wildcard_namespace/input.scss
+@use "sass:selector";
+@use "sass:meta";
+a {b: meta.inspect(selector.parse('[*|name]'))}
+
+<===> wildcard_namespace/output.css
+a {
+  b: ([*|name],);
+}
+
+<===>
+================================================================================
+<===> includes/input.scss
+@use "sass:selector";
+@use "sass:meta";
+a {b: meta.inspect(selector.parse('[name~="value"]'))}
+
+<===> includes/output.css
+a {
+  b: ([name~=value],);
+}
+
+<===>
+================================================================================
+<===> suffix/input.scss
+@use "sass:selector";
+@use "sass:meta";
+a {b: meta.inspect(selector.parse('[name$="value"]'))}
+
+<===> suffix/output.css
+a {
+  b: ([name$=value],);
+}
+
+<===>
+================================================================================
+<===> combined/input.scss
+@use "sass:selector";
+@use "sass:meta";
+a {b: meta.inspect(selector.parse('[*|name~="a"][name$="b"]'))}
+
+<===> combined/output.css
+a {
+  b: ([*|name~=a][name$=b],);
+}
