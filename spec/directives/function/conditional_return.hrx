@@ -1,0 +1,31 @@
+<===> returned/input.scss
+@function f($x) {@if $x {@return ok}}
+a {b: f(true)}
+
+<===> returned/output.css
+a {
+  b: ok;
+}
+
+<===>
+================================================================================
+<===> error/missing_return/input.scss
+@function f($x) {@if $x {@return ok}}
+a {b: f(false)}
+
+<===> error/missing_return/error
+Error: Function finished without @return.
+  ,
+1 | @function f($x) {@if $x {@return ok}}
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1  f()
+  input.scss 2:7  root stylesheet
+
+<===> error/missing_return/error-libsass
+Error: Function finished without @return.
+  ,
+2 | a {b: f(false)}
+  |       ^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
