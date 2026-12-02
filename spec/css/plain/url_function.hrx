@@ -1,0 +1,10 @@
+<===> input.scss
+@use "other";
+
+<===> _other.css
+a {b: url(a.png)}
+
+<===> output.css
+a {
+  b: url(a.png);
+}
