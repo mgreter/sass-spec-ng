@@ -1,0 +1,57 @@
+<===> input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.unify(".x >", ".y >"))}
+
+<===> output.css
+a {
+  b: (.x.y >,);
+}
+
+<===> warning
+DEPRECATION WARNING [bogus-combinators]: $selector1: .x > is not valid CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+3 | a {b: meta.inspect(selector.unify(".x >", ".y >"))}
+  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 3:20  root stylesheet
+
+DEPRECATION WARNING [bogus-combinators]: $selector2: .y > is not valid CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+3 | a {b: meta.inspect(selector.unify(".x >", ".y >"))}
+  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 3:20  root stylesheet
+
+<===> warning-libsass
+DEPRECATION WARNING [bogus-combinators] on line 3, column 35 of input.scss:
+$selector1: .x > is not valid CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+3 | a {b: meta.inspect(selector.unify(.x >, ".y >"))}
+  |                                   ^^^^
+  '
+    input.scss 3:35  selector-unify()
+  ,
+3 | a {b: meta.inspect(selector.unify(".x >", ".y >"))}
+  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 3:20  inspect()
+  ,
+3 | a {b: meta.inspect(selector.unify(".x >", ".y >"))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 3:7   root stylesheet
+
+Additionally, one similar warning was suppressed!
