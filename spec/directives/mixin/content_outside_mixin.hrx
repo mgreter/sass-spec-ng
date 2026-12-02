@@ -1,0 +1,10 @@
+<===> error/input.scss
+@content;
+
+<===> error/error
+Error: @content is only allowed within mixin declarations.
+  ,
+1 | @content;
+  | ^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
