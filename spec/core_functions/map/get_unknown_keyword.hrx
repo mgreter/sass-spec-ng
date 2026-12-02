@@ -15,4 +15,9 @@ Error: No parameter named $unknown.
   input.scss 2:7  root stylesheet
 
 <===> error/error-libsass
-Error: Argument $unknown was passed both by position and by name.
+Error: No parameter named $unknown.
+  ,
+2 | a {b: map.get((a: 1), a, $unknown: 2)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet

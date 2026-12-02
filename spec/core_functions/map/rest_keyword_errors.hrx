@@ -1,0 +1,91 @@
+<===> unknown/multiple/input.scss
+@use "sass:map";
+a {b: map.get((a: 1), a, $foo: 2, $bar: 3)}
+
+<===> unknown/multiple/error
+Error: No parameters named $foo or $bar.
+  ,--> input.scss
+2 | a {b: map.get((a: 1), a, $foo: 2, $bar: 3)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invocation
+  '
+  ,--> sass:map
+1 | @function get($map, $key, $keys...) {
+  |           ========================= declaration
+  '
+  input.scss 2:7  root stylesheet
+
+<===> unknown/multiple/error-libsass
+Error: No parameters named $foo or $bar.
+  ,
+2 | a {b: map.get((a: 1), a, $foo: 2, $bar: 3)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
+<===> unknown/has_key/input.scss
+@use "sass:map";
+a {b: map.has-key((a: 1), a, $foo: 2)}
+
+<===> unknown/has_key/error
+Error: No parameter named $foo.
+  ,--> input.scss
+2 | a {b: map.has-key((a: 1), a, $foo: 2)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invocation
+  '
+  ,--> sass:map
+1 | @function has-key($map, $key, $keys...) {
+  |           ============================= declaration
+  '
+  input.scss 2:7  root stylesheet
+
+<===> unknown/has_key/error-libsass
+Error: No parameter named $foo.
+  ,
+2 | a {b: map.has-key((a: 1), a, $foo: 2)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
+<===> duplicate/map/input.scss
+@use "sass:map";
+a {b: map.get((a: 1), a, $map: (b: 2))}
+
+<===> duplicate/map/error
+Error: Argument $map was passed both by position and by name.
+  ,
+2 | a {b: map.get((a: 1), a, $map: (b: 2))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
+<===> duplicate/key/input.scss
+@use "sass:map";
+a {b: map.get((a: 1), a, $key: b)}
+
+<===> duplicate/key/error
+Error: Argument $key was passed both by position and by name.
+  ,
+2 | a {b: map.get((a: 1), a, $key: b)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
+<===> duplicate/before_missing/input.scss
+@use "sass:map";
+a {b: map.get(1, $map: (a: 1))}
+
+<===> duplicate/before_missing/error
+Error: Argument $map was passed both by position and by name.
+  ,
+2 | a {b: map.get(1, $map: (a: 1))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet

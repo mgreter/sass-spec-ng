@@ -32,3 +32,28 @@ Error: No parameter named $unknown.
   |       ^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+
+<===>
+================================================================================
+<===> error/unconsumed_multiple/input.scss
+@function f($args...) {@return 1}
+a {b: f($foo: 2, $bar: 3)}
+
+<===> error/unconsumed_multiple/error
+Error: No parameters named $foo or $bar.
+  ,
+1 | @function f($args...) {@return 1}
+  |           =========== declaration
+2 | a {b: f($foo: 2, $bar: 3)}
+  |       ^^^^^^^^^^^^^^^^^^^ invocation
+  '
+  input.scss 2:7  f()
+  input.scss 2:7  root stylesheet
+
+<===> error/unconsumed_multiple/error-libsass
+Error: No parameters named $foo or $bar.
+  ,
+2 | a {b: f($foo: 2, $bar: 3)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
