@@ -1,0 +1,18 @@
+<===> error/input.scss
+@use "sass:map";
+a {b: map.get((a: 1), a, $unknown: 2)}
+
+<===> error/error
+Error: No parameter named $unknown.
+  ,--> input.scss
+2 | a {b: map.get((a: 1), a, $unknown: 2)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invocation
+  '
+  ,--> sass:map
+1 | @function get($map, $key, $keys...) {
+  |           ========================= declaration
+  '
+  input.scss 2:7  root stylesheet
+
+<===> error/error-libsass
+Error: Argument $unknown was passed both by position and by name.
