@@ -1,0 +1,17 @@
+<===> and_grouped_negation/input.scss
+a {b: if((not media(print)) var(--join) media(screen) and supports(display: grid): yes; else: no)}
+
+<===> and_grouped_negation/output.css
+a {
+  b: if((not media(print)) var(--join) media(screen) and supports(display: grid): yes; else: no);
+}
+
+<===>
+================================================================================
+<===> or/input.scss
+a {b: if(var(--clause) media(print) or media(screen): yes; else: no)}
+
+<===> or/output.css
+a {
+  b: if(var(--clause) media(print) or media(screen): yes; else: no);
+}
