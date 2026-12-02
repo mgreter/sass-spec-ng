@@ -1,0 +1,74 @@
+<===> removed/input.scss
+@use "sass:map";
+@use "sass:meta";
+a {b: meta.inspect(map.deep-remove((c: (d: (e: 1, f: 2), g: 3), h: 4), c, d, e))}
+
+<===> removed/output.css
+a {
+  b: (c: (d: (f: 2), g: 3), h: 4);
+}
+
+<===>
+================================================================================
+<===> original/input.scss
+@use "sass:map";
+@use "sass:meta";
+$map: (c: (d: (e: 1, f: 2), g: 3), h: 4);
+$result: map.deep-remove($map, c, d, e);
+a {b: meta.inspect($map)}
+
+<===> original/output.css
+a {
+  b: (c: (d: (e: 1, f: 2), g: 3), h: 4);
+}
+
+<===>
+================================================================================
+<===> shared_inner/input.scss
+@use "sass:map";
+@use "sass:meta";
+$inner: (e: 1, f: 2);
+$map: (c: (d: $inner, g: 3));
+$result: map.deep-remove($map, c, d, e);
+a {b: meta.inspect($inner)}
+
+<===> shared_inner/output.css
+a {
+  b: (e: 1, f: 2);
+}
+
+<===>
+================================================================================
+<===> missing_first/input.scss
+@use "sass:map";
+@use "sass:meta";
+a {b: meta.inspect(map.deep-remove((c: (d: e)), missing, d, e))}
+
+<===> missing_first/output.css
+a {
+  b: (c: (d: e));
+}
+
+<===>
+================================================================================
+<===> scalar_intermediate/input.scss
+@use "sass:map";
+@use "sass:meta";
+a {b: meta.inspect(map.deep-remove((c: (d: e)), c, d, f))}
+
+<===> scalar_intermediate/output.css
+a {
+  b: (c: (d: e));
+}
+
+<===>
+================================================================================
+<===> missing_last/input.scss
+@use "sass:map";
+@use "sass:meta";
+a {b: meta.inspect(map.deep-remove((c: (d: (e: 1))), c, d, missing))}
+
+<===> missing_last/output.css
+a {
+  b: (c: (d: (e: 1)));
+}
