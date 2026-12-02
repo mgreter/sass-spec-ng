@@ -1,0 +1,62 @@
+<===> plus_exponent/input.scss
+$x: "+2.5e1%";
+@keyframes a {#{$x} {b: c}}
+
+<===> plus_exponent/output.css
+@keyframes a {
+  +2.5e1% {
+    b: c;
+  }
+}
+
+<===>
+================================================================================
+<===> error/negative/input.scss
+$x: "-10%";
+@keyframes a {#{$x} {b: c}}
+
+<===> error/negative/error
+Error: Expected number.
+  ,--> input.scss
+2 | @keyframes a {#{$x} {b: c}}
+  |                 ^^ 
+  '
+  ,
+1 | -10% 
+  | = error in interpolated output
+  '
+  input.scss 2:17  root stylesheet
+
+<===> error/negative/error-libsass
+Error: Expected number.
+  ,
+2 | @keyframes a {-10% {b: c}}
+  |               ^
+  '
+  input.scss 2:15  root stylesheet
+
+<===>
+================================================================================
+<===> error/exponent_digit/input.scss
+$x: "2e+%";
+@keyframes a {#{$x} {b: c}}
+
+<===> error/exponent_digit/error
+Error: Expected digit.
+  ,--> input.scss
+2 | @keyframes a {#{$x} {b: c}}
+  |                 ^^ 
+  '
+  ,
+1 | 2e+% 
+  |    = error in interpolated output
+  '
+  input.scss 2:17  root stylesheet
+
+<===> error/exponent_digit/error-libsass
+Error: Expected digit.
+  ,
+2 | @keyframes a {2e+% {b: c}}
+  |                  ^
+  '
+  input.scss 2:18  root stylesheet
