@@ -1,0 +1,21 @@
+<===> leading_escape/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":foo(\\31 0)"))}
+
+<===> leading_escape/output.css
+a {
+  b: (:foo(\31 0),);
+}
+
+<===>
+================================================================================
+<===> url_with_whitespace/input.scss
+@use "sass:meta";
+@use "sass:selector";
+a {b: meta.inspect(selector.parse(":foo(url(a b))"))}
+
+<===> url_with_whitespace/output.css
+a {
+  b: (:foo(url(a b)),);
+}
