@@ -1,0 +1,37 @@
+<===> star/input.scss
+a {font: {*weight: bold}}
+
+<===> star/output.css
+a {
+  font-*weight: bold;
+}
+
+<===>
+================================================================================
+<===> colon/input.scss
+a {font: {:weight: bold}}
+
+<===> colon/output.css
+a {
+  font-:weight: bold;
+}
+
+<===>
+================================================================================
+<===> dot/input.scss
+a {font: {.weight: bold}}
+
+<===> dot/output.css
+a {
+  font-.weight: bold;
+}
+
+<===>
+================================================================================
+<===> hash/input.scss
+a {font: {#weight: bold}}
+
+<===> hash/output.css
+a {
+  font-#weight: bold;
+}
