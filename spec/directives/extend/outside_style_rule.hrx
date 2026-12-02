@@ -1,0 +1,18 @@
+<===> error/input.scss
+@extend .foo;
+
+<===> error/error
+Error: @extend may only be used within style rules.
+  ,
+1 | @extend .foo;
+  | ^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+
+<===> error/error-libsass
+Error: @extend may only be used within style rules.
+  ,
+1 | @extend .foo;
+  | ^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
