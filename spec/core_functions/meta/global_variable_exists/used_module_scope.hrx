@@ -1,0 +1,139 @@
+<===> null_value/input.scss
+@use "other";
+
+<===> null_value/_other.scss
+@use "sass:meta";
+$x: null;
+a {b: meta.global-variable-exists(x)}
+
+<===> null_value/output.css
+a {
+  b: true;
+}
+
+<===>
+================================================================================
+<===> normalized_name/input.scss
+@use "other";
+
+<===> normalized_name/_other.scss
+@use "sass:meta";
+$x-y: 1;
+a {b: meta.global-variable-exists(x_y)}
+
+<===> normalized_name/output.css
+a {
+  b: true;
+}
+
+<===>
+================================================================================
+<===> missing/input.scss
+@use "other";
+
+<===> missing/_other.scss
+@use "sass:meta";
+a {b: meta.global-variable-exists(x)}
+
+<===> missing/output.css
+a {
+  b: false;
+}
+
+<===>
+================================================================================
+<===> caller/input.scss
+@use "other";
+$x: true;
+@include other.check;
+
+<===> caller/_other.scss
+@use "sass:meta";
+@mixin check {a {b: meta.global-variable-exists(x)}}
+
+<===> caller/output.css
+a {
+  b: false;
+}
+
+<===>
+================================================================================
+<===> assignment_order/input.scss
+@use "other";
+@include other.check;
+
+<===> assignment_order/_other.scss
+@use "sass:meta";
+a {b: meta.global-variable-exists(x)}
+$x: null;
+@mixin check {c {d: meta.global-variable-exists(x)}}
+
+<===> assignment_order/output.css
+a {
+  b: false;
+}
+
+c {
+  d: true;
+}
+
+<===>
+================================================================================
+<===> local/input.scss
+@use "other";
+@include other.check;
+
+<===> local/_other.scss
+@use "sass:meta";
+@mixin check {
+  $x: true;
+  a {b: meta.global-variable-exists(x)}
+}
+
+<===> local/output.css
+a {
+  b: false;
+}
+
+<===>
+================================================================================
+<===> nested_mixins/input.scss
+@use "other";
+@include other.example;
+
+<===> nested_mixins/_other.scss
+@use "sass:meta";
+$state: null;
+
+@mixin with-state($value) {
+  $old: null;
+  @if meta.global-variable-exists(state) {
+    $old: $state;
+  }
+  $state: $value !global;
+  @content;
+  $state: $old !global;
+}
+
+@mixin example {
+  @include with-state(medium) {
+    .before-#{$state} {value: $state}
+    @include with-state(small) {
+      .inside-#{$state} {value: $state}
+    }
+    .after-#{$state} {value: $state}
+  }
+}
+
+<===> nested_mixins/output.css
+.before-medium {
+  value: medium;
+}
+
+.inside-small {
+  value: small;
+}
+
+.after-medium {
+  value: medium;
+}
