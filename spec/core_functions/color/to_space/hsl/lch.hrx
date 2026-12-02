@@ -73,6 +73,15 @@ a {
   b: color-mix(in lch, color(xyz 136956388.67576775 59264689.51984791 -623200798.6134329) 100%, black);
 }
 
+
+<===> out_of_range/far/options.yml
+# PORTABILITY NOTE: This is a synthetic far-out-of-range HSL-to-LCH conversion, not a normal Sass color value.
+# The GCC/MinGW LibSass build returns 136956388.67576462, while dart-sass/MSVC returns 136956388.67576775.
+# The chain passes through HSL to sRGB, linear matrix conversion to XYZ, and LCH conversion. Virtual ColorSpace::convertLinear calls can enter toLinear/fromLinear and sass::pow/libm implementations.
+# The observed difference is only in the last digits, but C and C++ do not guarantee identical binary64 pow/libm correctly-rounded values across compilers and runtimes.
+# Therefore this exact synthetic result is not portable across toolchains. It is marked only on this far case; nearby and normal cases are not affected.
+:todo:
+- libsass
 <===>
 ================================================================================
 <===> alpha/partial/input.scss
