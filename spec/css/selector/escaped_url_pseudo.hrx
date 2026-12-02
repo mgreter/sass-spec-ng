@@ -1,0 +1,7 @@
+<===> input.scss
+:foo(\75rl(a)) {b: c}
+
+<===> output.css
+:foo(url(a)) {
+  b: c;
+}
