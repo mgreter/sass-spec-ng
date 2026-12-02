@@ -1,0 +1,23 @@
+<===> input.scss
+a {b: calc("word" + 1px)}
+
+<===> error
+Error: This expression can't be used in a calculation.
+  ,
+1 | a {b: calc("word" + 1px)}
+  |            ^^^^^^
+  '
+  input.scss 1:12  root stylesheet
+
+<===> error-libsass
+Error: This expression can't be used in a calculation.
+  ,
+1 | a {b: calc("word" + 1px)}
+  |            ^^^^^^
+  '
+  input.scss 1:12  root stylesheet
+  ,
+1 | a {b: calc("word" + 1px)}
+  |            ^^^^^^^^^^^^
+  '
+  input.scss 1:12  root stylesheet
