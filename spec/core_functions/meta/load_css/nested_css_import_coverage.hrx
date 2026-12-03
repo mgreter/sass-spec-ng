@@ -1,0 +1,15 @@
+<===> input.scss
+@use "sass:meta";
+a {@include meta.load-css("other")}
+
+<===> _other.scss
+@import url("external.css");
+.child {x: y}
+
+<===> output.css
+a {
+  @import url("external.css");
+}
+a .child {
+  x: y;
+}
