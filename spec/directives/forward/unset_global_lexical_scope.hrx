@@ -97,6 +97,18 @@ Error: Undefined variable.
   input.scss 6:10  root stylesheet
 
 <===> root_unset/error-libsass
+DEPRECATION WARNING [new-global] on line 3, column 1 of input.scss:
+As of LibSass 5.0.0, !global assignments won't be able to declare new variables.
+
+Since this assignment is at the root of the stylesheet, the !global flag is
+unnecessary and can safely be removed.
+
+  ,
+3 | $theme: changed !global;
+  | ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 3:1  root stylesheet
+
 Error: Undefined variable.
   ,
 2 |   @return $theme;
@@ -216,6 +228,17 @@ unnecessary and can safely be removed.
     input.scss 5:1  root stylesheet
 
 <===> local_global/warning-libsass
+DEPRECATION WARNING [new-global] on line 5, column 1 of input.scss:
+As of LibSass 5.0.0, !global assignments won't be able to declare new variables.
+
+Since this assignment is at the root of the stylesheet, the !global flag is
+unnecessary and can safely be removed.
+
+  ,
+5 | $theme: changed !global;
+  | ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 5:1  root stylesheet
 
 <===>
 ================================================================================

@@ -1,0 +1,93 @@
+<===> use_side_effect/input.scss
+@use "source";
+@use "base" with ($unused: source.next());
+
+<===> use_side_effect/_source.scss
+$count: 0;
+@function next() {
+  $count: $count + 1 !global;
+  @warn "step #{$count}";
+  @return $count;
+}
+
+<===> use_side_effect/_base.scss
+@warn "target evaluated";
+
+<===> use_side_effect/error
+WARNING: step 1
+    _source.scss 4:3  next()
+    input.scss 2:28   root stylesheet
+
+WARNING: target evaluated
+    _base.scss 1:1  @use
+    input.scss 2:1  root stylesheet
+
+Error: This variable was not declared with !default in the @used module.
+  ,
+2 | @use "base" with ($unused: source.next());
+  |                   ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:19  root stylesheet
+
+<===> use_side_effect/error-libsass
+WARNING: step 1
+    _source.scss 4:3  next()
+    input.scss 2:28   @use
+    input.scss 2:1    root stylesheet
+
+WARNING: target evaluated
+    _base.scss 1:1  @use
+    input.scss 2:1  root stylesheet
+
+Error: This variable was not declared with !default in the @used module.
+  ,
+2 | @use "base" with ($unused: source.next());
+  |                   ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:19  @use
+  ,
+2 | @use "base" with ($unused: source.next());
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1   root stylesheet
+
+
+<===>
+================================================================================
+<===> guarded_unused/input.scss
+@use "mid";
+
+<===> guarded_unused/_mid.scss
+@forward "base" with ($absent: configured !default);
+
+<===> guarded_unused/_base.scss
+$value: fallback !default;
+
+<===> guarded_unused/error
+Error: This variable was not declared with !default in the @used module.
+  ,
+1 | @forward "base" with ($absent: configured !default);
+  |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _mid.scss 1:23  @use
+  input.scss 1:1  root stylesheet
+
+<===> guarded_unused/error-libsass
+Error: This variable was not declared with !default in the @used module.
+  ,
+1 | @forward "base" with ($absent: configured !default);
+  |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _mid.scss 1:23  @forward
+  ,
+1 | @forward "base" with ($absent: configured !default);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _mid.scss 1:1   @use
+  ,
+1 | @use "mid";
+  | ^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+
+

@@ -1,0 +1,287 @@
+<===> unused_error/input.scss
+@use "base" with ($absent: $missing);
+
+<===> unused_error/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> unused_error/error
+Error: Undefined variable.
+  ,
+1 | @use "base" with ($absent: $missing);
+  |                            ^^^^^^^^
+  '
+  input.scss 1:28  root stylesheet
+
+<===> unused_error/error-libsass
+Error: Undefined variable.
+  ,
+1 | @use "base" with ($absent: $missing);
+  |                            ^^^^^^^^
+  '
+  input.scss 1:28  @use
+  ,
+1 | @use "base" with ($absent: $missing);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet
+
+
+<===>
+================================================================================
+<===> cached_error/input.scss
+@use "base";
+@use "base" as other with ($value: $missing);
+
+<===> cached_error/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> cached_error/error
+Error: Undefined variable.
+  ,
+2 | @use "base" as other with ($value: $missing);
+  |                                    ^^^^^^^^
+  '
+  input.scss 2:36  root stylesheet
+
+<===> cached_error/error-libsass
+Error: Undefined variable.
+  ,
+2 | @use "base" as other with ($value: $missing);
+  |                                    ^^^^^^^^
+  '
+  input.scss 2:36  @use
+  ,
+2 | @use "base" as other with ($value: $missing);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1   root stylesheet
+
+
+<===>
+================================================================================
+<===> missing_module_error/input.scss
+@use "missing" with ($value: $undefined);
+
+<===> missing_module_error/error
+Error: Undefined variable.
+  ,
+1 | @use "missing" with ($value: $undefined);
+  |                              ^^^^^^^^^^
+  '
+  input.scss 1:30  root stylesheet
+
+<===> missing_module_error/error-libsass
+Error: Undefined variable.
+  ,
+1 | @use "missing" with ($value: $undefined);
+  |                              ^^^^^^^^^^
+  '
+  input.scss 1:30  @use
+  ,
+1 | @use "missing" with ($value: $undefined);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet
+
+
+<===>
+================================================================================
+<===> guarded_unused_error/input.scss
+@use "mid";
+
+<===> guarded_unused_error/_mid.scss
+@forward "base" with ($absent: $missing !default);
+
+<===> guarded_unused_error/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> guarded_unused_error/error
+Error: Undefined variable.
+  ,
+1 | @forward "base" with ($absent: $missing !default);
+  |                                ^^^^^^^^
+  '
+  _mid.scss 1:32  @use
+  input.scss 1:1  root stylesheet
+
+<===> guarded_unused_error/error-libsass
+Error: Undefined variable.
+  ,
+1 | @forward "base" with ($absent: $missing !default);
+  |                                ^^^^^^^^
+  '
+  _mid.scss 1:32  @forward
+  ,
+1 | @forward "base" with ($absent: $missing !default);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _mid.scss 1:1   @use
+  ,
+1 | @use "mid";
+  | ^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+
+
+<===>
+================================================================================
+<===> guarded_null_error/input.scss
+@use "mid" with ($value: null);
+
+<===> guarded_null_error/_mid.scss
+@forward "base" with ($value: $missing !default);
+
+<===> guarded_null_error/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> guarded_null_error/error
+Error: Undefined variable.
+  ,
+1 | @forward "base" with ($value: $missing !default);
+  |                               ^^^^^^^^
+  '
+  _mid.scss 1:31  @use
+  input.scss 1:1  root stylesheet
+
+<===> guarded_null_error/error-libsass
+Error: Undefined variable.
+  ,
+1 | @forward "base" with ($value: $missing !default);
+  |                               ^^^^^^^^
+  '
+  _mid.scss 1:31  @forward
+  ,
+1 | @forward "base" with ($value: $missing !default);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _mid.scss 1:1   @use
+  ,
+1 | @use "mid" with ($value: null);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+
+
+<===>
+================================================================================
+<===> error_before_module_warning/input.scss
+@use "base" with ($value: $missing);
+
+<===> error_before_module_warning/_base.scss
+@warn "target evaluated";
+$value: fallback !default;
+a {value: $value}
+
+<===> error_before_module_warning/error
+Error: Undefined variable.
+  ,
+1 | @use "base" with ($value: $missing);
+  |                           ^^^^^^^^
+  '
+  input.scss 1:27  root stylesheet
+
+<===> error_before_module_warning/error-libsass
+Error: Undefined variable.
+  ,
+1 | @use "base" with ($value: $missing);
+  |                           ^^^^^^^^
+  '
+  input.scss 1:27  @use
+  ,
+1 | @use "base" with ($value: $missing);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet
+
+
+<===>
+================================================================================
+<===> guarded_hide/input.scss
+@use "mid" with ($value: configured);
+
+<===> guarded_hide/_mid.scss
+@forward "base" hide $value with ($value: $missing !default);
+
+<===> guarded_hide/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> guarded_hide/error
+Error: Undefined variable.
+  ,
+1 | @forward "base" hide $value with ($value: $missing !default);
+  |                                           ^^^^^^^^
+  '
+  _mid.scss 1:43  @use
+  input.scss 1:1  root stylesheet
+
+<===> guarded_hide/error-libsass
+Error: Undefined variable.
+  ,
+1 | @forward "base" hide $value with ($value: $missing !default);
+  |                                           ^^^^^^^^
+  '
+  _mid.scss 1:43  @forward
+  ,
+1 | @forward "base" hide $value with ($value: $missing !default);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _mid.scss 1:1   @use
+  ,
+1 | @use "mid" with ($value: configured);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+
+
+<===>
+================================================================================
+<===> cached_side_effect/input.scss
+@use "source";
+@use "base";
+@use "base" as other with ($value: source.next());
+
+<===> cached_side_effect/_source.scss
+$count: 0;
+@function next() {
+  $count: $count + 1 !global;
+  @warn "step #{$count}";
+  @return $count;
+}
+
+<===> cached_side_effect/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> cached_side_effect/error
+WARNING: step 1
+    _source.scss 4:3  next()
+    input.scss 3:36   root stylesheet
+
+Error: This module was already loaded, so it can't be configured using "with".
+  ,
+2 | @use "base";
+  | =========== original load
+3 | @use "base" as other with ($value: source.next());
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ new load
+  '
+  input.scss 3:1  root stylesheet
+
+<===> cached_side_effect/error-libsass
+WARNING: step 1
+    _source.scss 4:3  next()
+    input.scss 3:36   @use
+    input.scss 3:1    root stylesheet
+
+Error: This module was already loaded, so it can't be configured using "with".
+  ,
+3 | @use "base" as other with ($value: source.next());
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:1  root stylesheet
+
+

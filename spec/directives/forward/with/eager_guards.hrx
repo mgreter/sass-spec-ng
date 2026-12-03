@@ -1,0 +1,86 @@
+<===> guarded_override/input.scss
+@use "mid" with ($value: configured);
+
+<===> guarded_override/_mid.scss
+@forward "base" with ($value: $missing !default);
+
+<===> guarded_override/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> guarded_override/output.css
+a {
+  value: configured;
+}
+
+<===>
+================================================================================
+<===> guarded_null/input.scss
+@use "mid" with ($value: null);
+
+<===> guarded_null/_mid.scss
+@forward "base" with ($value: fallback !default);
+
+<===> guarded_null/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> guarded_null/output.css
+a {
+  value: fallback;
+}
+
+<===>
+================================================================================
+<===> guarded_chain/input.scss
+@use "outer";
+
+<===> guarded_chain/_outer.scss
+@forward "mid" with ($value: outer !default);
+
+<===> guarded_chain/_mid.scss
+@forward "base" with ($value: $missing !default);
+
+<===> guarded_chain/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> guarded_chain/output.css
+a {
+  value: outer;
+}
+
+<===>
+================================================================================
+<===> guarded_prefix/input.scss
+@use "mid" with ($pre-value: configured);
+
+<===> guarded_prefix/_mid.scss
+@forward "base" as pre-* with ($value: $missing !default);
+
+<===> guarded_prefix/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> guarded_prefix/output.css
+a {
+  value: configured;
+}
+
+<===>
+================================================================================
+<===> guarded_show/input.scss
+@use "mid" with ($value: configured);
+
+<===> guarded_show/_mid.scss
+@forward "base" show $value with ($value: $missing !default);
+
+<===> guarded_show/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> guarded_show/output.css
+a {
+  value: configured;
+}
+

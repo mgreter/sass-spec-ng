@@ -1,0 +1,401 @@
+<===> duplicate/input.scss
+@use "source";
+@use "base" with ($value: source.next(first), $value: source.next(second));
+
+<===> duplicate/_source.scss
+$count: 0;
+@function next($value) {
+  $count: $count + 1 !global;
+  @warn "step #{$count}";
+  @return $value;
+}
+
+<===> duplicate/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> duplicate/error
+Error: The same variable may only be configured once.
+  ,
+2 | @use "base" with ($value: source.next(first), $value: source.next(second));
+  |                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:47  root stylesheet
+
+<===> duplicate/error-libsass
+Error: The same variable may only be configured once.
+  ,
+2 | @use "base" with ($value: source.next(first), $value: source.next(second));
+  |                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:47  root stylesheet
+
+
+<===>
+================================================================================
+<===> normalized_duplicate/input.scss
+@use "source";
+@use "base" with ($a-b: source.next(first), $a_b: source.next(second));
+
+<===> normalized_duplicate/_source.scss
+$count: 0;
+@function next($value) {
+  $count: $count + 1 !global;
+  @warn "step #{$count}";
+  @return $value;
+}
+
+<===> normalized_duplicate/_base.scss
+$a-b: fallback !default;
+
+<===> normalized_duplicate/error
+Error: The same variable may only be configured once.
+  ,
+2 | @use "base" with ($a-b: source.next(first), $a_b: source.next(second));
+  |                                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:45  root stylesheet
+
+<===> normalized_duplicate/error-libsass
+Error: The same variable may only be configured once.
+  ,
+2 | @use "base" with ($a-b: source.next(first), $a_b: source.next(second));
+  |                                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:45  root stylesheet
+
+
+<===>
+================================================================================
+<===> nested_guarded_null/input.scss
+@use "outer";
+
+<===> nested_guarded_null/_outer.scss
+@forward "mid" with ($value: outer !default);
+
+<===> nested_guarded_null/_mid.scss
+@forward "base" with ($value: null !default);
+
+<===> nested_guarded_null/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> nested_guarded_null/output.css
+a {
+  value: outer;
+}
+
+<===>
+================================================================================
+<===> cached_forward_guard/input.scss
+@use "base";
+@use "mid";
+
+<===> cached_forward_guard/_mid.scss
+@use "source";
+@forward "base" with ($value: source.next(guarded) !default);
+
+<===> cached_forward_guard/_source.scss
+$count: 0;
+@function next($value) {
+  $count: $count + 1 !global;
+  @warn "step #{$count}";
+  @return $value;
+}
+
+<===> cached_forward_guard/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> cached_forward_guard/error
+WARNING: step 1
+    _source.scss 4:3  next()
+    _mid.scss 2:31    @use
+    input.scss 2:1    root stylesheet
+
+Error: This module was already loaded, so it can't be configured using "with".
+  ,--> _mid.scss
+2 | @forward "base" with ($value: source.next(guarded) !default);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ new load
+  '
+  ,--> input.scss
+1 | @use "base";
+  | =========== original load
+  '
+  _mid.scss 2:1   @use
+  input.scss 2:1  root stylesheet
+
+<===> cached_forward_guard/error-libsass
+WARNING: step 1
+    _source.scss 4:3  next()
+    _mid.scss 2:31    @forward
+    _mid.scss 2:1     @use
+    input.scss 2:1    root stylesheet
+
+Error: This module was already loaded, so it can't be configured using "with".
+  ,
+2 | @forward "base" with ($value: source.next(guarded) !default);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _mid.scss 2:1   @use
+  ,
+2 | @use "mid";
+  | ^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet
+
+
+<===>
+================================================================================
+<===> missing_side_effect/input.scss
+@use "source";
+@use "missing" with ($value: source.next(value));
+
+<===> missing_side_effect/_source.scss
+$count: 0;
+@function next($value) {
+  $count: $count + 1 !global;
+  @warn "step #{$count}";
+  @return $value;
+}
+
+<===> missing_side_effect/error
+WARNING: step 1
+    _source.scss 4:3  next()
+    input.scss 2:30   root stylesheet
+
+Error: Can't find stylesheet to import.
+  ,
+2 | @use "missing" with ($value: source.next(value));
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet
+
+<===> missing_side_effect/error-libsass
+WARNING: step 1
+    _source.scss 4:3  next()
+    input.scss 2:30   @use
+    input.scss 2:1    root stylesheet
+
+Error: Can't find stylesheet to import.
+  ,
+2 | @use "missing" with ($value: source.next(value));
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet
+
+
+<===>
+================================================================================
+<===> repeated_import_guard_skipped/input.scss
+$value: first;
+@import "mid";
+$value: second;
+@import "mid";
+
+<===> repeated_import_guard_skipped/_mid.scss
+@forward "base" with ($value: $missing !default);
+
+<===> repeated_import_guard_skipped/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> repeated_import_guard_skipped/error
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | @import "mid";
+  |         ^^^^^
+  '
+    input.scss 2:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+4 | @import "mid";
+  |         ^^^^^
+  '
+    input.scss 4:9  root stylesheet
+
+Error: This module was already loaded, so it can't be configured using "with".
+  ,
+1 | @forward "base" with ($value: $missing !default);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ new load
+  | ================================================ original load
+  '
+  _mid.scss 1:1   @import
+  input.scss 4:9  root stylesheet
+
+<===> repeated_import_guard_skipped/error-libsass
+Error: This module was already loaded, so it can't be configured using "with".
+  ,
+1 | @forward "base" with ($value: $missing !default);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _mid.scss 1:1   @import
+  ,
+4 | @import "mid";
+  |         ^^^^^
+  '
+  input.scss 4:9  root stylesheet
+
+
+<===>
+================================================================================
+<===> repeated_import_fresh/input.scss
+@import "mid";
+@import "mid";
+
+<===> repeated_import_fresh/_mid.scss
+@use "source";
+@forward "base" with ($value: source.next(value) !default);
+
+<===> repeated_import_fresh/_source.scss
+$count: 0;
+@function next($value) {
+  $count: $count + 1 !global;
+  @warn "step #{$count}";
+  @return $value;
+}
+
+<===> repeated_import_fresh/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> repeated_import_fresh/error
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | @import "mid";
+  |         ^^^^^
+  '
+    input.scss 1:9  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | @import "mid";
+  |         ^^^^^
+  '
+    input.scss 2:9  root stylesheet
+
+WARNING: step 1
+    _source.scss 4:3  next()
+    _mid.scss 2:31    @import
+    input.scss 1:9    root stylesheet
+
+Error: This module was already loaded, so it can't be configured using "with".
+  ,
+2 | @forward "base" with ($value: source.next(value) !default);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ new load
+  | ========================================================== original load
+  '
+  _mid.scss 2:1   @import
+  input.scss 2:9  root stylesheet
+
+<===> repeated_import_fresh/error-libsass
+WARNING: step 1
+    _source.scss 4:3  next()
+    _mid.scss 2:31    @forward
+    _mid.scss 2:1     @import
+    input.scss 1:9    root stylesheet
+
+Error: This module was already loaded, so it can't be configured using "with".
+  ,
+2 | @forward "base" with ($value: source.next(value) !default);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _mid.scss 2:1   @import
+  ,
+2 | @import "mid";
+  |         ^^^^^
+  '
+  input.scss 2:9  root stylesheet
+
+
+<===>
+================================================================================
+<===> nested_prefix/input.scss
+@use "outer" with ($outer-inner-value: caller);
+
+<===> nested_prefix/_outer.scss
+@forward "mid" as outer-* with ($inner-value: outer !default);
+
+<===> nested_prefix/_mid.scss
+@forward "base" as inner-* with ($value: $missing !default);
+
+<===> nested_prefix/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> nested_prefix/output.css
+a {
+  value: caller;
+}
+
+<===>
+================================================================================
+<===> guarded_expression_null/input.scss
+@use "outer";
+
+<===> guarded_expression_null/_outer.scss
+@use "source";
+@forward "mid" with ($value: source.next(null) !default);
+
+<===> guarded_expression_null/_mid.scss
+@use "source";
+@forward "base" with ($value: source.next(inner) !default);
+
+<===> guarded_expression_null/_source.scss
+$count: 0;
+@function next($value) {
+  $count: $count + 1 !global;
+  @warn "step #{$count}";
+  @return $value;
+}
+
+<===> guarded_expression_null/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> guarded_expression_null/output.css
+a {
+  value: inner;
+}
+
+<===> guarded_expression_null/warning
+WARNING: step 1
+    _source.scss 4:3  next()
+    _outer.scss 2:30  @use
+    input.scss 1:1    root stylesheet
+
+WARNING: step 2
+    _source.scss 4:3  next()
+    _mid.scss 2:31    @forward
+    _outer.scss 2:1   @use
+    input.scss 1:1    root stylesheet
+
+
+<===> guarded_expression_null/warning-libsass
+WARNING: step 1
+    _source.scss 4:3  next()
+    _outer.scss 2:30  @forward
+    _outer.scss 2:1   @use
+    input.scss 1:1    root stylesheet
+
+WARNING: step 2
+    _source.scss 4:3  next()
+    _mid.scss 2:31    @forward
+    _mid.scss 2:1     @forward
+    _outer.scss 2:1   @use
+    input.scss 1:1    root stylesheet
+
+

@@ -1,0 +1,130 @@
+<===> root_global/input.scss
+$new: value !global;
+a {value: $new}
+
+<===> root_global/output.css
+a {
+  value: value;
+}
+
+<===> root_global/warning
+DEPRECATION WARNING [new-global]: As of Dart Sass 2.0.0, !global assignments won't be able to declare new variables.
+
+Since this assignment is at the root of the stylesheet, the !global flag is
+unnecessary and can safely be removed.
+
+  ,
+1 | $new: value !global;
+  | ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:1  root stylesheet
+
+
+<===> root_global/warning-libsass
+DEPRECATION WARNING [new-global] on line 1, column 1 of input.scss:
+As of LibSass 5.0.0, !global assignments won't be able to declare new variables.
+
+Since this assignment is at the root of the stylesheet, the !global flag is
+unnecessary and can safely be removed.
+
+  ,
+1 | $new: value !global;
+  | ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:1  root stylesheet
+
+
+<===>
+================================================================================
+<===> module_root_global/input.scss
+@use "base";
+
+<===> module_root_global/_base.scss
+$new: value !global;
+a {value: $new}
+
+<===> module_root_global/output.css
+a {
+  value: value;
+}
+
+<===> module_root_global/warning
+DEPRECATION WARNING [new-global]: As of Dart Sass 2.0.0, !global assignments won't be able to declare new variables.
+
+Since this assignment is at the root of the stylesheet, the !global flag is
+unnecessary and can safely be removed.
+
+  ,
+1 | $new: value !global;
+  | ^^^^^^^^^^^^^^^^^^^
+  '
+    _base.scss 1:1  @use
+    input.scss 1:1  root stylesheet
+
+
+<===> module_root_global/warning-libsass
+DEPRECATION WARNING [new-global] on line 1, column 1 of _base.scss:
+As of LibSass 5.0.0, !global assignments won't be able to declare new variables.
+
+Since this assignment is at the root of the stylesheet, the !global flag is
+unnecessary and can safely be removed.
+
+  ,
+1 | $new: value !global;
+  | ^^^^^^^^^^^^^^^^^^^
+  '
+    _base.scss 1:1  @use
+  ,
+1 | @use "base";
+  | ^^^^^^^^^^^
+  '
+    input.scss 1:1  root stylesheet
+
+
+<===>
+================================================================================
+<===> global_existing/input.scss
+$new: null;
+$new: value !global;
+a {value: $new}
+
+<===> global_existing/output.css
+a {
+  value: value;
+}
+
+<===>
+================================================================================
+<===> nested_global/input.scss
+a {$new: value !global; value: $new}
+
+<===> nested_global/output.css
+a {
+  value: value;
+}
+
+<===> nested_global/warning
+DEPRECATION WARNING [new-global]: As of Dart Sass 2.0.0, !global assignments won't be able to declare new variables.
+
+Recommendation: add `$new: null` at the stylesheet root.
+
+  ,
+1 | a {$new: value !global; value: $new}
+  |    ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:4  root stylesheet
+
+
+<===> nested_global/warning-libsass
+DEPRECATION WARNING [new-global] on line 1, column 4 of input.scss:
+As of LibSass 5.0.0, !global assignments won't be able to declare new variables.
+
+Recommendation: add `$new: null` at the stylesheet root.
+
+  ,
+1 | a {$new: value !global; value: $new}
+  |    ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:4  root stylesheet
+
+

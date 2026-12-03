@@ -1,0 +1,178 @@
+<===> use_snapshot/input.scss
+@use "source" as *;
+@use "base" with ($value: $source);
+
+<===> use_snapshot/_source.scss
+$source: original;
+
+<===> use_snapshot/_base.scss
+@use "source" as *;
+$source: changed !global;
+$value: fallback !default;
+a {value: $value}
+
+<===> use_snapshot/output.css
+a {
+  value: original;
+}
+
+<===>
+================================================================================
+<===> forward_snapshot/input.scss
+@use "mid";
+
+<===> forward_snapshot/_mid.scss
+@use "source" as *;
+@forward "base" with ($value: $source);
+
+<===> forward_snapshot/_source.scss
+$source: original;
+
+<===> forward_snapshot/_base.scss
+@use "source" as *;
+$source: changed !global;
+$value: fallback !default;
+a {value: $value}
+
+<===> forward_snapshot/output.css
+a {
+  value: original;
+}
+
+<===>
+================================================================================
+<===> guarded_snapshot/input.scss
+@use "mid";
+
+<===> guarded_snapshot/_mid.scss
+@use "source" as *;
+@forward "base" with ($value: $source !default);
+
+<===> guarded_snapshot/_source.scss
+$source: original;
+
+<===> guarded_snapshot/_base.scss
+@use "source" as *;
+$source: changed !global;
+$value: fallback !default;
+a {value: $value}
+
+<===> guarded_snapshot/output.css
+a {
+  value: original;
+}
+
+<===>
+================================================================================
+<===> chain_snapshot/input.scss
+@use "source" as *;
+@use "mid" with ($value: $source);
+
+<===> chain_snapshot/_mid.scss
+@forward "base";
+
+<===> chain_snapshot/_source.scss
+$source: original;
+
+<===> chain_snapshot/_base.scss
+@use "source" as *;
+$source: changed !global;
+$value: fallback !default;
+a {value: $value}
+
+<===> chain_snapshot/output.css
+a {
+  value: original;
+}
+
+<===>
+================================================================================
+<===> source_order/input.scss
+@use "source";
+@use "base" with ($z: source.next(), $a: source.next());
+
+<===> source_order/_source.scss
+$count: 0;
+@function next() {
+  $count: $count + 1 !global;
+  @warn "step #{$count}";
+  @return $count;
+}
+
+<===> source_order/_base.scss
+@use "source";
+$discard: source.next();
+$z: null !default;
+$a: null !default;
+a {z: $z; a: $a; count: source.$count}
+
+<===> source_order/output.css
+a {
+  z: 1;
+  a: 2;
+  count: 3;
+}
+
+<===> source_order/warning
+WARNING: step 1
+    _source.scss 4:3  next()
+    input.scss 2:23   root stylesheet
+
+WARNING: step 2
+    _source.scss 4:3  next()
+    input.scss 2:42   root stylesheet
+
+WARNING: step 3
+    _source.scss 4:3  next()
+    _base.scss 2:11   @use
+    input.scss 2:1    root stylesheet
+
+
+<===> source_order/warning-libsass
+WARNING: step 1
+    _source.scss 4:3  next()
+    input.scss 2:23   @use
+    input.scss 2:1    root stylesheet
+
+WARNING: step 2
+    _source.scss 4:3  next()
+    input.scss 2:42   @use
+    input.scss 2:1    root stylesheet
+
+WARNING: step 3
+    _source.scss 4:3  next()
+    _base.scss 2:11   @use
+    input.scss 2:1    root stylesheet
+
+
+<===>
+================================================================================
+<===> guarded_side_effect_skipped/input.scss
+@use "mid" with ($value: configured);
+
+<===> guarded_side_effect_skipped/_mid.scss
+@use "source";
+@forward "base" with ($value: source.next() !default);
+a {count: source.$count}
+
+<===> guarded_side_effect_skipped/_source.scss
+$count: 0;
+@function next() {
+  $count: $count + 1 !global;
+  @warn "step #{$count}";
+  @return $count;
+}
+
+<===> guarded_side_effect_skipped/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> guarded_side_effect_skipped/output.css
+a {
+  value: configured;
+}
+
+a {
+  count: 0;
+}
+
