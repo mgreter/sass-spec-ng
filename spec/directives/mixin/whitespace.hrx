@@ -223,6 +223,15 @@ Error: expected selector.
   input.sass 3:1  root stylesheet
 
 <===> error/include/before_using/sass/error-libsass
+WARNING on line 4, column 3 of input.sass:
+This selector doesn't have any properties and won't be rendered.
+
+  ,
+4 |   using ()
+  |   ^^^^^^^^
+  '
+    input.sass 4:3  root stylesheet
+
 Error: expected selector.
   ,
 4 |   using ()

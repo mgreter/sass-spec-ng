@@ -29,12 +29,22 @@ Error: This file is already being loaded.
   input.sass 1:8  root stylesheet
 
 <===> error/after_import/sass/error-libsass
+WARNING on line 2, column 1 of input.sass:
+This selector doesn't have any properties and won't be rendered.
+
+  ,
+2 | "a"
+  | ^^^
+  '
+    input.sass 2:1  root stylesheet
+
 Error: This file is already being loaded.
   ,
 1 | @import
   |        ^
   '
   input.sass 1:8  root stylesheet
+
 <===>
 ================================================================================
 <===> error/after_import_indented/sass/input.sass

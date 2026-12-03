@@ -23,6 +23,22 @@ Error: Plain CSS functions don't support keyword arguments.
   input.scss 3:12  root stylesheet
 
 <===> error-libsass
+DEPRECATION WARNING [call-string] on line 3, column 22 of input.scss:
+Passing a string to call() is deprecated and will be illegal in LibSass 5.0.0.
+
+Recommendation: call(get-function(missing))
+
+  ,
+3 |     color: meta.call(missing, $a: b);
+  |                      ^^^^^^^
+  '
+    input.scss 3:22  call()
+  ,
+3 |     color: meta.call(missing, $a: b);
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 3:12  root stylesheet
+
 Error: Plain CSS functions don't support keyword arguments.
   ,
 3 |     color: meta.call(missing, $a: b);

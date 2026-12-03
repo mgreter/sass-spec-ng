@@ -306,6 +306,15 @@ Error: expected more input.
   input.sass 3:5  root stylesheet
 
 <===> error/indented/unclosed_with_escape/error-libsass
+WARNING on line 3, column 1 of input.sass:
+This selector doesn't have any properties and won't be rendered.
+
+  ,
+3 | [a\b
+  | ^^^^
+  '
+    input.sass 3:1  root stylesheet
+
 Error: expected more input.
   ,
 3 | [a\b
@@ -336,6 +345,15 @@ Error: Expected identifier.
   input.sass 2:2  root stylesheet
 
 <===> error/indented/opening_only/error-libsass
+WARNING on line 2, column 1 of input.sass:
+This selector doesn't have any properties and won't be rendered.
+
+  ,
+2 | [
+  | ^
+  '
+    input.sass 2:1  root stylesheet
+
 Error: Expected identifier.
   ,
 2 | [

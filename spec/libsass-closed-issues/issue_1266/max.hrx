@@ -35,6 +35,39 @@ Error: blah is not a number.
   input.scss 4:8  root stylesheet
 
 <===> error-libsass
+DEPRECATION WARNING [call-string] on line 4, column 18 of input.scss:
+Passing a string to call() is deprecated and will be illegal in LibSass 5.0.0.
+
+Recommendation: call(get-function(max))
+
+  ,
+4 |   bar: meta.call(max, $foo...);
+  |                  ^^^
+  '
+    input.scss 4:18  call()
+  ,
+4 |   bar: meta.call(max, $foo...);
+  |        ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 4:8   root stylesheet
+
+DEPRECATION WARNING [global-builtin] on line 4, column 8 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use math.max instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+4 |   bar: meta.call(max, $foo...);
+  |        ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 4:8  call()
+  ,
+4 |   bar: meta.call(max, $foo...);
+  |        ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 4:8  root stylesheet
+
 Error: blah is not a number.
   ,
 2 | $foo: 1 2 3 blah 4;
