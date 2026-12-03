@@ -50,7 +50,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 4:3  root stylesheet
 
 <===> single_use/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $missing was not declared with !default in the @used module.
   ,
 4 |   $missing: 'c',
   |   ^^^^^^^^^^^^^
@@ -119,7 +119,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 4:3  root stylesheet
 
 <===> multi_use/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $missing was not declared with !default in the @used module.
   ,
 4 |   $missing: 'c',
   |   ^^^^^^^^^^^^^

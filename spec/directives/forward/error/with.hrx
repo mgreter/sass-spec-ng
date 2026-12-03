@@ -17,7 +17,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 1:1        root stylesheet
 
 <===> undefined/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $a was not declared with !default in the @used module.
   ,
 1 | @forward "upstream" with ($a: b);
   |                           ^^^^^
@@ -55,7 +55,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 1:1        root stylesheet
 
 <===> not_default/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $a was not declared with !default in the @used module.
   ,
 1 | @forward "upstream" with ($a: b);
   |                           ^^^^^
@@ -97,7 +97,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 1:1         root stylesheet
 
 <===> namespace/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $a was not declared with !default in the @used module.
   ,
 1 | @forward "midstream" with ($a: b);
   |                            ^^^^^
@@ -135,7 +135,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 1:1        root stylesheet
 
 <===> nested/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $a was not declared with !default in the @used module.
   ,
 1 | @forward "upstream" with ($a: b);
   |                           ^^^^^
@@ -667,7 +667,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 1:28  root stylesheet
 
 <===> through_forward/show/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $a was not declared with !default in the @used module.
   ,
 1 | @forward "midstream" with ($a: b);
   |                            ^^^^^
@@ -699,7 +699,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 1:28  root stylesheet
 
 <===> through_forward/hide/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $a was not declared with !default in the @used module.
   ,
 1 | @forward "midstream" with ($a: b);
   |                            ^^^^^
@@ -731,7 +731,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 1:28  root stylesheet
 
 <===> through_forward/as/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $a was not declared with !default in the @used module.
   ,
 1 | @forward "midstream" with ($a: b);
   |                            ^^^^^
@@ -763,7 +763,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 1:28  root stylesheet
 
 <===> through_forward/with/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $a was not declared with !default in the @used module.
   ,
 1 | @forward "midstream" with ($a: b);
   |                            ^^^^^

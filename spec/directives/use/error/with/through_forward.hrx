@@ -16,7 +16,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 1:19  root stylesheet
 
 <===> show/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $a was not declared with !default in the @used module.
   ,
 1 | @use "used" with ($a: b);
   |                   ^^^^^
@@ -48,7 +48,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 1:19  root stylesheet
 
 <===> hide/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $a was not declared with !default in the @used module.
   ,
 1 | @use "used" with ($a: b);
   |                   ^^^^^
@@ -80,7 +80,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 1:19  root stylesheet
 
 <===> as/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $a was not declared with !default in the @used module.
   ,
 1 | @use "used" with ($a: b);
   |                   ^^^^^
@@ -112,7 +112,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 1:19  root stylesheet
 
 <===> with/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $a was not declared with !default in the @used module.
   ,
 1 | @use "used" with ($a: b);
   |                   ^^^^^

@@ -123,7 +123,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 1:24  root stylesheet
 
 <===> error/through_use/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $x was not declared with !default in the @used module.
   ,
 1 | @use "midstream" with ($x: configured);
   |                        ^^^^^^^^^^^^^^
@@ -154,7 +154,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 1:24  root stylesheet
 
 <===> error/through_use_and_forward/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $x was not declared with !default in the @used module.
   ,
 1 | @use "midstream" with ($x: configured);
   |                        ^^^^^^^^^^^^^^

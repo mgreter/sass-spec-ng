@@ -39,7 +39,7 @@ WARNING: target evaluated
     _base.scss 1:1  @use
     input.scss 2:1  root stylesheet
 
-Error: This variable was not declared with !default in the @used module.
+Error: $unused was not declared with !default in the @used module.
   ,
 2 | @use "base" with ($unused: source.next());
   |                   ^^^^^^^^^^^^^^^^^^^^^^
@@ -73,7 +73,7 @@ Error: This variable was not declared with !default in the @used module.
   input.scss 1:1  root stylesheet
 
 <===> guarded_unused/error-libsass
-Error: This variable was not declared with !default in the @used module.
+Error: $absent was not declared with !default in the @used module.
   ,
 1 | @forward "base" with ($absent: configured !default);
   |                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
