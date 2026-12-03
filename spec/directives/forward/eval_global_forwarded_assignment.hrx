@@ -1,0 +1,29 @@
+<===> forwarded_existing/input.scss
+@use "facade";
+
+@include facade.update-theme();
+
+a {value: facade.current-theme()}
+
+<===> forwarded_existing/_facade.scss
+@forward "forwarder";
+@use "forwarder" as *;
+
+@mixin update-theme() {
+  $theme: changed !global;
+}
+
+<===> forwarded_existing/_forwarder.scss
+@forward "base";
+
+<===> forwarded_existing/_base.scss
+$theme: original !default;
+
+@function current-theme() {
+  @return $theme;
+}
+
+<===> forwarded_existing/output.css
+a {
+  value: changed;
+}

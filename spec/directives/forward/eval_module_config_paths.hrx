@@ -1,0 +1,66 @@
+<===> merged_forward/input.scss
+@use "facade";
+@use "midstream" with ($theme: configured);
+
+<===> merged_forward/_facade.scss
+@forward "upstream";
+
+<===> merged_forward/_midstream.scss
+@forward "facade";
+
+<===> merged_forward/_upstream.scss
+$theme: original !default;
+
+<===> merged_forward/error
+Error: This module was already loaded, so it can't be configured using "with".
+  ,--> _midstream.scss
+1 | @forward "facade";
+  | ^^^^^^^^^^^^^^^^^ new load
+  '
+  ,--> input.scss
+1 | @use "facade";
+  | ============= original load
+2 | @use "midstream" with ($theme: configured);
+  | ========================================== configuration
+  '
+  _midstream.scss 1:1  @use
+  input.scss 2:1       root stylesheet
+
+<===> merged_forward/error-libsass
+Error: This module was already loaded, so it can't be configured using "with".
+  ,
+1 | @forward "facade";
+  | ^^^^^^^^^^^^^^^^^
+  '
+  _midstream.scss 1:1  @use
+  ,
+2 | @use "midstream" with ($theme: configured);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1       root stylesheet
+
+<===>
+================================================================================
+<===> compatible_forward/input.scss
+@use "upstream";
+@use "facade" with ($theme: configured);
+
+<===> compatible_forward/_facade.scss
+$theme: facade default !default;
+@forward "upstream" as upstream-*;
+
+facade {value: $theme}
+
+<===> compatible_forward/_upstream.scss
+$theme: upstream default !default;
+
+upstream {value: $theme}
+
+<===> compatible_forward/output.css
+upstream {
+  value: upstream default;
+}
+
+facade {
+  value: configured;
+}
