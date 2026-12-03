@@ -1,0 +1,56 @@
+<===> root_copy/input.scss
+@outer {
+  a {
+    @inner {
+      @at-root (without: outer) {
+        color: red;
+      }
+    }
+  }
+}
+
+<===> root_copy/output.css
+@outer {
+  @inner {}
+}
+@inner {
+  a {
+    color: red;
+  }
+}
+
+<===>
+================================================================================
+<===> root_keyframes/input.scss
+@keyframes animation {
+  from {
+    @at-root (without: keyframes) {
+      a { color: red; }
+    }
+  }
+}
+
+<===> root_keyframes/output.css
+@keyframes animation {}
+from {
+  a {
+    color: red;
+  }
+}
+
+<===>
+================================================================================
+<===> root_keyframes_all/input.scss
+@keyframes animation {
+  from {
+    @at-root (without: all) {
+      a { color: red; }
+    }
+  }
+}
+
+<===> root_keyframes_all/output.css
+@keyframes animation {}
+a {
+  color: red;
+}

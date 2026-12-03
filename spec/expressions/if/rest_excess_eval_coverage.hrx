@@ -1,0 +1,43 @@
+<===> if_positional/input.scss
+a {b: if((true, yes, no, extra)...)}
+
+<===> if_positional/error
+DEPRECATION WARNING [if-function]: The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | a {b: if((true, yes, no, extra)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+Error: Only 3 arguments allowed, but 4 were passed.
+  ,--> input.scss
+1 | a {b: if((true, yes, no, extra)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ invocation
+  '
+  ,
+1 | @function if($condition, $if-true, $if-false) {
+  |           =================================== declaration
+  '
+  input.scss 1:7  root stylesheet
+
+<===> if_positional/error-libsass
+DEPRECATION WARNING [if-function] on line 1, column 7 of input.scss:
+The Sass if() syntax is deprecated in favor of the modern CSS syntax.
+
+More info: https://sass-lang.com/d/if-function
+
+  ,
+1 | a {b: if((true, yes, no, extra)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
+Error: Only 3 arguments allowed, but 4 were passed.
+  ,
+1 | a {b: if((true, yes, no, extra)...)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet

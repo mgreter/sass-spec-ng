@@ -1,0 +1,31 @@
+<===> decl_mixin_nested_custom/input.scss
+@mixin declare {
+  --x: y;
+}
+a {
+  font: {
+    @include declare;
+  }
+}
+
+<===> decl_mixin_nested_custom/error
+Error: Declarations whose names begin with "--" may not be nested.
+  ,
+2 |   --x: y;
+  |   ^^^^^^
+  '
+  input.scss 2:3  declare()
+  input.scss 6:5  root stylesheet
+
+<===> decl_mixin_nested_custom/error-libsass
+Error: Declarations whose names begin with "--" may not be nested.
+  ,
+2 |   --x: y;
+  |   ^^^^^^
+  '
+  input.scss 2:3  declare()
+  ,
+6 |     @include declare;
+  |     ^^^^^^^^^^^^^^^^
+  '
+  input.scss 6:5  root stylesheet

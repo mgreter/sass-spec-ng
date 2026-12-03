@@ -1,0 +1,31 @@
+<===> extend_mixin_decl/input.scss
+@mixin extend-target {
+  @extend .target;
+}
+a {
+  font: {
+    @include extend-target;
+  }
+}
+
+<===> extend_mixin_decl/error
+Error: @extend may only be used within style rules.
+  ,
+2 |   @extend .target;
+  |   ^^^^^^^^^^^^^^^
+  '
+  input.scss 2:3  extend-target()
+  input.scss 6:5  root stylesheet
+
+<===> extend_mixin_decl/error-libsass
+Error: @extend may only be used within style rules.
+  ,
+2 |   @extend .target;
+  |   ^^^^^^^^^^^^^^^
+  '
+  input.scss 2:3  extend-target()
+  ,
+6 |     @include extend-target;
+  |     ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 6:5  root stylesheet
