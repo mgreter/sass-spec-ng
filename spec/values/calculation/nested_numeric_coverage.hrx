@@ -1,0 +1,17 @@
+<===> hypot/input.scss
+a {x: hypot(3px, calc(4px + 1%))}
+
+<===> hypot/output.css
+a {
+  x: hypot(3px, 4px + 1%);
+}
+
+<===>
+================================================================================
+<===> calc_size/input.scss
+a {x: calc-size(3px, 2px)}
+
+<===> calc_size/output.css
+a {
+  x: calc-size(3px, 2px);
+}

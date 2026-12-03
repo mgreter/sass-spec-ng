@@ -1,0 +1,69 @@
+<===> addition/input.scss
+$x: unquote("abcd + ef");
+a {x: calc(calc(#{$x}) * 2)}
+
+<===> addition/output.css
+a {
+  x: calc((abcd + ef) * 2);
+}
+
+<===> addition/warning
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use string.unquote instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | $x: unquote("abcd + ef");
+  |     ^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:5  root stylesheet
+
+<===> addition/warning-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 5 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use string.unquote instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | $x: unquote("abcd + ef");
+  |     ^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:5  root stylesheet
+
+<===>
+================================================================================
+<===> division/input.scss
+$x: unquote("abc/def");
+a {x: calc(calc(#{$x}) * 2)}
+
+<===> division/output.css
+a {
+  x: calc((abc/def) * 2);
+}
+
+<===> division/warning
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use string.unquote instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | $x: unquote("abc/def");
+  |     ^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:5  root stylesheet
+
+<===> division/warning-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 5 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use string.unquote instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | $x: unquote("abc/def");
+  |     ^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:5  root stylesheet
