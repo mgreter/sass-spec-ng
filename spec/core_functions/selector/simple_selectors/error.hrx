@@ -1,0 +1,35 @@
+<===> complex/input.scss
+@use "sass:selector";
+
+a {b: selector.simple-selectors(".row > .cell")}
+
+<===> complex/error
+Error: $selector: expected selector.
+  ,
+1 | .row > .cell
+  |     ^
+  '
+  - 1:5  root stylesheet
+  ,
+3 | a {b: selector.simple-selectors(".row > .cell")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:7  root stylesheet
+
+<===> complex/error-libsass
+Error: $selector: expected selector.
+  ,
+3 | a {b: selector.simple-selectors(.row > .cell)}
+  |                                     ^
+  '
+  input.scss 3:37  simple-selectors()
+  ,
+3 | a {b: selector.simple-selectors(".row > .cell")}
+  |                                 ^^^^^^^^^^^^^^
+  '
+  input.scss 3:33  simple-selectors()
+  ,
+3 | a {b: selector.simple-selectors(".row > .cell")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:7   root stylesheet

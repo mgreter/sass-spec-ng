@@ -58,6 +58,18 @@ ab {
 
 <===>
 ================================================================================
+<===> suffix_id/input.scss
+#root {
+  &__icon {marker: nested}
+}
+
+<===> suffix_id/output.css
+#root__icon {
+  marker: nested;
+}
+
+<===>
+================================================================================
 <===> complex/simple_parent/input.scss
 a {
   b &.c {d: e}
