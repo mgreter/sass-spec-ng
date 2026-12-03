@@ -1,0 +1,105 @@
+<===> error/mixed_tabs_spaces/input.sass
+a
+ 	b: c
+
+<===> error/mixed_tabs_spaces/error
+Error: Tabs and spaces may not be mixed.
+  ,
+2 |      b: c
+  | ^^^^^
+  '
+  input.sass 2:1  root stylesheet
+
+<===> error/mixed_tabs_spaces/error-libsass
+Error: Tabs and spaces may not be mixed.
+  ,
+2 |      b: c
+  |      ^
+  '
+  input.sass 2:3  root stylesheet
+
+<===>
+================================================================================
+<===> error/spaces_then_tabs/input.sass
+a
+  b: c
+	d: e
+
+<===> error/spaces_then_tabs/error
+Error: Expected spaces, was tabs.
+  ,
+3 |     d: e
+  | ^^^^
+  '
+  input.sass 3:1  root stylesheet
+
+<===> error/spaces_then_tabs/error-libsass
+Error: Expected spaces, was tabs.
+  ,
+2 |   b: c
+  |       ^
+  '
+  input.sass 2:7  root stylesheet
+
+<===>
+================================================================================
+<===> error/tabs_then_spaces/input.sass
+a
+	b: c
+  d: e
+
+<===> error/tabs_then_spaces/error
+Error: Expected tabs, was spaces.
+  ,
+3 |   d: e
+  | ^^
+  '
+  input.sass 3:1  root stylesheet
+
+<===> error/tabs_then_spaces/error-libsass
+Error: Expected tabs, was spaces.
+  ,
+2 |     b: c
+  |         ^
+  '
+  input.sass 2:6  root stylesheet
+
+<===>
+================================================================================
+<===> error/expected_newline_after_declaration/input.sass
+a
+  b: c }
+
+<===> error/expected_newline_after_declaration/error
+Error: expected newline.
+  ,
+2 |   b: c }
+  |        ^
+  '
+  input.sass 2:8  root stylesheet
+
+<===>
+================================================================================
+<===> newlines/cr_before_cr/input.sass
+/* first  seconda  b: c
+
+<===> newlines/cr_before_cr/output.css
+/* first
+ *
+ * second */
+a {
+  b: c;
+}
+
+<===>
+================================================================================
+<===> newlines/cr_before_form_feed/input.sass
+/* first  seconda  b: c
+
+<===> newlines/cr_before_form_feed/output.css
+/* first
+ *
+ * second */
+a {
+  b: c;
+}
