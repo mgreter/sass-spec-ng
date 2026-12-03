@@ -1,0 +1,18 @@
+<===> single/input.scss
+@use "facade";
+
+a {
+  b: facade.$public;
+}
+
+<===> single/_facade.scss
+@forward "upstream" show $public;
+
+<===> single/_upstream.scss
+$public: value;
+$-private: hidden;
+
+<===> single/output.css
+a {
+  b: value;
+}
