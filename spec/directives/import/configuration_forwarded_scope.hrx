@@ -1,0 +1,40 @@
+<===> input.scss
+@use "middle" as *;
+$y: configured;
+@import "top";
+a {b: $x}
+
+<===> _leaf.scss
+$x: configured;
+
+<===> _middle.scss
+@forward "leaf";
+
+<===> _other.scss
+$y: default !default;
+a {c: $y}
+
+<===> _top.scss
+@forward "other";
+
+<===> output.css
+a {
+  c: configured;
+}
+
+a {
+  b: configured;
+}
+
+<===> warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+3 | @import "top";
+  |         ^^^^^
+  '
+    input.scss 3:9  root stylesheet
+
+<===> warning-libsass
