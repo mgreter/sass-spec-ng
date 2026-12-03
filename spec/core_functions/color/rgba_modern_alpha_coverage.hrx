@@ -1,0 +1,12 @@
+<===> input.scss
+a {x: rgba(color(display-p3 1 0 0), .5)}
+
+<===> error
+Error: $rgba: Expected color(display-p3 1 0 0) to be in the legacy RGB, HSL, or HWB color space.
+
+Recommendation: color.change(color(display-p3 1 0 0), $alpha: 0.5)
+  ,
+1 | a {x: rgba(color(display-p3 1 0 0), .5)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:7  root stylesheet

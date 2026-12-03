@@ -1,0 +1,8 @@
+<===> input.scss
+@use "sass:color";
+a {x: color.mix(hsl(200 100% 50%), hsl(10 100% 50%), $method: hsl increasing hue)}
+
+<===> output.css
+a {
+  x: hsl(285, 100%, 50%);
+}
