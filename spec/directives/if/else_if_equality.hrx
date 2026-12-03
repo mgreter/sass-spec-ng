@@ -1,0 +1,29 @@
+<===> false/input.scss
+$value: false;
+
+a {
+  @if $value == null {result: null}
+  @else if $value == false {result: false}
+  @else {result: other}
+}
+
+<===> false/output.css
+a {
+  result: false;
+}
+
+<===>
+================================================================================
+<===> map/input.scss
+$value: (a: 1, b: 2);
+
+a {
+  @if $value == null {result: null}
+  @else if $value == false {result: false}
+  @else {result: other}
+}
+
+<===> map/output.css
+a {
+  result: other;
+}
