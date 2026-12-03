@@ -1,0 +1,19 @@
+<===> equal_hue/input.scss
+@use "sass:color";
+a {b: color.mix(hsl(20deg 70% 40% / .4), hsl(20deg 70% 40% / .4), 35%, $method: hsl longer hue)}
+
+<===> equal_hue/output.css
+a {
+  b: hsla(146, 70%, 40%, 0.4);
+}
+
+<===>
+================================================================================
+<===> missing_alpha/input.scss
+@use "sass:color";
+a {b: color.mix(color(display-p3 none .2 .7 / none), color(display-p3 .8 none .1 / .8), 40%, $method: display-p3)}
+
+<===> missing_alpha/output.css
+a {
+  b: color(display-p3 0.88 0.22 0.41 / 0.8);
+}
