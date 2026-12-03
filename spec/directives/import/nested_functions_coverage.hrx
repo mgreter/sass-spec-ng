@@ -1,0 +1,29 @@
+<===> input.scss
+a {
+  @import "other";
+  x: one();
+  y: two();
+}
+
+<===> _other.scss
+@function one() {@return 1}
+@function two() {@return 2}
+
+<===> output.css
+a {
+  x: 1;
+  y: 2;
+}
+
+<===> warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 |   @import "other";
+  |           ^^^^^^^
+  '
+    input.scss 2:11  root stylesheet
+
+<===> warning-libsass
