@@ -71,6 +71,18 @@ Error: $color: 1 is not a color.
   input.scss 1:7  root stylesheet
 
 <===> type/color/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: adjust-hue(1, 2)}
+  |       ^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $color: 1 is not a color.
   ,
 1 | a {b: adjust-hue(1, 2)}
@@ -108,6 +120,18 @@ Error: $degrees: blue is not a number.
   input.scss 1:7  root stylesheet
 
 <===> type/hue/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: adjust-hue(red, blue)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $degrees: blue is not a number.
   ,
 1 | a {b: adjust-hue(red, blue)}
@@ -145,6 +169,18 @@ Error: adjust-hue() is only supported for legacy colors. Please use color.adjust
   input.scss 1:7  root stylesheet
 
 <===> non_legacy/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: adjust-hue(lch(0% 0 0deg), 10deg)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: adjust-hue() is only supported for legacy colors. Please use color.adjust() instead with an explicit $space
 argument.
   ,

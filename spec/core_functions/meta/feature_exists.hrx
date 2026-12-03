@@ -333,6 +333,17 @@ Error: $feature: 1 is not a string.
   input.scss 2:7  root stylesheet
 
 <===> error/type/error-libsass
+DEPRECATION WARNING [feature-exists] on line 2, column 7 of input.scss:
+The feature-exists() function is deprecated.
+
+More info: https://sass-lang.com/d/feature-exists
+
+  ,
+2 | a {b: meta.feature-exists(1)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
 Error: $feature: 1 is not a string.
   ,
 2 | a {b: meta.feature-exists(1)}

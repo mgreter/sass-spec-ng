@@ -503,6 +503,18 @@ Error: $color: 1 is not a color.
   input.scss 1:7  root stylesheet
 
 <===> error/type/color/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: lighten(1, 2)}
+  |       ^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $color: 1 is not a color.
   ,
 1 | a {b: lighten(1, 2)}
@@ -540,6 +552,18 @@ Error: $amount: blue is not a number.
   input.scss 1:7  root stylesheet
 
 <===> error/type/lightness/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: lighten(red, blue)}
+  |       ^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $amount: blue is not a number.
   ,
 1 | a {b: lighten(red, blue)}
@@ -577,6 +601,18 @@ Error: $amount: Expected -0.001 to be within 0 and 100.
   input.scss 1:7  root stylesheet
 
 <===> error/bounds/too_low/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: lighten(red, -0.001)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $amount: Expected -0.001 to be within 0 and 100.
   ,
 1 | a {b: lighten(red, -0.001)}
@@ -614,6 +650,18 @@ Error: $amount: Expected 100.001 to be within 0 and 100.
   input.scss 1:7  root stylesheet
 
 <===> error/bounds/too_high/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: lighten(red, 100.001)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $amount: Expected 100.001 to be within 0 and 100.
   ,
 1 | a {b: lighten(red, 100.001)}
@@ -651,6 +699,18 @@ Error: lighten() is only supported for legacy colors. Please use color.adjust() 
   input.scss 1:7  root stylesheet
 
 <===> error/non_legacy/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: lighten(color(srgb 0 0 0), 10%)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: lighten() is only supported for legacy colors. Please use color.adjust() instead with an explicit $space argument.
   ,
 1 | a {b: lighten(color(srgb 0 0 0), 10%)}

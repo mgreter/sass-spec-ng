@@ -21,6 +21,18 @@ Error: $amount: Expected -0.001 to be within 0 and 100.
   input.scss 1:7  root stylesheet
 
 <===> too_low/lighten/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: lighten(red, -0.001)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $amount: Expected -0.001 to be within 0 and 100.
   ,
 1 | a {b: lighten(red, -0.001)}
@@ -58,6 +70,18 @@ Error: $amount: Expected -0.001 to be within 0 and 100.
   input.scss 1:7  root stylesheet
 
 <===> too_low/darken/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: darken(red, -0.001)}
+  |       ^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $amount: Expected -0.001 to be within 0 and 100.
   ,
 1 | a {b: darken(red, -0.001)}
@@ -95,6 +119,18 @@ Error: $amount: Expected -0.001 to be within 0 and 100.
   input.scss 1:7  root stylesheet
 
 <===> too_low/saturate/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: saturate(red, -0.001)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $amount: Expected -0.001 to be within 0 and 100.
   ,
 1 | a {b: saturate(red, -0.001)}
@@ -132,6 +168,18 @@ Error: $amount: Expected -0.001 to be within 0 and 100.
   input.scss 1:7  root stylesheet
 
 <===> too_low/desaturate/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: desaturate(red, -0.001)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $amount: Expected -0.001 to be within 0 and 100.
   ,
 1 | a {b: desaturate(red, -0.001)}
@@ -169,6 +217,18 @@ Error: $amount: Expected -0.001 to be within 0 and 1.
   input.scss 1:7  root stylesheet
 
 <===> too_low/fade_in/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: fade-in(red, -0.001)}
+  |       ^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $amount: Expected -0.001 to be within 0 and 1.
   ,
 1 | a {b: fade-in(red, -0.001)}
@@ -206,6 +266,18 @@ Error: $amount: Expected -0.001 to be within 0 and 1.
   input.scss 1:7  root stylesheet
 
 <===> too_low/fade_out/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.adjust instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: fade-out(red, -0.001)}
+  |       ^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $amount: Expected -0.001 to be within 0 and 1.
   ,
 1 | a {b: fade-out(red, -0.001)}

@@ -86,6 +86,18 @@ Error: $color: c is not a color.
   input.scss 1:7  root stylesheet
 
 <===> global/type/color/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.invert instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: invert(c)}
+  |       ^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $color: c is not a color.
   ,
 1 | a {b: invert(c)}
@@ -123,6 +135,18 @@ Error: $red: Because the CSS working group is still deciding on the best behavio
   input.scss 1:7  root stylesheet
 
 <===> missing/legacy/same/implicit/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.invert instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: invert(rgb(none 10 20))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $red: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support
 modifying missing channels (color: rgb(none 10 20)).
   ,
@@ -130,6 +154,7 @@ modifying missing channels (color: rgb(none 10 20)).
   |       ^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> missing/legacy/same/explicit/input.scss
@@ -155,6 +180,18 @@ Error: $lightness: Because the CSS working group is still deciding on the best b
   input.scss 1:7  root stylesheet
 
 <===> missing/legacy/same/explicit/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.invert instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: invert(hsl(0 40% none), $space: hsl)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $lightness: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support
 modifying missing channels (color: hsl(0deg 40% none)).
   ,
@@ -162,6 +199,7 @@ modifying missing channels (color: hsl(0deg 40% none)).
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> missing/legacy/same/hwb_hue/input.scss
@@ -187,6 +225,18 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   input.scss 1:7  root stylesheet
 
 <===> missing/legacy/same/hwb_hue/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.invert instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: invert(hwb(none 10% 20%), $space: hwb)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $hue: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support
 modifying missing channels (color: hwb(none 10% 20%)).
   ,
@@ -194,6 +244,7 @@ modifying missing channels (color: hwb(none 10% 20%)).
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> missing/legacy/analogous/input.scss
@@ -219,6 +270,18 @@ Error: $y: Because the CSS working group is still deciding on the best behavior,
   input.scss 1:7  root stylesheet
 
 <===> missing/legacy/analogous/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.invert instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: invert(rgb(10 none 20), $space: xyz)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $y: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support modifying
 missing channels (color: color(xyz 0.0025142545 none 0.0067080366)).
   ,
@@ -226,6 +289,7 @@ missing channels (color: color(xyz 0.0025142545 none 0.0067080366)).
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> missing/legacy/powerless/input.scss
@@ -251,6 +315,18 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   input.scss 1:7  root stylesheet
 
 <===> missing/legacy/powerless/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.invert instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: invert(grey, $space: hsl)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $hue: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support
 modifying missing channels (color: hsl(none 0% 50.1960784314%)).
   ,
@@ -258,6 +334,7 @@ modifying missing channels (color: hsl(none 0% 50.1960784314%)).
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> missing/modern/same/input.scss
@@ -283,6 +360,18 @@ Error: $red: Because the CSS working group is still deciding on the best behavio
   input.scss 1:7  root stylesheet
 
 <===> missing/modern/same/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.invert instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: invert(color(srgb none 0.1 0.2), $space: srgb)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $red: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support
 modifying missing channels (color: color(srgb none 0.1 0.2)).
   ,
@@ -290,6 +379,7 @@ modifying missing channels (color: color(srgb none 0.1 0.2)).
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> missing/modern/analogous/input.scss
@@ -315,6 +405,18 @@ Error: $y: Because the CSS working group is still deciding on the best behavior,
   input.scss 1:7  root stylesheet
 
 <===> missing/modern/analogous/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.invert instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: invert(color(rec2020 0.1 none 0.2), $space: xyz)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $y: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support modifying
 missing channels (color: color(xyz 0.0060843403 none 0.022293654)).
   ,
@@ -322,6 +424,7 @@ missing channels (color: color(xyz 0.0060843403 none 0.022293654)).
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> missing/modern/powerless/input.scss
@@ -347,6 +450,18 @@ Error: $hue: Because the CSS working group is still deciding on the best behavio
   input.scss 1:7  root stylesheet
 
 <===> missing/modern/powerless/error-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.invert instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | a {b: invert(color(rec2020 0.4 0.4 0.4), $space: lch)}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:7  root stylesheet
+
 Error: $hue: Because the CSS working group is still deciding on the best behavior, Sass doesn't currently support
 modifying missing channels (color: lch(39.7321737367% 0 none)).
   ,
@@ -354,6 +469,7 @@ modifying missing channels (color: lch(39.7321737367% 0 none)).
   |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 1:7  root stylesheet
+
 <===>
 ================================================================================
 <===> type/color/input.scss
