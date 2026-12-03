@@ -1,0 +1,14 @@
+<===> input.scss
+@use "other.css";
+
+<===> other.css
+:root {
+  --payload: {a: [b, c]; d: "e;f"};
+  color: var(--ink, rgb(1 2 3));
+}
+
+<===> output.css
+:root {
+  --payload: {a: [b, c]; d: "e;f"};
+  color: var(--ink, rgb(1 2 3));
+}

@@ -1,0 +1,14 @@
+<===> input.scss
+@use "other.css";
+
+<===> other.css
+@supports ((display: grid) or (display: flex)) and (color: color(display-p3 1 0 0)) {
+  .s {color: red}
+}
+
+<===> output.css
+@supports ((display: grid) or (display: flex)) and (color: color(display-p3 1 0 0)) {
+  .s {
+    color: red;
+  }
+}
