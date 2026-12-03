@@ -1,0 +1,21 @@
+<===> double_prefix/input.scss
+@use "facade";
+.p0183 { value: facade.$mid-api-public; }
+
+<===> double_prefix/_base.scss
+$public: rgb(1, 2, 3);
+$hidden: secret;
+$theme: fallback !default;
+@function get-value() { @return $public; }
+@mixin emit() { value: $public; }
+
+<===> double_prefix/_facade.scss
+@forward "middle" as mid-*;
+
+<===> double_prefix/_middle.scss
+@forward "base" as api-*;
+
+<===> double_prefix/output.css
+.p0183 {
+  value: rgb(1, 2, 3);
+}

@@ -1,0 +1,47 @@
+<===> missing_caller_fallback/input.scss
+$seed: blue;
+@use "module";
+.p0670 { value: module.read(); }
+
+<===> missing_caller_fallback/_module.scss
+@function read() { @return $seed; }
+
+<===> missing_caller_fallback/error
+Error: Undefined variable.
+  ╷
+1 │ @function read() { @return $seed; }
+  │                            ^^^^^
+  ╵
+  _module.scss 1:28  read()
+  input.scss 3:17    root stylesheet
+
+<===> missing_caller_fallback/error-libsass
+Error: Undefined variable.
+  ,
+1 | @function read() { @return $seed; }
+  |                            ^^^^^
+  '
+  _module.scss 1:28  read()
+  ,
+3 | .p0670 { value: module.read(); }
+  |                 ^^^^^^^^^^^^^
+  '
+  input.scss 3:17    root stylesheet
+
+
+<===>
+================================================================================
+<===> module_global/input.scss
+$seed: currentColor;
+@use "module";
+.p0669 { value: module.read(); }
+
+<===> module_global/_module.scss
+$seed: red;
+@function read() { @return $seed; }
+@mixin emit() { value: $seed; }
+
+<===> module_global/output.css
+.p0669 {
+  value: red;
+}
