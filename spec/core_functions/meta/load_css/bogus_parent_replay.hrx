@@ -1,0 +1,66 @@
+<===> double_leading/input.scss
+@use "sass:meta";
+
+> > .parent {
+  @include meta.load-css("other");
+}
+
+<===> double_leading/_other.scss
+.child { color: red; }
+
+<===> double_leading/output.css
+
+<===> double_leading/warning-libsass
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of _other.scss:
+The selector "> > .parent .child" is invalid CSS.
+It will be omitted from the generated CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | .child { color: red; }
+  | ^^^^^^
+  '
+    _other.scss 1:1  load-css()
+  ,
+4 |   @include meta.load-css("other");
+  |   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 4:3   root stylesheet
+
+
+<===>
+================================================================================
+<===> leading/input.scss
+@use "sass:meta";
+
+> .parent {
+  @include meta.load-css("other");
+}
+
+<===> leading/_other.scss
+.child { color: red; }
+
+<===> leading/output.css
+> .parent .child {
+  color: red;
+}
+
+<===> leading/warning-libsass
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of _other.scss:
+The selector "> .parent .child" is invalid CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | .child { color: red; }
+  | ^^^^^^
+  '
+    _other.scss 1:1  load-css()
+  ,
+4 |   @include meta.load-css("other");
+  |   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 4:3   root stylesheet

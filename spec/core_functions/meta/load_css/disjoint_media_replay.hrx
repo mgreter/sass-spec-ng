@@ -1,0 +1,19 @@
+<===> disjoint_media/input.scss
+@use "sass:meta";
+
+@media print {
+  .visible { color: green; }
+  @include meta.load-css("other");
+}
+
+<===> disjoint_media/_other.scss
+@media not print {
+  .hidden { color: red; }
+}
+
+<===> disjoint_media/output.css
+@media print {
+  .visible {
+    color: green;
+  }
+}

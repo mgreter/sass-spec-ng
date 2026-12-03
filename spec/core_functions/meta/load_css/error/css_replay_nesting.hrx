@@ -1,0 +1,225 @@
+<===> keyframes_style/input.scss
+@use "sass:meta";
+
+@keyframes spin {
+  from {
+    @include meta.load-css("other");
+  }
+}
+
+<===> keyframes_style/_other.scss
+.child { color: red; }
+
+<===> keyframes_style/error
+Error: Style rules may not be used within keyframe blocks.
+  ,
+1 | .child { color: red; }
+  | ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _other.scss 1:1  load-css()
+  input.scss 5:5   root stylesheet
+
+<===> keyframes_style/error-libsass
+Error: Style rules may not be used within keyframe blocks.
+  ,
+1 | .child { color: red; }
+  | ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _other.scss 1:1  load-css()
+  ,
+5 |     @include meta.load-css("other");
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 5:5   root stylesheet
+
+<===>
+================================================================================
+<===> nested_at_rule/input.scss
+@use "sass:meta";
+
+a {
+  font: {
+    @include meta.load-css("other");
+  }
+}
+
+<===> nested_at_rule/_other.scss
+@foo test {
+  .child { color: red; }
+}
+
+<===> nested_at_rule/error
+Error: At-rules may not be used within nested declarations.
+  ,
+1 | / @foo test {
+2 | |   .child { color: red; }
+3 | \ }
+  '
+  _other.scss 1:1  load-css()
+  input.scss 5:5   root stylesheet
+
+<===> nested_at_rule/error-libsass
+Error: At-rules may not be used within nested declarations.
+  ,
+1 | / @foo test {
+2 | |   .child { color: red; }
+3 | \ }
+  '
+  _other.scss 1:1  load-css()
+  ,
+5 |     @include meta.load-css("other");
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 5:5   root stylesheet
+
+<===>
+================================================================================
+<===> nested_childless_at_rule/input.scss
+@use "sass:meta";
+
+a {
+  font: {
+    @include meta.load-css("other");
+  }
+}
+
+<===> nested_childless_at_rule/_other.scss
+@foo test;
+
+<===> nested_childless_at_rule/error
+Error: At-rules may not be used within nested declarations.
+  ,
+1 | @foo test;
+  | ^^^^^^^^^
+  '
+  _other.scss 1:1  load-css()
+  input.scss 5:5   root stylesheet
+
+<===> nested_childless_at_rule/error-libsass
+Error: At-rules may not be used within nested declarations.
+  ,
+1 | @foo test;
+  | ^^^^^^^^^
+  '
+  _other.scss 1:1  load-css()
+  ,
+5 |     @include meta.load-css("other");
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 5:5   root stylesheet
+
+<===>
+================================================================================
+<===> nested_media/input.scss
+@use "sass:meta";
+
+a {
+  font: {
+    @include meta.load-css("other");
+  }
+}
+
+<===> nested_media/_other.scss
+@media screen {
+  .child { color: red; }
+}
+
+<===> nested_media/error
+Error: Media rules may not be used within nested declarations.
+  ,
+1 | / @media screen {
+2 | |   .child { color: red; }
+3 | \ }
+  '
+  _other.scss 1:1  load-css()
+  input.scss 5:5   root stylesheet
+
+<===> nested_media/error-libsass
+Error: Media rules may not be used within nested declarations.
+  ,
+1 | / @media screen {
+2 | |   .child { color: red; }
+3 | \ }
+  '
+  _other.scss 1:1  load-css()
+  ,
+5 |     @include meta.load-css("other");
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 5:5   root stylesheet
+
+<===>
+================================================================================
+<===> nested_style/input.scss
+@use "sass:meta";
+
+a {
+  font: {
+    @include meta.load-css("other");
+  }
+}
+
+<===> nested_style/_other.scss
+.child { color: red; }
+
+<===> nested_style/error
+Error: Style rules may not be used within nested declarations.
+  ,
+1 | .child { color: red; }
+  | ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _other.scss 1:1  load-css()
+  input.scss 5:5   root stylesheet
+
+<===> nested_style/error-libsass
+Error: Style rules may not be used within nested declarations.
+  ,
+1 | .child { color: red; }
+  | ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _other.scss 1:1  load-css()
+  ,
+5 |     @include meta.load-css("other");
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 5:5   root stylesheet
+
+<===>
+================================================================================
+<===> nested_supports/input.scss
+@use "sass:meta";
+
+a {
+  font: {
+    @include meta.load-css("other");
+  }
+}
+
+<===> nested_supports/_other.scss
+@supports (display: grid) {
+  .child { color: red; }
+}
+
+<===> nested_supports/error
+Error: Supports rules may not be used within nested declarations.
+  ,
+1 | / @supports (display: grid) {
+2 | |   .child { color: red; }
+3 | \ }
+  '
+  _other.scss 1:1  load-css()
+  input.scss 5:5   root stylesheet
+
+<===> nested_supports/error-libsass
+Error: Supports rules may not be used within nested declarations.
+  ,
+1 | / @supports (display: grid) {
+2 | |   .child { color: red; }
+3 | \ }
+  '
+  _other.scss 1:1  load-css()
+  ,
+5 |     @include meta.load-css("other");
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 5:5   root stylesheet

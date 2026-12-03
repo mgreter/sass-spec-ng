@@ -1,0 +1,22 @@
+<===> input.scss
+@use "sass:meta";
+
+@include meta.load-css("other");
+
+<===> other.css
+.outer {
+  .inner {
+    @media screen {
+      color: red;
+    }
+  }
+}
+
+<===> output.css
+.outer {
+  .inner {
+    @media screen {
+      color: red;
+    }
+  }
+}

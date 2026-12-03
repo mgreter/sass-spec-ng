@@ -1,0 +1,140 @@
+<===> leading/input.scss
+@use "sass:meta";
+
+@include meta.load-css("other");
+
+<===> leading/_other.scss
+> .child { color: red; }
+
+<===> leading/output.css
+> .child {
+  color: red;
+}
+
+<===> leading/warning
+DEPRECATION WARNING [bogus-combinators]: The selector "> .child" is invalid CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | > .child { color: red; }
+  | ^^^^^^^^
+  '
+    _other.scss 1:1  load-css()
+    input.scss 3:1   root stylesheet
+
+<===> leading/warning-libsass
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of _other.scss:
+The selector "> .child" is invalid CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | > .child { color: red; }
+  | ^^^^^^^^
+  '
+    _other.scss 1:1  load-css()
+  ,
+3 | @include meta.load-css("other");
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 3:1   root stylesheet
+
+Additionally, one similar warning was suppressed!
+
+<===>
+================================================================================
+<===> repeated/input.scss
+@use "sass:meta";
+
+@include meta.load-css("other");
+
+<===> repeated/_other.scss
+.child > > .inner { color: red; }
+
+<===> repeated/output.css
+
+<===> repeated/warning
+DEPRECATION WARNING [bogus-combinators]: The selector ".child > > .inner" is invalid CSS. It will be omitted from the generated CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | .child > > .inner { color: red; }
+  | ^^^^^^^^^^^^^^^^^
+  '
+    _other.scss 1:1  load-css()
+    input.scss 3:1   root stylesheet
+
+<===> repeated/warning-libsass
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of _other.scss:
+The selector ".child > > .inner" is invalid CSS.
+It will be omitted from the generated CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | .child > > .inner { color: red; }
+  | ^^^^^^^^^^^^^^^^^
+  '
+    _other.scss 1:1  load-css()
+  ,
+3 | @include meta.load-css("other");
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 3:1   root stylesheet
+
+Additionally, one similar warning was suppressed!
+
+<===>
+================================================================================
+<===> trailing/input.scss
+@use "sass:meta";
+
+@include meta.load-css("other");
+
+<===> trailing/_other.scss
+.child > { color: red; }
+
+<===> trailing/output.css
+
+<===> trailing/warning
+DEPRECATION WARNING [bogus-combinators]: The selector ".child >" is only valid for nesting and shouldn't
+have children other than style rules. It will be omitted from the generated CSS.
+This will be an error in Dart Sass 2.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | .child > { color: red; }
+  | ^^^^^^^^ invalid selector
+  |            ========== this is not a style rule
+  '
+    _other.scss 1:1  load-css()
+    input.scss 3:1   root stylesheet
+
+<===> trailing/warning-libsass
+DEPRECATION WARNING [bogus-combinators] on line 1, column 1 of _other.scss:
+The selector ".child >" is only valid for nesting
+It shouldn't have children other than style rules.
+It will be omitted from the generated CSS.
+This will be an error in LibSass 5.0.0.
+
+More info: https://sass-lang.com/d/bogus-combinators
+
+  ,
+1 | .child > { color: red; }
+  | ^^^^^^^^
+  '
+    _other.scss 1:1  load-css()
+  ,
+3 | @include meta.load-css("other");
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 3:1   root stylesheet
+
+Additionally, one similar warning was suppressed!
