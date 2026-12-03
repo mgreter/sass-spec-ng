@@ -3,16 +3,22 @@ a {
   @import "other";
   x: one();
   y: two();
+  @include first;
+  @include second;
 }
 
 <===> _other.scss
-@function one() {@return 1}
-@function two() {@return 2}
+@function one() { @return 1; }
+@function two() { @return 2; }
+@mixin first { first: 3; }
+@mixin second { second: 4; }
 
 <===> output.css
 a {
   x: 1;
   y: 2;
+  first: 3;
+  second: 4;
 }
 
 <===> warning
@@ -27,3 +33,138 @@ More info and automated migrator: https://sass-lang.com/d/import
     input.scss 2:11  root stylesheet
 
 <===> warning-libsass
+
+
+<===> overrides/input.scss
+a {
+  @import "other";
+  before: one();
+  before-two: two();
+  @include first;
+  @include second;
+  @import "later";
+  after: one();
+  after-two: two();
+  extra: three();
+  @include first;
+  @include second;
+  @include third;
+}
+
+<===> overrides/_other.scss
+@function one() { @return 1; }
+@function two() { @return 2; }
+@mixin first { first: 3; }
+@mixin second { second: 4; }
+
+<===> overrides/_later.scss
+@function one() { @return 10; }
+@function three() { @return 30; }
+@mixin first { first: 30; }
+@mixin third { third: 40; }
+
+<===> overrides/output.css
+a {
+  before: 1;
+  before-two: 2;
+  first: 3;
+  second: 4;
+  after: 10;
+  after-two: 2;
+  extra: 30;
+  first: 30;
+  second: 4;
+  third: 40;
+}
+
+<===> overrides/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 |   @import "other";
+  |           ^^^^^^^
+  '
+    input.scss 2:11  root stylesheet
+
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+7 |   @import "later";
+  |           ^^^^^^^
+  '
+    input.scss 7:11  root stylesheet
+
+<===> overrides/warning-libsass
+
+
+<===> at-root/input.scss
+a {
+  @at-root {
+    b {
+      @import "other";
+      value: one();
+      @include first;
+    }
+  }
+}
+
+<===> at-root/_other.scss
+@function one() { @return 1; }
+@mixin first { first: 3; }
+
+<===> at-root/output.css
+b {
+  value: 1;
+  first: 3;
+}
+
+<===> at-root/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+4 |       @import "other";
+  |               ^^^^^^^
+  '
+    input.scss 4:15  root stylesheet
+
+<===> at-root/warning-libsass
+
+
+<===> content/input.scss
+@mixin wrapper { @content; }
+@include wrapper {
+  a {
+    @import "other";
+    value: one();
+    @include first;
+  }
+}
+
+<===> content/_other.scss
+@function one() { @return 1; }
+@mixin first { first: 3; }
+
+<===> content/output.css
+a {
+  value: 1;
+  first: 3;
+}
+
+<===> content/warning
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+4 |     @import "other";
+  |             ^^^^^^^
+  '
+    input.scss 4:13  root stylesheet
+
+<===> content/warning-libsass
