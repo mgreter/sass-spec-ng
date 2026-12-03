@@ -8,10 +8,10 @@ $seed: blue;
 
 <===> missing_caller_fallback/error
 Error: Undefined variable.
-  ╷
-1 │ @function read() { @return $seed; }
-  │                            ^^^^^
-  ╵
+  ,
+1 | @function read() { @return $seed; }
+  |                            ^^^^^
+  '
   _module.scss 1:28  read()
   input.scss 3:17    root stylesheet
 
