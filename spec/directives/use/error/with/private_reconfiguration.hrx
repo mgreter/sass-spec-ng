@@ -1,0 +1,53 @@
+<===> input.scss
+@use "theme" with ($-secret: navy);
+@use "theme" as again with ($-secret: teal);
+
+<===> _theme.scss
+$-secret: red !default;
+
+<===> error
+DEPRECATION WARNING [with-private]: Configuring private variables is deprecated.
+This will be an error in Dart Sass 2.0.0.
+
+  ,
+1 | @use "theme" with ($-secret: navy);
+  |                    ^^^^^^^^
+  '
+    input.scss 1:20  root stylesheet
+
+DEPRECATION WARNING [with-private]: Configuring private variables is deprecated.
+This will be an error in Dart Sass 2.0.0.
+
+  ,
+2 | @use "theme" as again with ($-secret: teal);
+  |                             ^^^^^^^^
+  '
+    input.scss 2:29  root stylesheet
+
+Error: This module was already loaded, so it can't be configured using "with".
+  ,
+1 | @use "theme" with ($-secret: navy);
+  | ================================== original load
+2 | @use "theme" as again with ($-secret: teal);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ new load
+  '
+  input.scss 2:1  root stylesheet
+
+<===> error-libsass
+DEPRECATION WARNING [with-private] on line 1, column 20 of input.scss:
+Configuring private variables is deprecated.
+This will be an error in LibSass 5.0.0.
+
+  ,
+1 | @use "theme" with ($-secret: navy);
+  |                    ^^^^^^^^
+  '
+    input.scss 1:20  root stylesheet
+
+Additionally, one similar warning was suppressed!
+Error: This module was already loaded, so it can't be configured using "with".
+  ,
+2 | @use "theme" as again with ($-secret: teal);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet
