@@ -1,0 +1,142 @@
+<===> use_undefined/input.scss
+@use "sass:unknown" with ($value: $missing);
+
+<===> use_undefined/error
+Error: Undefined variable.
+  ,
+1 | @use "sass:unknown" with ($value: $missing);
+  |                                   ^^^^^^^^
+  '
+  input.scss 1:35  root stylesheet
+
+<===> use_undefined/error-libsass
+Error: Undefined variable.
+  ,
+1 | @use "sass:unknown" with ($value: $missing);
+  |                                   ^^^^^^^^
+  '
+  input.scss 1:35  @use
+  ,
+1 | @use "sass:unknown" with ($value: $missing);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet
+
+
+<===>
+================================================================================
+<===> forward_undefined/input.scss
+@forward "sass:unknown" with ($value: $missing);
+
+<===> forward_undefined/error
+Error: Undefined variable.
+  ,
+1 | @forward "sass:unknown" with ($value: $missing);
+  |                                       ^^^^^^^^
+  '
+  input.scss 1:39  root stylesheet
+
+<===> forward_undefined/error-libsass
+Error: Undefined variable.
+  ,
+1 | @forward "sass:unknown" with ($value: $missing);
+  |                                       ^^^^^^^^
+  '
+  input.scss 1:39  @forward
+  ,
+1 | @forward "sass:unknown" with ($value: $missing);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet
+
+
+<===>
+================================================================================
+<===> use_later_syntax/input.scss
+@use "sass:unknown" with ($value: $missing);
+a {value: }
+
+<===> use_later_syntax/error
+Error: Expected expression.
+  ,
+2 | a {value: }
+  |           ^
+  '
+  input.scss 2:11  root stylesheet
+
+<===> use_later_syntax/error-libsass
+Error: Expected expression.
+  ,
+2 | a {value: }
+  |           ^
+  '
+  input.scss 2:11  root stylesheet
+
+
+<===>
+================================================================================
+<===> forward_later_syntax/input.scss
+@forward "sass:unknown" with ($value: $missing);
+a {value: }
+
+<===> forward_later_syntax/error
+Error: Expected expression.
+  ,
+2 | a {value: }
+  |           ^
+  '
+  input.scss 2:11  root stylesheet
+
+<===> forward_later_syntax/error-libsass
+Error: Expected expression.
+  ,
+2 | a {value: }
+  |           ^
+  '
+  input.scss 2:11  root stylesheet
+
+
+<===>
+================================================================================
+<===> use_value/input.scss
+@use "sass:unknown" with ($value: configured);
+
+<===> use_value/error
+Error: Can't find stylesheet to import.
+  ,
+1 | @use "sass:unknown" with ($value: configured);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+
+<===> use_value/error-libsass
+Error: Can't find stylesheet to import.
+  ,
+1 | @use "sass:unknown" with ($value: configured);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+
+
+<===>
+================================================================================
+<===> forward_value/input.scss
+@forward "sass:unknown" with ($value: configured);
+
+<===> forward_value/error
+Error: Can't find stylesheet to import.
+  ,
+1 | @forward "sass:unknown" with ($value: configured);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+
+<===> forward_value/error-libsass
+Error: Can't find stylesheet to import.
+  ,
+1 | @forward "sass:unknown" with ($value: configured);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+
+

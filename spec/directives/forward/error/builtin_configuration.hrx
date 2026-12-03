@@ -1,0 +1,132 @@
+<===> forward_undefined/input.scss
+@forward "sass:math" with ($value: $missing);
+
+<===> forward_undefined/error
+Error: Undefined variable.
+  ,
+1 | @forward "sass:math" with ($value: $missing);
+  |                                    ^^^^^^^^
+  '
+  input.scss 1:36  root stylesheet
+
+<===> forward_undefined/error-libsass
+Error: Undefined variable.
+  ,
+1 | @forward "sass:math" with ($value: $missing);
+  |                                    ^^^^^^^^
+  '
+  input.scss 1:36  @forward
+  ,
+1 | @forward "sass:math" with ($value: $missing);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet
+
+
+<===>
+================================================================================
+<===> forward_warn/input.scss
+@use "source";
+@forward "sass:math" with ($value: source.value());
+
+<===> forward_warn/_source.scss
+@function value($result: configured) {
+  @warn "configuration evaluated";
+  @return $result;
+}
+
+<===> forward_warn/error
+WARNING: configuration evaluated
+    _source.scss 2:3  value()
+    input.scss 2:36   root stylesheet
+
+Error: Built-in modules can't be configured.
+  ,
+2 | @forward "sass:math" with ($value: source.value());
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet
+
+<===> forward_warn/error-libsass
+WARNING: configuration evaluated
+    _source.scss 2:3  value()
+    input.scss 2:36   @forward
+    input.scss 2:1    root stylesheet
+
+Error: Built-in modules can't be configured.
+  ,
+2 | @forward "sass:math" with ($value: source.value());
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet
+
+
+<===>
+================================================================================
+<===> forward_guarded/input.scss
+@use "source";
+@forward "sass:math" with ($value: source.value() !default);
+
+<===> forward_guarded/_source.scss
+@function value($result: configured) {
+  @warn "configuration evaluated";
+  @return $result;
+}
+
+<===> forward_guarded/error
+WARNING: configuration evaluated
+    _source.scss 2:3  value()
+    input.scss 2:36   root stylesheet
+
+Error: Built-in modules can't be configured.
+  ,
+2 | @forward "sass:math" with ($value: source.value() !default);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet
+
+<===> forward_guarded/error-libsass
+WARNING: configuration evaluated
+    _source.scss 2:3  value()
+    input.scss 2:36   @forward
+    input.scss 2:1    root stylesheet
+
+Error: Built-in modules can't be configured.
+  ,
+2 | @forward "sass:math" with ($value: source.value() !default);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet
+
+
+<===>
+================================================================================
+<===> forward_guarded_override/input.scss
+@use "mid" with ($value: configured);
+
+<===> forward_guarded_override/_mid.scss
+@forward "sass:math" with ($value: $missing !default);
+
+<===> forward_guarded_override/error
+Error: Built-in modules can't be configured.
+  ,
+1 | @forward "sass:math" with ($value: $missing !default);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _mid.scss 1:1   @use
+  input.scss 1:1  root stylesheet
+
+<===> forward_guarded_override/error-libsass
+Error: Built-in modules can't be configured.
+  ,
+1 | @forward "sass:math" with ($value: $missing !default);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _mid.scss 1:1   @use
+  ,
+1 | @use "mid" with ($value: configured);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+
+

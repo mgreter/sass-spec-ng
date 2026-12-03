@@ -1,0 +1,205 @@
+<===> use_value/input.scss
+@use "sass:math" with ($value: configured);
+
+<===> use_value/error
+Error: Built-in modules can't be configured.
+  ,
+1 | @use "sass:math" with ($value: configured);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+
+<===> use_value/error-libsass
+Error: Built-in modules can't be configured.
+  ,
+1 | @use "sass:math" with ($value: configured);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+
+
+<===>
+================================================================================
+<===> use_undefined/input.scss
+@use "sass:math" with ($value: $missing);
+
+<===> use_undefined/error
+Error: Undefined variable.
+  ,
+1 | @use "sass:math" with ($value: $missing);
+  |                                ^^^^^^^^
+  '
+  input.scss 1:32  root stylesheet
+
+<===> use_undefined/error-libsass
+Error: Undefined variable.
+  ,
+1 | @use "sass:math" with ($value: $missing);
+  |                                ^^^^^^^^
+  '
+  input.scss 1:32  @use
+  ,
+1 | @use "sass:math" with ($value: $missing);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet
+
+
+<===>
+================================================================================
+<===> use_warn/input.scss
+@use "source";
+@use "sass:math" with ($value: source.value());
+
+<===> use_warn/_source.scss
+@function value($result: configured) {
+  @warn "configuration evaluated";
+  @return $result;
+}
+
+<===> use_warn/error
+WARNING: configuration evaluated
+    _source.scss 2:3  value()
+    input.scss 2:32   root stylesheet
+
+Error: Built-in modules can't be configured.
+  ,
+2 | @use "sass:math" with ($value: source.value());
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet
+
+<===> use_warn/error-libsass
+WARNING: configuration evaluated
+    _source.scss 2:3  value()
+    input.scss 2:32   @use
+    input.scss 2:1    root stylesheet
+
+Error: Built-in modules can't be configured.
+  ,
+2 | @use "sass:math" with ($value: source.value());
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet
+
+
+<===>
+================================================================================
+<===> use_null/input.scss
+@use "source";
+@use "sass:math" with ($value: source.value(null));
+
+<===> use_null/_source.scss
+@function value($result: configured) {
+  @warn "configuration evaluated";
+  @return $result;
+}
+
+<===> use_null/error
+WARNING: configuration evaluated
+    _source.scss 2:3  value()
+    input.scss 2:32   root stylesheet
+
+Error: Built-in modules can't be configured.
+  ,
+2 | @use "sass:math" with ($value: source.value(null));
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet
+
+<===> use_null/error-libsass
+WARNING: configuration evaluated
+    _source.scss 2:3  value()
+    input.scss 2:32   @use
+    input.scss 2:1    root stylesheet
+
+Error: Built-in modules can't be configured.
+  ,
+2 | @use "sass:math" with ($value: source.value(null));
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet
+
+
+<===>
+================================================================================
+<===> use_cached/input.scss
+@use "source";
+@use "sass:math";
+@use "sass:math" as other with ($value: source.value());
+
+<===> use_cached/_source.scss
+@function value($result: configured) {
+  @warn "configuration evaluated";
+  @return $result;
+}
+
+<===> use_cached/error
+WARNING: configuration evaluated
+    _source.scss 2:3  value()
+    input.scss 3:41   root stylesheet
+
+Error: Built-in modules can't be configured.
+  ,
+3 | @use "sass:math" as other with ($value: source.value());
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:1  root stylesheet
+
+<===> use_cached/error-libsass
+WARNING: configuration evaluated
+    _source.scss 2:3  value()
+    input.scss 3:41   @use
+    input.scss 3:1    root stylesheet
+
+Error: Built-in modules can't be configured.
+  ,
+3 | @use "sass:math" as other with ($value: source.value());
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:1  root stylesheet
+
+
+<===>
+================================================================================
+<===> warn_then_error/input.scss
+@use "source";
+@use "sass:math" with ($first: source.value(), $second: $missing);
+
+<===> warn_then_error/_source.scss
+@function value($result: configured) {
+  @warn "configuration evaluated";
+  @return $result;
+}
+
+<===> warn_then_error/error
+WARNING: configuration evaluated
+    _source.scss 2:3  value()
+    input.scss 2:32   root stylesheet
+
+Error: Undefined variable.
+  ,
+2 | @use "sass:math" with ($first: source.value(), $second: $missing);
+  |                                                         ^^^^^^^^
+  '
+  input.scss 2:57  root stylesheet
+
+<===> warn_then_error/error-libsass
+WARNING: configuration evaluated
+    _source.scss 2:3  value()
+    input.scss 2:32   @use
+    input.scss 2:1    root stylesheet
+
+Error: Undefined variable.
+  ,
+2 | @use "sass:math" with ($first: source.value(), $second: $missing);
+  |                                                         ^^^^^^^^
+  '
+  input.scss 2:57  @use
+  ,
+2 | @use "sass:math" with ($first: source.value(), $second: $missing);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:1   root stylesheet
+
+
