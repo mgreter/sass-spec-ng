@@ -1,0 +1,7 @@
+<===> input.scss
+:foo, :foo() {a: b}
+
+<===> output.css
+:foo, :foo() {
+  a: b;
+}

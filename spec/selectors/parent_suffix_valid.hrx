@@ -1,0 +1,22 @@
+<===> input.scss
+:hover { &-x {a: b} }
+.foo { &-x {a: b} }
+#foo { &-x {a: b} }
+a { &-x {a: b} }
+
+<===> output.css
+:hover-x {
+  a: b;
+}
+
+.foo-x {
+  a: b;
+}
+
+#foo-x {
+  a: b;
+}
+
+a-x {
+  a: b;
+}

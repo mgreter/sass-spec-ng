@@ -1,0 +1,14 @@
+<===> input.scss
+@use "sass:selector";
+a {
+  one: selector.is-superselector(":foo", ":foo()");
+  two: selector.is-superselector(":foo()", ":foo");
+  three: selector.unify(":foo", ":foo()");
+}
+
+<===> output.css
+a {
+  one: false;
+  two: false;
+  three: :foo:foo();
+}

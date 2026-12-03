@@ -1,0 +1,85 @@
+<===> attribute/input.scss
+[data-kind="tile"] { &__icon {marker: nested} }
+
+<===> attribute/error
+Error: Selector "[data-kind=tile]" can't have a suffix
+  ,
+1 | [data-kind="tile"] { &__icon {marker: nested} }
+  | ^^^^^^^^^^^^^^^^^^ outer selector
+  |                      ======= parent selector
+  '
+  input.scss 1:1  root stylesheet
+
+<===> attribute/error-libsass
+Error: Selector "[data-kind=tile]" can't have a suffix
+  ,
+1 | [data-kind="tile"] { &__icon {marker: nested} }
+  |  ^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:2  root stylesheet
+
+<===>
+================================================================================
+<===> universal/input.scss
+* { &-x {b: c} }
+
+<===> universal/error
+Error: Selector "*" can't have a suffix
+  ,
+1 | * { &-x {b: c} }
+  | ^ outer selector
+  |     === parent selector
+  '
+  input.scss 1:1  root stylesheet
+
+<===> universal/error-libsass
+Error: Selector "*" can't have a suffix
+  ,
+1 | * { &-x {b: c} }
+  | ^
+  '
+  input.scss 1:1  root stylesheet
+
+<===>
+================================================================================
+<===> functional_pseudo/input.scss
+:not(.x) { &-x {b: c} }
+
+<===> functional_pseudo/error
+Error: Selector ":not(.x)" can't have a suffix
+  ,
+1 | :not(.x) { &-x {b: c} }
+  | ^^^^^^^^ outer selector
+  |            === parent selector
+  '
+  input.scss 1:1  root stylesheet
+
+<===> functional_pseudo/error-libsass
+Error: Selector ":not(.x)" can't have a suffix
+  ,
+1 | :not(.x) { &-x {b: c} }
+  | ^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+
+<===>
+================================================================================
+<===> empty_pseudo/input.scss
+:foo() { &-x {b: c} }
+
+<===> empty_pseudo/error
+Error: Selector ":foo()" can't have a suffix
+  ,
+1 | :foo() { &-x {b: c} }
+  | ^^^^^^ outer selector
+  |          === parent selector
+  '
+  input.scss 1:1  root stylesheet
+
+<===> empty_pseudo/error-libsass
+Error: Selector ":foo()" can't have a suffix
+  ,
+1 | :foo() { &-x {b: c} }
+  | ^^^^^^
+  '
+  input.scss 1:1  root stylesheet
