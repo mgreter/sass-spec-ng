@@ -1,0 +1,11 @@
+<===> error/empty_list/input.scss
+@use "sass:color";
+a {b: color.mix(red, blue, $method: ())}
+
+<===> error/empty_list/error
+Error: $method: Expected a color interpolation method, got an empty list.
+  ,
+2 | a {b: color.mix(red, blue, $method: ())}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 2:7  root stylesheet
