@@ -1,0 +1,303 @@
+<===> forward_missing/input.scss
+@use "mid";
+
+<===> forward_missing/_base.scss
+$source: target;
+$value: fallback !default;
+a {value: $value}
+
+<===> forward_missing/_mid.scss
+@forward "base" with ($value: $source);
+
+<===> forward_missing/error
+Error: Undefined variable.
+  ,
+1 | @forward "base" with ($value: $source);
+  |                               ^^^^^^^
+  '
+  _mid.scss 1:31  @use
+  input.scss 1:1  root stylesheet
+
+<===> forward_missing/error-libsass
+Error: Undefined variable.
+  ,
+1 | @forward "base" with ($value: $source);
+  |                               ^^^^^^^
+  '
+  _mid.scss 1:31  @forward
+  ,
+1 | @forward "base" with ($value: $source);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _mid.scss 1:1   @use
+  ,
+1 | @use "mid";
+  | ^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+
+<===>
+================================================================================
+<===> forward_shadow/input.scss
+@use "mid";
+
+<===> forward_shadow/_base.scss
+$source: target;
+$value: fallback !default;
+a {value: $value}
+
+<===> forward_shadow/_mid.scss
+$source: forwarder;
+@forward "base" with ($value: $source);
+
+<===> forward_shadow/output.css
+a {
+  value: forwarder;
+}
+
+<===>
+================================================================================
+<===> function_expression/input.scss
+@use "source";
+@use "base" with ($value: source.value());
+
+<===> function_expression/_base.scss
+@use "wrong" as source;
+$value: fallback !default;
+a {value: $value}
+
+<===> function_expression/_source.scss
+$color: caller;
+@function value() { @return $color; }
+
+<===> function_expression/_wrong.scss
+@function value() { @return target; }
+
+<===> function_expression/output.css
+a {
+  value: caller;
+}
+
+<===>
+================================================================================
+<===> guarded_error/input.scss
+@use "mid";
+
+<===> guarded_error/_base.scss
+$value: fallback !default;
+a {value: $value}
+
+<===> guarded_error/_mid.scss
+@forward "base" with ($value: $missing !default);
+
+<===> guarded_error/error
+Error: Undefined variable.
+  ,
+1 | @forward "base" with ($value: $missing !default);
+  |                               ^^^^^^^^
+  '
+  _mid.scss 1:31  @use
+  input.scss 1:1  root stylesheet
+
+<===> guarded_error/error-libsass
+Error: Undefined variable.
+  ,
+1 | @forward "base" with ($value: $missing !default);
+  |                               ^^^^^^^^
+  '
+  _mid.scss 1:31  @forward
+  ,
+1 | @forward "base" with ($value: $missing !default);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  _mid.scss 1:1   @use
+  ,
+1 | @use "mid";
+  | ^^^^^^^^^^
+  '
+  input.scss 1:1  root stylesheet
+
+<===>
+================================================================================
+<===> guarded_override/input.scss
+$source: caller;
+@use "mid" with ($value: $source);
+
+<===> guarded_override/_base.scss
+$source: target;
+$value: fallback !default;
+a {value: $value}
+
+<===> guarded_override/_mid.scss
+$source: middle;
+@forward "base" with ($value: $missing !default);
+
+<===> guarded_override/output.css
+a {
+  value: caller;
+}
+
+<===>
+================================================================================
+<===> namespace_expression/input.scss
+@use "source";
+@use "base" with ($value: source.$color);
+
+<===> namespace_expression/_base.scss
+@use "wrong" as source;
+$value: fallback !default;
+a {value: $value}
+
+<===> namespace_expression/_source.scss
+$color: caller;
+
+<===> namespace_expression/_wrong.scss
+$color: target;
+
+<===> namespace_expression/output.css
+a {
+  value: caller;
+}
+
+<===>
+================================================================================
+<===> nested_inner/input.scss
+$source: outer;
+@use "first";
+
+<===> nested_inner/_base.scss
+$source: target;
+$value: fallback !default;
+a {value: $value}
+
+<===> nested_inner/_first.scss
+$source: first;
+@forward "second" hide $source;
+
+<===> nested_inner/_second.scss
+$source: second;
+@forward "base" with ($value: $source);
+
+<===> nested_inner/output.css
+a {
+  value: second;
+}
+
+<===>
+================================================================================
+<===> nested_outer/input.scss
+$source: outer;
+@use "first" with ($value: $source);
+
+<===> nested_outer/_base.scss
+$source: target;
+$value: fallback !default;
+a {value: $value}
+
+<===> nested_outer/_first.scss
+$source: first;
+@forward "second" hide $source;
+
+<===> nested_outer/_second.scss
+$source: second;
+@forward "base";
+
+<===> nested_outer/output.css
+a {
+  value: outer;
+}
+
+<===>
+================================================================================
+<===> root_local/input.scss
+$theme: caller;
+@use "base";
+
+<===> root_local/_base.scss
+$theme: module;
+$local: $theme;
+a {value: $local}
+
+<===> root_local/output.css
+a {
+  value: module;
+}
+
+<===>
+================================================================================
+<===> root_unset/input.scss
+$theme: caller;
+@use "base";
+
+<===> root_unset/_base.scss
+$local: $theme;
+a {value: $local}
+
+<===> root_unset/error
+Error: Undefined variable.
+  ,
+1 | $local: $theme;
+  |         ^^^^^^
+  '
+  _base.scss 1:9  @use
+  input.scss 2:1  root stylesheet
+
+<===> root_unset/error-libsass
+Error: Undefined variable.
+  ,
+1 | $local: $theme;
+  |         ^^^^^^
+  '
+  _base.scss 1:9  @use
+  ,
+2 | @use "base";
+  | ^^^^^^^^^^^
+  '
+  input.scss 2:1  root stylesheet
+
+<===>
+================================================================================
+<===> use_missing/input.scss
+@use "base" with ($value: $source);
+
+<===> use_missing/_base.scss
+$source: module;
+$value: fallback !default;
+a {value: $value}
+
+<===> use_missing/error
+Error: Undefined variable.
+  ,
+1 | @use "base" with ($value: $source);
+  |                           ^^^^^^^
+  '
+  input.scss 1:27  root stylesheet
+
+<===> use_missing/error-libsass
+Error: Undefined variable.
+  ,
+1 | @use "base" with ($value: $source);
+  |                           ^^^^^^^
+  '
+  input.scss 1:27  @use
+  ,
+1 | @use "base" with ($value: $source);
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 1:1   root stylesheet
+
+<===>
+================================================================================
+<===> use_shadow/input.scss
+$source: caller;
+@use "base" with ($value: $source);
+
+<===> use_shadow/_base.scss
+$source: module;
+$value: fallback !default;
+a {value: $value}
+
+<===> use_shadow/output.css
+a {
+  value: caller;
+}
