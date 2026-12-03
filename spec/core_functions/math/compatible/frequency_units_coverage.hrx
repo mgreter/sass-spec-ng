@@ -1,0 +1,8 @@
+<===> input.scss
+@use "sass:math";
+a {b: math.compatible(1kHz, 1px)}
+
+<===> output.css
+a {
+  b: false;
+}
