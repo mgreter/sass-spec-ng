@@ -1,0 +1,17 @@
+<===> README.md
+The comment input contains a literal carriage return, not a line feed.
+
+<===>
+================================================================================
+<===> cr/input.scss
+/* firstsecond */
+a {
+  b: c;
+}
+
+<===> cr/output.css
+/* first
+second */
+a {
+  b: c;
+}
