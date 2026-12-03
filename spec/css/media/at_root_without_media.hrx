@@ -1,0 +1,20 @@
+<===> input.scss
+@media screen {
+  .parent {
+    @at-root (without: media) {
+      .child {color: red}
+    }
+  }
+
+  .sibling {color: blue}
+}
+
+<===> output.css
+.parent .child {
+  color: red;
+}
+@media screen {
+  .sibling {
+    color: blue;
+  }
+}
