@@ -1,0 +1,271 @@
+<===> mixin_unset/input.scss
+@use "facade";
+
+@include facade.assign-theme();
+
+a {
+  value: facade.current-theme();
+}
+
+<===> mixin_unset/_facade.scss
+@use "base" as *;
+@use "base";
+
+@mixin assign-theme() {
+  $theme: changed !global;
+}
+
+@function current-theme() {
+  @return base.current-theme();
+}
+
+<===> mixin_unset/_base.scss
+@function current-theme() {
+  @return $theme;
+}
+
+@if false {
+  $theme: original !default;
+}
+
+<===> mixin_unset/error
+Error: Undefined variable.
+  ,
+2 |   @return $theme;
+  |           ^^^^^^
+  '
+  _base.scss 2:11    current-theme()
+  _facade.scss 9:11  current-theme()
+  input.scss 6:10    root stylesheet
+
+<===> mixin_unset/error-libsass
+Error: Undefined variable.
+  ,
+2 |   @return $theme;
+  |           ^^^^^^
+  '
+  _base.scss 2:11    current-theme()
+  ,
+9 |   @return base.current-theme();
+  |           ^^^^^^^^^^^^^^^^^^^^
+  '
+  _facade.scss 9:11  current-theme()
+  ,
+6 |   value: facade.current-theme();
+  |          ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 6:10    root stylesheet
+
+<===>
+================================================================================
+<===> root_unset/input.scss
+@use "base" as *;
+
+$theme: changed !global;
+
+a {
+  value: current-theme();
+}
+
+<===> root_unset/_base.scss
+@function current-theme() {
+  @return $theme;
+}
+
+@if false {
+  $theme: original !default;
+}
+
+<===> root_unset/error
+DEPRECATION WARNING [new-global]: As of Dart Sass 2.0.0, !global assignments won't be able to declare new variables.
+
+Since this assignment is at the root of the stylesheet, the !global flag is
+unnecessary and can safely be removed.
+
+  ,
+3 | $theme: changed !global;
+  | ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 3:1  root stylesheet
+
+Error: Undefined variable.
+  ,
+2 |   @return $theme;
+  |           ^^^^^^
+  '
+  _base.scss 2:11  current-theme()
+  input.scss 6:10  root stylesheet
+
+<===> root_unset/error-libsass
+Error: Undefined variable.
+  ,
+2 |   @return $theme;
+  |           ^^^^^^
+  '
+  _base.scss 2:11  current-theme()
+  ,
+6 |   value: current-theme();
+  |          ^^^^^^^^^^^^^^^
+  '
+  input.scss 6:10  root stylesheet
+
+<===>
+================================================================================
+<===> module_local_read/input.scss
+@use "base";
+
+$theme: changed;
+
+a {
+  value: base.current-theme();
+}
+
+<===> module_local_read/_base.scss
+@function current-theme() {
+  @return $theme;
+}
+
+@if false {
+  $theme: original !default;
+}
+
+<===> module_local_read/error
+Error: Undefined variable.
+  ,
+2 |   @return $theme;
+  |           ^^^^^^
+  '
+  _base.scss 2:11  current-theme()
+  input.scss 6:10  root stylesheet
+
+<===> module_local_read/error-libsass
+Error: Undefined variable.
+  ,
+2 |   @return $theme;
+  |           ^^^^^^
+  '
+  _base.scss 2:11  current-theme()
+  ,
+6 |   value: base.current-theme();
+  |          ^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 6:10  root stylesheet
+
+<===>
+================================================================================
+<===> null_value/input.scss
+@use "base" as *;
+
+$theme: changed !global;
+
+a {
+  value: current-theme();
+}
+
+<===> null_value/_base.scss
+$theme: null;
+
+@function current-theme() {
+  @return $theme;
+}
+
+<===> null_value/output.css
+a {
+  value: changed;
+}
+
+<===>
+================================================================================
+<===> local_global/input.scss
+@use "sass:meta";
+@use "base" as *;
+@use "base";
+
+$theme: changed !global;
+
+a {
+  local: $theme;
+  upstream: meta.global-variable-exists("theme", "base");
+}
+
+<===> local_global/_base.scss
+@function current-theme() {
+  @return $theme;
+}
+
+@if false {
+  $theme: original !default;
+}
+
+<===> local_global/output.css
+a {
+  local: changed;
+  upstream: false;
+}
+
+<===> local_global/warning
+DEPRECATION WARNING [new-global]: As of Dart Sass 2.0.0, !global assignments won't be able to declare new variables.
+
+Since this assignment is at the root of the stylesheet, the !global flag is
+unnecessary and can safely be removed.
+
+  ,
+5 | $theme: changed !global;
+  | ^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 5:1  root stylesheet
+
+<===> local_global/warning-libsass
+
+<===>
+================================================================================
+<===> forward_unset/input.scss
+@use "facade";
+
+@include facade.assign-theme();
+
+a {
+  value: facade.current-theme();
+}
+
+<===> forward_unset/_facade.scss
+@forward "forwarder";
+@use "forwarder" as *;
+
+@mixin assign-theme() {
+  $theme: changed !global;
+}
+
+<===> forward_unset/_forwarder.scss
+@forward "base";
+
+<===> forward_unset/_base.scss
+@function current-theme() {
+  @return $theme;
+}
+
+@if false {
+  $theme: original !default;
+}
+
+<===> forward_unset/error
+Error: Undefined variable.
+  ,
+2 |   @return $theme;
+  |           ^^^^^^
+  '
+  _base.scss 2:11  current-theme()
+  input.scss 6:10  root stylesheet
+
+<===> forward_unset/error-libsass
+Error: Undefined variable.
+  ,
+2 |   @return $theme;
+  |           ^^^^^^
+  '
+  _base.scss 2:11  current-theme()
+  ,
+6 |   value: facade.current-theme();
+  |          ^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 6:10  root stylesheet
