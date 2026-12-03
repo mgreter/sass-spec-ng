@@ -4,3 +4,8 @@ tmp
 Gemfile.*.lock
 node_modules
 spec/sandbox
+
+# Unpacked HRX stylesheets; use git add -f for new standalone fixtures.
+/spec/**/*.sass
+/spec/**/*.scss
+/spec/**/*.css

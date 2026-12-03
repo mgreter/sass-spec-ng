@@ -96,10 +96,15 @@ by the input file, as well as various other features which are detailed below.
 Most specs are stored in [HRX files][], which are human-readable plain-text
 archives that define a virtual filesystem. This format makes it easy for code
 reviewers to see the context of specs they're reviewing. The spec runner treats
-each HRX file as a directory with the same name as the file, minus `.hrx`. For
-example:
+each HRX file as a directory with the same name as the file, minus `.hrx`.
+The runner temporarily unpacks stylesheets into those directories. To keep these
+files out of Git status if cleanup is interrupted, `.sass`, `.scss`, and `.css`
+files under `spec` are ignored. Already tracked fixtures remain tracked; use
+`git add -f` when intentionally adding a new standalone stylesheet fixture.
 
 [HRX files]: https://github.com/google/hrx#human-readable-archive-hrx
+
+For example:
 
 ```hrx
 <===> input.scss
