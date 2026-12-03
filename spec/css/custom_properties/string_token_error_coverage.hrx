@@ -1,0 +1,12 @@
+<===> error/unterminated/input.scss
+a {
+  --value: "abc
+}
+
+<===> error/unterminated/error
+Error: Expected ".
+  ,
+2 |   --value: "abc
+  |                ^
+  '
+  input.scss 2:16  root stylesheet
