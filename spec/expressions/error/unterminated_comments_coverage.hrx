@@ -1,0 +1,23 @@
+<===> unterminated_comment_in_value/input.scss
+a {b: /* comment
+
+<===> unterminated_comment_in_value/error
+Error: expected more input.
+  ,
+1 | a {b: /* comment
+  |                 ^
+  '
+  input.scss 1:17  root stylesheet
+
+<===>
+================================================================================
+<===> unterminated_comment_in_function/input.scss
+a {b: fn(/* comment
+
+<===> unterminated_comment_in_function/error
+Error: expected more input.
+  ,
+1 | a {b: fn(/* comment
+  |                    ^
+  '
+  input.scss 1:20  root stylesheet

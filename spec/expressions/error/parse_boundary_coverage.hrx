@@ -1,0 +1,58 @@
+<===> unclosed_bracket/input.scss
+a {b: [c;}
+
+<===> unclosed_bracket/error
+Error: expected "]".
+  ,
+1 | a {b: [c;}
+  |         ^
+  '
+  input.scss 1:9  root stylesheet
+
+<===>
+================================================================================
+<===> consecutive_commas/input.scss
+a {b: c,,d}
+
+<===> consecutive_commas/error
+Error: Expected expression.
+  ,
+1 | a {b: c,,d}
+  |         ^
+  '
+  input.scss 1:9  root stylesheet
+
+<===>
+================================================================================
+<===> newline_after_escape/input.scss
+a {b: c\
+}
+
+<===> newline_after_escape/error
+Error: Expected escape sequence.
+  ,
+1 | a {b: c\
+  |         ^
+  '
+  input.scss 1:9  root stylesheet
+
+<===>
+================================================================================
+<===> incomplete_important_in_function/input.scss
+a {b: fn(!importan)}
+
+<===> incomplete_important_in_function/error
+Error: Expected "important".
+  ,
+1 | a {b: fn(!importan)}
+  |           ^
+  '
+  input.scss 1:11  root stylesheet
+
+<===> incomplete_important_in_function/error-libsass
+Error: Expected "important".
+  ,
+1 | a {b: fn(!importan)}
+  |           ^^^^^^^^
+  '
+  input.scss 1:11  root stylesheet

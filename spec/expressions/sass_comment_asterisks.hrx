@@ -1,0 +1,10 @@
+<===> asterisks/input.sass
+/*** text **/
+a
+  b: c
+
+<===> asterisks/output.css
+/*** text **/
+a {
+  b: c;
+}
