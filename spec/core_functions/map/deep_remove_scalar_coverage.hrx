@@ -1,0 +1,33 @@
+<===> input.scss
+@use "sass:map";
+a {x: inspect(map.deep-remove((a: 1), a, b))}
+
+<===> output.css
+a {
+  x: (a: 1);
+}
+
+<===> warning
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use meta.inspect instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | a {x: inspect(map.deep-remove((a: 1), a, b))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
+
+<===> warning-libsass
+DEPRECATION WARNING [global-builtin] on line 2, column 7 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use meta.inspect instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+2 | a {x: inspect(map.deep-remove((a: 1), a, b))}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 2:7  root stylesheet
