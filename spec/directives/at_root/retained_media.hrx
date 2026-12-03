@@ -1,0 +1,57 @@
+<===> retained_media_across_excluded_rule/input.scss
+.s {
+  @supports (display: grid) {
+    @media screen {
+      @unknown-x y {
+        @at-root (without: supports) {
+          .result { color: red; }
+        }
+      }
+    }
+  }
+}
+
+<===> retained_media_across_excluded_rule/output.css
+@supports (display: grid) {
+  @media screen {
+    @unknown-x y {}
+  }
+}
+@media screen {
+  @unknown-x y {
+    .s .result {
+      color: red;
+    }
+  }
+}
+
+<===>
+================================================================================
+<===> nested_media_under_retained_rule/input.scss
+@supports (display: grid) {
+  @media screen {
+    @unknown-x y {
+      @media (min-width: 1px) {
+        @at-root (without: supports) {
+          .nested { color: blue; }
+        }
+      }
+    }
+  }
+}
+
+<===> nested_media_under_retained_rule/output.css
+@supports (display: grid) {
+  @media screen {
+    @unknown-x y {}
+  }
+}
+@media screen {
+  @unknown-x y {
+    @media screen and (min-width: 1px) {
+      .nested {
+        color: blue;
+      }
+    }
+  }
+}
