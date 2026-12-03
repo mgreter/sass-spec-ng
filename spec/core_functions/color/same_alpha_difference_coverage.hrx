@@ -1,0 +1,8 @@
+<===> input.scss
+@use "sass:color";
+a {b: color.same(rgba(42, 105, 117, 0.37), rgba(42, 105, 117, 0.73))}
+
+<===> output.css
+a {
+  b: false;
+}

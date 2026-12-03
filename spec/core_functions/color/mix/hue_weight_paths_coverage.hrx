@@ -1,0 +1,52 @@
+<===> longer_hsl/input.scss
+@use "sass:color";
+a {b: color.mix(hsl(213deg 71% 37%), hsl(17deg 63% 59%), $weight: 53%, $method: hsl longer hue)}
+
+<===> longer_hsl/output.css
+a {
+  b: hsl(120.88, 67.24%, 47.34%);
+}
+
+<===>
+================================================================================
+<===> decreasing_hsl/input.scss
+@use "sass:color";
+a {b: color.mix(hsl(271deg 63% 59%), hsl(17deg 71% 37%), $weight: 39%, $method: hsl decreasing hue)}
+
+<===> decreasing_hsl/output.css
+a {
+  b: hsl(116.06, 67.88%, 45.58%);
+}
+
+<===>
+================================================================================
+<===> longer_hwb/input.scss
+@use "sass:color";
+a {b: color.mix(hwb(287deg 17% 29%), hwb(37deg 31% 13%), $weight: 67%, $method: hwb longer hue)}
+
+<===> longer_hwb/output.css
+a {
+  b: hsl(204.5, 55.8324821246%, 48.95%);
+}
+
+<===>
+================================================================================
+<===> zero_weight/input.scss
+@use "sass:color";
+a {b: color.mix(color(display-p3 0.317 0.429 0.631), color(a98-rgb 0.713 0.329 0.517), $weight: 0%, $method: oklab)}
+
+<===> zero_weight/output.css
+a {
+  b: color(a98-rgb 0.713 0.329 0.517);
+}
+
+<===>
+================================================================================
+<===> full_weight/input.scss
+@use "sass:color";
+a {b: color.mix(color(rec2020 0.317 0.429 0.631 / 0.27), color(prophoto-rgb 0.713 0.329 0.517 / 0.83), $weight: 100%, $method: xyz-d50)}
+
+<===> full_weight/output.css
+a {
+  b: color(rec2020 0.317 0.429 0.631 / 0.27);
+}
