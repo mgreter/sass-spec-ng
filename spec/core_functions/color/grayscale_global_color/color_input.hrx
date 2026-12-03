@@ -1,0 +1,32 @@
+<===> input.scss
+.probe { value: grayscale(rgb(186, 228, 224)); }
+
+<===> output.css
+.probe {
+  value: #cfcfcf;
+}
+
+<===> warning
+DEPRECATION WARNING [global-builtin]: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.grayscale instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | .probe { value: grayscale(rgb(186, 228, 224)); }
+  |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:17  root stylesheet
+
+<===> warning-libsass
+DEPRECATION WARNING [global-builtin] on line 1, column 17 of input.scss:
+Global built-in functions are deprecated and will be removed in LibSass 5.0.0.
+Use color.grayscale instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ,
+1 | .probe { value: grayscale(rgb(186, 228, 224)); }
+  |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+    input.scss 1:17  root stylesheet

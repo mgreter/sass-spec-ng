@@ -1,0 +1,7 @@
+<===> input.scss
+@use "sass:color"; .probe { value: color.channel(rgb(179, 25, 165), "lightness", $space: lch); }
+
+<===> output.css
+.probe {
+  value: 42.7745007661%;
+}
