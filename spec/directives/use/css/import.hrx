@@ -129,8 +129,8 @@ _other.scss:3 DEBUG: evaluating other
 _other.scss:3 DEBUG: evaluating other
 
 <===> use_and_import_same/warning-libsass
-3: DEBUG: evaluating other
-3: DEBUG: evaluating other
+_other.scss:3 DEBUG: evaluating other
+_other.scss:3 DEBUG: evaluating other
 
 <===>
 ================================================================================
@@ -173,7 +173,7 @@ More info and automated migrator: https://sass-lang.com/d/import
 _shared.scss:3 DEBUG: evaluating shared
 
 <===> use_module_used_by_import/warning-libsass
-3: DEBUG: evaluating shared
+_shared.scss:3 DEBUG: evaluating shared
 
 <===>
 ================================================================================
@@ -368,5 +368,5 @@ _shared.scss:3 DEBUG: evaluating shared
 _shared.scss:3 DEBUG: evaluating shared
 
 <===> import_module_imported_by_use/warning-libsass
-3: DEBUG: evaluating shared
-3: DEBUG: evaluating shared
+_shared.scss:3 DEBUG: evaluating shared
+_shared.scss:3 DEBUG: evaluating shared

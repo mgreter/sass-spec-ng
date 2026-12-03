@@ -13,3 +13,6 @@ a {
 
 <===> warning
 spec/errors/fn-debug/property-dart-sass/input.scss:3 DEBUG: debug
+
+<===> warning-libsass
+input.scss:3 DEBUG: debug
