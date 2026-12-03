@@ -1,0 +1,46 @@
+<===> function/input.scss
+@use "sass:meta";
+@use "other";
+a {b: meta.get-function("-hidden", $module: "other")}
+
+<===> function/_other.scss
+@function -hidden() {@return yes}
+
+<===> function/error
+Error: Function not found: "-hidden"
+  ,
+3 | a {b: meta.get-function("-hidden", $module: "other")}
+  |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:7  root stylesheet
+
+<===>
+================================================================================
+<===> mixin/input.scss
+@use "sass:meta";
+@use "other";
+a {@include meta.apply(meta.get-mixin("_hidden", "other"))}
+
+<===> mixin/_other.scss
+@mixin -hidden {b: c}
+
+<===> mixin/error
+Error: Mixin not found: "_hidden"
+  ,
+3 | a {@include meta.apply(meta.get-mixin("_hidden", "other"))}
+  |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:24  root stylesheet
+
+<===> mixin/error-libsass
+Error: Mixin not found: "_hidden"
+  ,
+3 | a {@include meta.apply(meta.get-mixin("_hidden", "other"))}
+  |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:24  apply()
+  ,
+3 | a {@include meta.apply(meta.get-mixin("_hidden", "other"))}
+  |    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  '
+  input.scss 3:4   root stylesheet

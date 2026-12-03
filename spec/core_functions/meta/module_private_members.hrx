@@ -1,0 +1,30 @@
+<===> input.scss
+@use "sass:meta";
+@use "other";
+
+a {
+  variables: meta.inspect(meta.module-variables("other"));
+  functions: meta.inspect(meta.module-functions("other"));
+  mixins: meta.inspect(meta.module-mixins("other"));
+  private-variable: meta.global-variable-exists("_secret", "other");
+  private-function: meta.function-exists("-hidden", "other");
+  private-mixin: meta.mixin-exists("_hidden", "other");
+}
+
+<===> _other.scss
+$public: yes;
+$-secret: no;
+@function fun() {@return yes}
+@function -hidden() {@return no}
+@mixin mix {value: yes}
+@mixin -hidden {value: no}
+
+<===> output.css
+a {
+  variables: ("public": yes);
+  functions: ("fun": get-function("fun"));
+  mixins: ("mix": get-mixin("mix"));
+  private-variable: false;
+  private-function: false;
+  private-mixin: false;
+}

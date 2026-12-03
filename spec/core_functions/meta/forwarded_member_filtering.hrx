@@ -1,0 +1,40 @@
+<===> input.scss
+@use "sass:meta";
+@use "facade";
+
+a {
+  variable: meta.global-variable-exists("api-public", "facade");
+  hidden-variable: meta.global-variable-exists("api-other", "facade");
+  function: meta.function-exists("api-fun", "facade");
+  hidden-function: meta.function-exists("api-hidden", "facade");
+  mixin: meta.mixin-exists("api-mix", "facade");
+  hidden-mixin: meta.mixin-exists("api-hidden", "facade");
+  result: meta.call(meta.get-function("api-fun", $module: "facade"));
+  @include meta.apply(meta.get-mixin("api-mix", "facade"));
+}
+
+<===> _facade.scss
+@forward "middle" show $api-public, api-fun, api-mix;
+
+<===> _middle.scss
+@forward "other" as api-*;
+
+<===> _other.scss
+$public: yes;
+$other: no;
+@function fun() {@return yes}
+@function hidden() {@return no}
+@mixin mix {included: yes}
+@mixin hidden {included: no}
+
+<===> output.css
+a {
+  variable: true;
+  hidden-variable: false;
+  function: true;
+  hidden-function: false;
+  mixin: true;
+  hidden-mixin: false;
+  result: yes;
+  included: yes;
+}
