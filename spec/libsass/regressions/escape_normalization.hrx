@@ -198,6 +198,8 @@ Error: Mixin not found: cd
   '
   input.scss 2:7  root stylesheet
 
+<===>
+================================================================================
 <===> error/get_mixin/unquoted/error-libsass
 Error: Mixin not found: cd
   ,
@@ -205,8 +207,6 @@ Error: Mixin not found: cd
   |       ^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
-<===>
-================================================================================
 <===> error/keyframes/span/input.scss
 @keyframes a {
   1x%   {b: c}
@@ -219,6 +219,8 @@ Error: expected "%".
   '
   input.scss 2:4  root stylesheet
 
+<===>
+================================================================================
 <===> error/keyframes/span/error-libsass
 Error: expected "%".
   ,
@@ -226,8 +228,6 @@ Error: expected "%".
   |    ^
   '
   input.scss 2:4  root stylesheet
-<===>
-================================================================================
 <===> error/indented_unclosed_attribute/input.sass
 // Regression test for a crash when reporting a warning for a selector that
 // ends at a newline in the indented syntax.

@@ -44,10 +44,9 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:9  root stylesheet
 
-<===> import/forward_after_change/warning-libsass
-
 <===>
 ================================================================================
+<===> import/forward_after_change/warning-libsass
 <===> import/forward_nested_scope/input.scss
 x {
   $a: local;
@@ -80,10 +79,9 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 3:11  root stylesheet
 
-<===> import/forward_nested_scope/warning-libsass
-
 <===>
 ================================================================================
+<===> import/forward_nested_scope/warning-libsass
 <===> import/use_outer_variable/input.scss
 $a: outer;
 @import "midstream";
@@ -113,10 +111,9 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:9  root stylesheet
 
-<===> import/use_outer_variable/warning-libsass
-
 <===>
 ================================================================================
+<===> import/use_outer_variable/warning-libsass
 <===> use/outer_variable/input.scss
 $a: outer;
 @use "upstream";

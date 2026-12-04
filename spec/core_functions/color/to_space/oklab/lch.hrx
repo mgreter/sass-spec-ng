@@ -53,12 +53,6 @@ a {
 
 <===>
 ================================================================================
-<===> out_of_range/far/options.yml
-# PORTABILITY NOTE: This synthetic far-out-of-range conversion exposes
-# differences in sine and cosine near a quadrantal angle when LCH is
-# converted back to XYZ for serialization. MinGW/UCRT uses UCRT trig
-# to match the reference; other math libraries may round differently.
-{}
 <===> out_of_range/far/input.scss
 @use "sass:color";
 a {b: color.to-space(oklab(50% -999999 0), lch)}
@@ -69,6 +63,12 @@ a {
 }
 
 
+<===> out_of_range/far/options.yml
+# PORTABILITY NOTE: This synthetic far-out-of-range conversion exposes
+# differences in sine and cosine near a quadrantal angle when LCH is
+# converted back to XYZ for serialization. MinGW/UCRT uses UCRT trig
+# to match the reference; other math libraries may round differently.
+{}
 <===>
 ================================================================================
 <===> alpha/partial/input.scss

@@ -19,8 +19,6 @@ LibSass will abort here in order to avoid a possible stack overflow.
   |                          ^^^^^^^^^
   '
   input.scss 1:26  root stylesheet
-<===>
-================================================================================
 <===> mixin/input.scss
 @mixin m {@include m}
 a {@include m}
@@ -32,8 +30,6 @@ LibSass will abort here in order to avoid a possible stack overflow.
   |           ^^^^^^^^^^
   '
   input.scss 1:11  root stylesheet
-<===>
-================================================================================
 <===> content/input.scss
 @mixin m {@include m {@content}}
 a {@include m {b: c}}
@@ -45,8 +41,6 @@ LibSass will abort here in order to avoid a possible stack overflow.
   |           ^^^^^^^^^^
   '
   input.scss 1:11  root stylesheet
-<===>
-================================================================================
 <===> deep_but_finite/input.scss
 @function f($n) {@if $n <= 0 {@return 0} @return f($n - 1) + 1}
 a {b: f(500)}
