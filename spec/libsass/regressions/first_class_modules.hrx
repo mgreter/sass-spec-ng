@@ -132,8 +132,6 @@ Error: get-mixin("m") isn't a valid CSS value.
   '
   input.scss 3:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/css_value/mixin/error-libsass
 Error: get-mixin("m") isn't a valid CSS value.
   ,
@@ -141,6 +139,8 @@ Error: get-mixin("m") isn't a valid CSS value.
   |       ^^^^^^^^^^^^^^^^^
   '
   input.scss 3:7  root stylesheet
+<===>
+================================================================================
 <===> error/css_value/module/input.scss
 @use "sass:meta";
 a {b: meta.get-module(meta)}
@@ -152,8 +152,6 @@ Error: get-module("meta") isn't a valid CSS value.
   '
   input.scss 2:7  root stylesheet
 
-<===>
-================================================================================
 <===> error/css_value/module/error-libsass
 Error: get-module("meta") isn't a valid CSS value.
   ,
@@ -161,6 +159,8 @@ Error: get-module("meta") isn't a valid CSS value.
   |       ^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:7  root stylesheet
+<===>
+================================================================================
 <===> error/load/unknown_built_in/input.scss
 @use "sass:meta";
 $_: meta.load("sass:nope");
@@ -172,8 +172,6 @@ Error: Can't find stylesheet to import.
   '
   input.scss 2:5  root stylesheet
 
-<===>
-================================================================================
 <===> error/load/unknown_built_in/error-libsass
 Error: Can't find stylesheet to import.
   ,
@@ -181,6 +179,8 @@ Error: Can't find stylesheet to import.
   |     ^^^^^^^^^^^^^^^^^^^^^^
   '
   input.scss 2:5  root stylesheet
+<===>
+================================================================================
 <===> error/operation/plus_string/input.scss
 @use "sass:meta";
 a {b: meta.get-module(meta) + "x"}

@@ -33,8 +33,6 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.sass 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> child/before/warning-libsass
 WARNING on line 1, column 1 of input.sass:
 This selector doesn't have any properties and won't be rendered.
@@ -57,6 +55,8 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.sass 2:1  root stylesheet
 
+<===>
+================================================================================
 <===> child/after/input.sass
 a >
 b
@@ -123,8 +123,6 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.sass 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> next_sibling/before/warning-libsass
 WARNING on line 1, column 1 of input.sass:
 This selector doesn't have any properties and won't be rendered.
@@ -147,6 +145,8 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.sass 2:1  root stylesheet
 
+<===>
+================================================================================
 <===> next_sibling/after/input.sass
 a +
 b
@@ -213,8 +213,6 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.sass 2:1  root stylesheet
 
-<===>
-================================================================================
 <===> subsequent_sibling/before/warning-libsass
 WARNING on line 1, column 1 of input.sass:
 This selector doesn't have any properties and won't be rendered.
@@ -237,6 +235,8 @@ More info: https://sass-lang.com/d/bogus-combinators
   '
     input.sass 2:1  root stylesheet
 
+<===>
+================================================================================
 <===> subsequent_sibling/after/input.sass
 a ~
 b

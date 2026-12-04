@@ -53,6 +53,12 @@ a {
 
 <===>
 ================================================================================
+<===> out_of_range/far/options.yml
+# PORTABILITY NOTE: This synthetic far-out-of-range conversion exposes
+# differences in pow for the ProPhoto-RGB transfer function. MinGW/UCRT
+# uses UCRT pow to match the reference; other math libraries may round
+# differently for extreme inputs.
+{}
 <===> out_of_range/far/input.scss
 @use "sass:color";
 a {b: color.to-space(color(srgb -999999 0 0), prophoto-rgb)}
@@ -63,12 +69,6 @@ a {
 }
 
 
-<===> out_of_range/far/options.yml
-# PORTABILITY NOTE: This synthetic far-out-of-range conversion exposes
-# differences in pow for the ProPhoto-RGB transfer function. MinGW/UCRT
-# uses UCRT pow to match the reference; other math libraries may round
-# differently for extreme inputs.
-{}
 <===>
 ================================================================================
 <===> alpha/partial/input.scss
