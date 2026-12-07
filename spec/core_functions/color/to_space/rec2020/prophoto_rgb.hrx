@@ -53,13 +53,42 @@ a {
 
 <===>
 ================================================================================
+<===> out_of_range/moderate/input.scss
+@use "sass:color";
+a {b: color.to-space(color(rec2020 -3 0 0), prophoto-rgb)}
+
+<===> out_of_range/moderate/output.css
+a {
+  b: color(prophoto-rgb -3.9147883164 -0.8552330577 0.1495633112);
+}
+
+<===>
+================================================================================
 <===> out_of_range/far/input.scss
 @use "sass:color";
-a {b: color.to-space(color(rec2020 -999999 0 0), prophoto-rgb)}
+@use "sass:math";
+
+// Extreme values amplify platform-dependent floating-point rounding.
+// Allow 1e-8 relative error, with a minimum absolute tolerance of 1e-6.
+$c: color.to-space(color(rec2020 -999999 0 0), prophoto-rgb);
+a {
+  space: color.space($c);
+  red: math.unit(color.channel($c, "red")) == "" and
+    math.abs(color.channel($c, "red") - -90478633.22359292) < 0.9047863322359292;
+  green: math.unit(color.channel($c, "green")) == "" and
+    math.abs(color.channel($c, "green") - -19766156.402933683) < 0.19766156402933683;
+  blue: math.unit(color.channel($c, "blue")) == "" and
+    math.abs(color.channel($c, "blue") - 3456708.9925307552) < 0.034567089925307552;
+  alpha: color.channel($c, "alpha");
+}
 
 <===> out_of_range/far/output.css
 a {
-  b: color(prophoto-rgb -90478633.22359292 -19766156.402933683 3456708.9925307552);
+  space: prophoto-rgb;
+  red: true;
+  green: true;
+  blue: true;
+  alpha: 1;
 }
 
 <===>

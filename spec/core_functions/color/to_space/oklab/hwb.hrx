@@ -66,22 +66,78 @@ a {
 ================================================================================
 <===> alpha/partial/input.scss
 @use "sass:color";
-a {b: color.to-space(oklab(10% 0.2 0.3 / 0.4), hwb)}
+@use "sass:math";
+
+// Near-zero lightness makes the serialized HSL saturation sensitive to rounding.
+$c: color.to-space(oklab(10% 0.2 0.3 / 0.4), hwb);
+a {
+  space: color.space($c);
+  hue: math.unit(color.channel($c, "hue")) == "deg" and
+    math.abs(color.channel($c, "hue") - 19.0047477469deg) < 0.000001deg;
+  whiteness: math.unit(color.channel($c, "whiteness")) == "%" and
+    math.abs(color.channel($c, "whiteness") - -24.4811915687%) < 0.000001%;
+  blackness: math.unit(color.channel($c, "blackness")) == "%" and
+    math.abs(color.channel($c, "blackness") - 74.7338678127%) < 0.000001%;
+  alpha: color.channel($c, "alpha");
+}
 
 <===> alpha/partial/output.css
 a {
-  b: hsla(19.0047477469, 6337.718112733%, 0.3924703093%, 0.4);
+  space: hwb;
+  hue: true;
+  whiteness: true;
+  blackness: true;
+  alpha: 0.4;
 }
 
 <===>
 ================================================================================
 <===> alpha/transparent/input.scss
 @use "sass:color";
-a {b: color.to-space(oklab(10% 0.2 0.3 / 0.0), hwb)}
+@use "sass:math";
+
+// Near-zero lightness makes the serialized HSL saturation sensitive to rounding.
+$c: color.to-space(oklab(10% 0.2 0.3 / 0.0), hwb);
+a {
+  space: color.space($c);
+  hue: math.unit(color.channel($c, "hue")) == "deg" and
+    math.abs(color.channel($c, "hue") - 19.0047477469deg) < 0.000001deg;
+  whiteness: math.unit(color.channel($c, "whiteness")) == "%" and
+    math.abs(color.channel($c, "whiteness") - -24.4811915687%) < 0.000001%;
+  blackness: math.unit(color.channel($c, "blackness")) == "%" and
+    math.abs(color.channel($c, "blackness") - 74.7338678127%) < 0.000001%;
+  alpha: color.channel($c, "alpha");
+}
 
 <===> alpha/transparent/output.css
 a {
-  b: hsla(19.0047477469, 6337.718112733%, 0.3924703093%, 0);
+  space: hwb;
+  hue: true;
+  whiteness: true;
+  blackness: true;
+  alpha: 0;
+}
+
+<===>
+================================================================================
+<===> alpha/moderate_partial/input.scss
+@use "sass:color";
+a {b: color.to-space(oklab(50% 0.2 -0.3 / 0.4), hwb)}
+
+<===> alpha/moderate_partial/output.css
+a {
+  b: hsla(280.3037190117, 185.1123146142%, 35.6118905914%, 0.4);
+}
+
+<===>
+================================================================================
+<===> alpha/moderate_transparent/input.scss
+@use "sass:color";
+a {b: color.to-space(oklab(50% 0.2 -0.3 / 0), hwb)}
+
+<===> alpha/moderate_transparent/output.css
+a {
+  b: hsla(280.3037190117, 185.1123146142%, 35.6118905914%, 0);
 }
 
 <===>

@@ -64,13 +64,42 @@ a {
 
 <===>
 ================================================================================
+<===> out_of_range/moderate/input.scss
+@use "sass:color";
+a {b: color.to-space(lch(10% 300 0deg), hwb)}
+
+<===> out_of_range/moderate/output.css
+a {
+  b: hsl(330.290152564, 389.2381642743%, 25.5699753501%);
+}
+
+<===>
+================================================================================
 <===> out_of_range/far/input.scss
 @use "sass:color";
-a {b: color.to-space(lch(10% 999999 0deg), hwb)}
+@use "sass:math";
+
+// Extreme values amplify platform-dependent floating-point rounding.
+// Allow 1e-8 relative error, with a minimum absolute tolerance of 1e-6.
+$c: color.to-space(lch(10% 999999 0deg), hwb);
+a {
+  space: color.space($c);
+  hue: math.unit(color.channel($c, "hue")) == "deg" and
+    math.abs(color.channel($c, "hue") - 329.4283545837deg) < 0.000003294283545837deg;
+  whiteness: math.unit(color.channel($c, "whiteness")) == "%" and
+    math.abs(color.channel($c, "whiteness") - -1377656.942103648%) < 0.01377656942103648%;
+  blackness: math.unit(color.channel($c, "blackness")) == "%" and
+    math.abs(color.channel($c, "blackness") - -2237259.957642176%) < 0.02237259957642176%;
+  alpha: color.channel($c, "alpha");
+}
 
 <===> out_of_range/far/output.css
 a {
-  b: hsl(149.4283545837, 420.5938588221%, 429851.5077692638%);
+  space: hwb;
+  hue: true;
+  whiteness: true;
+  blackness: true;
+  alpha: 1;
 }
 
 <===>

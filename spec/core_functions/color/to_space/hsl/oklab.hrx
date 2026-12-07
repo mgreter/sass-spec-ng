@@ -64,13 +64,42 @@ a {
 
 <===>
 ================================================================================
+<===> out_of_range/moderate/input.scss
+@use "sass:color";
+a {b: color.to-space(hsl(20deg 300% 50%), oklab)}
+
+<===> out_of_range/moderate/output.css
+a {
+  b: color-mix(in oklab, color(xyz 1.8624396205 0.9811885205 -0.8547702581) 100%, black);
+}
+
+<===>
+================================================================================
 <===> out_of_range/far/input.scss
 @use "sass:color";
-a {b: color.to-space(hsl(20deg 999999% 50%), oklab)}
+@use "sass:math";
+
+// Extreme values amplify platform-dependent floating-point rounding.
+// Allow 1e-8 relative error, with a minimum absolute tolerance of 1e-6.
+$c: color.to-space(hsl(20deg 999999% 50%), oklab);
+a {
+  space: color.space($c);
+  lightness: math.unit(color.channel($c, "lightness")) == "%" and
+    math.abs(color.channel($c, "lightness") - 39340.6351699264%) < 0.000393406351699264%;
+  a: math.unit(color.channel($c, "a")) == "" and
+    math.abs(color.channel($c, "a") - 49.0298490574) < 0.000001;
+  b: math.unit(color.channel($c, "b")) == "" and
+    math.abs(color.channel($c, "b") - 858.3775973886) < 0.000008583775973886;
+  alpha: color.channel($c, "alpha");
+}
 
 <===> out_of_range/far/output.css
 a {
-  b: color-mix(in oklab, color(xyz 136956388.39988744 59264689.52803929 -623200798.6169884) 100%, black);
+  space: oklab;
+  lightness: true;
+  a: true;
+  b: true;
+  alpha: 1;
 }
 
 <===>

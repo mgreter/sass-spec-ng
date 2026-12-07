@@ -53,13 +53,51 @@ a {
 
 <===>
 ================================================================================
+<===> out_of_range/moderate/input.scss
+@use "sass:color";
+a {b: color.to-space(color(display-p3 -3 0 0), lch)}
+
+<===> out_of_range/moderate/output.css
+a {
+  b: color-mix(in lch, color(xyz -6.2426241355 -2.9377054755 0) 100%, black);
+}
+
+<===>
+================================================================================
 <===> out_of_range/far/input.scss
 @use "sass:color";
-a {b: color.to-space(color(display-p3 -999999 0 0), lch)}
+@use "sass:math";
+
+// Extreme LCH-to-XYZ roundtrips amplify host libm rounding differences.
+$c: color.to-space(color(display-p3 -999999 0 0), lch);
+$xyz: color.to-space($c, xyz);
+a {
+  space: color.space($c);
+  lightness: math.unit(color.channel($c, "lightness")) == "%" and
+    math.abs(color.channel($c, "lightness") - -48128377930644528%) < 1000000000%;
+  chroma: math.unit(color.channel($c, "chroma")) == "" and
+    math.abs(color.channel($c, "chroma") - 265328286467854496) < 10000000000;
+  hue: math.unit(color.channel($c, "hue")) == "deg" and
+    math.abs(color.channel($c, "hue") - 198.2247048133deg) < 0.00001deg;
+  x: math.unit(color.channel($xyz, "x")) == "" and
+    math.abs(color.channel($xyz, "x") - -107482896009634.61) < 10000000;
+  y: math.unit(color.channel($xyz, "y")) == "" and
+    math.abs(color.channel($xyz, "y") - -50580183886727.57) < 10000000;
+  z: math.unit(color.channel($xyz, "z")) == "" and
+    math.abs(color.channel($xyz, "z")) < 500000000;
+  alpha: color.channel($c, "alpha");
+}
 
 <===> out_of_range/far/output.css
 a {
-  b: color-mix(in lch, color(xyz -107482896009634.61 -50580183886727.57 -376620475.52490234) 100%, black);
+  space: lch;
+  lightness: true;
+  chroma: true;
+  hue: true;
+  x: true;
+  y: true;
+  z: true;
+  alpha: 1;
 }
 
 <===>

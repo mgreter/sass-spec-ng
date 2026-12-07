@@ -64,13 +64,42 @@ a {
 
 <===>
 ================================================================================
+<===> out_of_range/moderate/input.scss
+@use "sass:color";
+a {b: color.to-space(hwb(20deg 300% -250%), srgb-linear)}
+
+<===> out_of_range/moderate/output.css
+a {
+  b: color(srgb-linear 18.4590416206 14.5742946558 12.8298332501);
+}
+
+<===>
+================================================================================
 <===> out_of_range/far/input.scss
 @use "sass:color";
-a {b: color.to-space(hwb(20deg 999999% -999950%), srgb-linear)}
+@use "sass:math";
+
+// Extreme values amplify platform-dependent floating-point rounding.
+// Allow 1e-8 relative error, with a minimum absolute tolerance of 1e-6.
+$c: color.to-space(hwb(20deg 999999% -999950%), srgb-linear);
+a {
+  space: color.space($c);
+  red: math.unit(color.channel($c, "red")) == "" and
+    math.abs(color.channel($c, "red") - 3501482364.2479005) < 35.014823642479005;
+  green: math.unit(color.channel($c, "green")) == "" and
+    math.abs(color.channel($c, "green") - 3501196665.942984) < 35.01196665942984;
+  blue: math.unit(color.channel($c, "blue")) == "" and
+    math.abs(color.channel($c, "blue") - 3501053821.890021) < 35.01053821890021;
+  alpha: color.channel($c, "alpha");
+}
 
 <===> out_of_range/far/output.css
 a {
-  b: color(srgb-linear 3501482364.2479005 3501196665.942984 3501053821.890021);
+  space: srgb-linear;
+  red: true;
+  green: true;
+  blue: true;
+  alpha: 1;
 }
 
 <===>
