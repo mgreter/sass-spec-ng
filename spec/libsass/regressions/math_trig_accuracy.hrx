@@ -1,19 +1,36 @@
 <===> input.scss
 @use "sass:math";
+
+// Dart's native atan2 uses the host math library. Older glibc returns the
+// adjacent double to UCRT and newer glibc for these inputs.
+@function expected-atan2($value) {
+  @return $value == 114038880000946416deg or $value == 114038880000946432deg;
+}
+
 a {
   math-sin: math.sin(-5589671069.75615) * 10000000000000000;
   math-cos: math.cos(-5589671069.75615) * 10000000000000000;
-  math-atan2: math.atan2(0.10402144584804773, 0.5157082695513964) * 10000000000000000;
+  math-atan2: expected-atan2(math.atan2(0.10402144584804773, 0.5157082695513964) * 10000000000000000);
   calc-sin: calc(sin(-5589671069.75615) * 10000000000000000);
   calc-cos: calc(cos(-5589671069.75615) * 10000000000000000);
-  calc-atan2: calc(atan2(0.10402144584804773, 0.5157082695513964) * 10000000000000000);
+  calc-atan2: expected-atan2(calc(atan2(0.10402144584804773, 0.5157082695513964) * 10000000000000000));
+  below: expected-atan2(114038880000946400deg);
+  lower: expected-atan2(114038880000946416deg);
+  upper: expected-atan2(114038880000946432deg);
+  above: expected-atan2(114038880000946448deg);
+  wrong-unit: expected-atan2(114038880000946432px);
 }
 <===> output.css
 a {
   math-sin: -593651533080088.9;
   math-cos: 9982363340275270;
-  math-atan2: 114038880000946432deg;
+  math-atan2: true;
   calc-sin: -593651533080088.9;
   calc-cos: 9982363340275270;
-  calc-atan2: 114038880000946432deg;
+  calc-atan2: true;
+  below: false;
+  lower: true;
+  upper: true;
+  above: false;
+  wrong-unit: false;
 }
