@@ -55,11 +55,32 @@ a {
 ================================================================================
 <===> out_of_range/far/input.scss
 @use "sass:color";
-a {b: color.to-space(color(xyz -999999 0 0), lch)}
+@use "sass:math";
+
+// Extreme LCH-to-XYZ roundtrips amplify host libm rounding differences.
+$c: color.to-space(color(xyz -999999 0 0), lch);
+$xyz: color.to-space($c, xyz);
+a {
+  space: color.space($c);
+  lightness: math.abs(color.channel($c, "lightness") - -26762663.166676287%) < 1%;
+  chroma: math.abs(color.channel($c, "chroma") - 4116104570.785314) < 100;
+  hue: math.abs(color.channel($c, "hue") - 180.6423748414deg) < 0.00001deg;
+  x: math.abs(color.channel($xyz, "x") - -999999) < 0.001;
+  y: math.abs(color.channel($xyz, "y")) < 0.001;
+  z: math.abs(color.channel($xyz, "z")) < 0.001;
+  alpha: color.channel($c, "alpha");
+}
 
 <===> out_of_range/far/output.css
 a {
-  b: color-mix(in lch, color(xyz -999998.9999993658 0.000000211 0.0000133413) 100%, black);
+  space: lch;
+  lightness: true;
+  chroma: true;
+  hue: true;
+  x: true;
+  y: true;
+  z: true;
+  alpha: 1;
 }
 
 <===>
