@@ -53,13 +53,42 @@ a {
 
 <===>
 ================================================================================
+<===> out_of_range/moderate/input.scss
+@use "sass:color";
+a {b: color.to-space(color(a98-rgb -3 0 0), oklch)}
+
+<===> out_of_range/moderate/output.css
+a {
+  b: color-mix(in oklch, color(xyz -6.4598234307 -3.3308464564 -0.3028042233) 100%, black);
+}
+
+<===>
+================================================================================
 <===> out_of_range/far/input.scss
 @use "sass:color";
-a {b: color.to-space(color(a98-rgb -999999 0 0), oklch)}
+@use "sass:math";
+
+// Extreme values amplify platform-dependent floating-point rounding.
+// Allow 1e-8 relative error, with a minimum absolute tolerance of 1e-6.
+$c: color.to-space(color(a98-rgb -999999 0 0), oklch);
+a {
+  space: color.space($c);
+  lightness: math.unit(color.channel($c, "lightness")) == "%" and
+    math.abs(color.channel($c, "lightness") - -1757539.8451090413%) < 0.017575398451090413%;
+  chroma: math.unit(color.channel($c, "chroma")) == "" and
+    math.abs(color.channel($c, "chroma") - 7212.1156992605) < 0.000072121156992605;
+  hue: math.unit(color.channel($c, "hue")) == "deg" and
+    math.abs(color.channel($c, "hue") - 209.2338802796deg) < 0.000002092338802796deg;
+  alpha: color.channel($c, "alpha");
+}
 
 <===> out_of_range/far/output.css
 a {
-  b: color-mix(in oklch, color(xyz -9041452038524.746 -4661998707364.316 -423818064305.855) 100%, black);
+  space: oklch;
+  lightness: true;
+  chroma: true;
+  hue: true;
+  alpha: 1;
 }
 
 <===>

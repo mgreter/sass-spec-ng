@@ -64,13 +64,42 @@ a {
 
 <===>
 ================================================================================
+<===> out_of_range/moderate/input.scss
+@use "sass:color";
+a {b: color.to-space(hsl(20deg 300% 50%), xyz)}
+
+<===> out_of_range/moderate/output.css
+a {
+  b: color(xyz 1.8624396205 0.9811885205 -0.8547702581);
+}
+
+<===>
+================================================================================
 <===> out_of_range/far/input.scss
 @use "sass:color";
-a {b: color.to-space(hsl(20deg 999999% 50%), xyz)}
+@use "sass:math";
+
+// Extreme values amplify platform-dependent floating-point rounding.
+// Allow 1e-8 relative error, with a minimum absolute tolerance of 1e-6.
+$c: color.to-space(hsl(20deg 999999% 50%), xyz);
+a {
+  space: color.space($c);
+  x: math.unit(color.channel($c, "x")) == "" and
+    math.abs(color.channel($c, "x") - 136956388.39988744) < 1.3695638839988744;
+  y: math.unit(color.channel($c, "y")) == "" and
+    math.abs(color.channel($c, "y") - 59264689.52803937) < 0.5926468952803937;
+  z: math.unit(color.channel($c, "z")) == "" and
+    math.abs(color.channel($c, "z") - -623200798.6169885) < 6.232007986169885;
+  alpha: color.channel($c, "alpha");
+}
 
 <===> out_of_range/far/output.css
 a {
-  b: color(xyz 136956388.39988744 59264689.52803937 -623200798.6169885);
+  space: xyz;
+  x: true;
+  y: true;
+  z: true;
+  alpha: 1;
 }
 
 <===>

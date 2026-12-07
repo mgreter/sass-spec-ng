@@ -53,13 +53,42 @@ a {
 
 <===>
 ================================================================================
+<===> out_of_range/moderate/input.scss
+@use "sass:color";
+a {b: color.to-space(oklab(50% -3 0), rec2020)}
+
+<===> out_of_range/moderate/output.css
+a {
+  b: color(rec2020 -1.1263708477 1.1301655558 0.7172379928);
+}
+
+<===>
+================================================================================
 <===> out_of_range/far/input.scss
 @use "sass:color";
-a {b: color.to-space(oklab(50% -999999 0), rec2020)}
+@use "sass:math";
+
+// Extreme values amplify platform-dependent floating-point rounding.
+// Allow 1e-8 relative error, with a minimum absolute tolerance of 1e-6.
+$c: color.to-space(oklab(50% -999999 0), rec2020);
+a {
+  space: color.space($c);
+  red: math.unit(color.channel($c, "red")) == "" and
+    math.abs(color.channel($c, "red") - -13712704.330516009) < 0.13712704330516009;
+  green: math.unit(color.channel($c, "green")) == "" and
+    math.abs(color.channel($c, "green") - 9615330.225098789) < 0.09615330225098789;
+  blue: math.unit(color.channel($c, "blue")) == "" and
+    math.abs(color.channel($c, "blue") - 3020647.9352328237) < 0.030206479352328237;
+  alpha: color.channel($c, "alpha");
+}
 
 <===> out_of_range/far/output.css
 a {
-  b: color(rec2020 -13712704.330516009 9615330.225098789 3020647.9352328237);
+  space: rec2020;
+  red: true;
+  green: true;
+  blue: true;
+  alpha: 1;
 }
 
 <===>

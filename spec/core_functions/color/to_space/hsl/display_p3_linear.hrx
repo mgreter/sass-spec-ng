@@ -64,13 +64,42 @@ a {
 
 <===>
 ================================================================================
+<===> out_of_range/moderate/input.scss
+@use "sass:color";
+a {b: color.to-space(hsl(20deg 300% 50%), display-p3-linear)}
+
+<===> out_of_range/moderate/output.css
+a {
+  b: color(display-p3-linear 4.0743497296 0.164438941 -0.825895211);
+}
+
+<===>
+================================================================================
 <===> out_of_range/far/input.scss
 @use "sass:color";
-a {b: color.to-space(hsl(20deg 999999% 50%), display-p3-linear)}
+@use "sass:math";
+
+// Extreme values amplify platform-dependent floating-point rounding.
+// Allow 1e-8 relative error, with a minimum absolute tolerance of 1e-6.
+$c: color.to-space(hsl(20deg 999999% 50%), display-p3-linear);
+a {
+  space: color.space($c);
+  red: math.unit(color.channel($c, "red")) == "" and
+    math.abs(color.channel($c, "red") - 537271853.0796515) < 5.372718530796515;
+  green: math.unit(color.channel($c, "green")) == "" and
+    math.abs(color.channel($c, "green") - -23862998.295472123) < 0.23862998295472123;
+  blue: math.unit(color.channel($c, "blue")) == "" and
+    math.abs(color.channel($c, "blue") - -595936217.097023) < 5.95936217097023;
+  alpha: color.channel($c, "alpha");
+}
 
 <===> out_of_range/far/output.css
 a {
-  b: color(display-p3-linear 537271853.0796515 -23862998.295472123 -595936217.097023);
+  space: display-p3-linear;
+  red: true;
+  green: true;
+  blue: true;
+  alpha: 1;
 }
 
 <===>

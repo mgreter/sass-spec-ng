@@ -53,22 +53,44 @@ a {
 
 <===>
 ================================================================================
+<===> out_of_range/moderate/input.scss
+@use "sass:color";
+a {b: color.to-space(color(srgb -3 0 0), prophoto-rgb)}
+
+<===> out_of_range/moderate/output.css
+a {
+  b: color(prophoto-rgb -2.898470586 -1.1380135843 -0.4273843828);
+}
+
+<===>
+================================================================================
 <===> out_of_range/far/input.scss
 @use "sass:color";
-a {b: color.to-space(color(srgb -999999 0 0), prophoto-rgb)}
+@use "sass:math";
+
+// Extreme values amplify platform-dependent floating-point rounding.
+// Allow 1e-8 relative error, with a minimum absolute tolerance of 1e-6.
+$c: color.to-space(color(srgb -999999 0 0), prophoto-rgb);
+a {
+  space: color.space($c);
+  red: math.unit(color.channel($c, "red")) == "" and
+    math.abs(color.channel($c, "red") - -65386295.193253286) < 0.65386295193253286;
+  green: math.unit(color.channel($c, "green")) == "" and
+    math.abs(color.channel($c, "green") - -25672329.57753762) < 0.2567232957753762;
+  blue: math.unit(color.channel($c, "blue")) == "" and
+    math.abs(color.channel($c, "blue") - -9641319.650744053) < 0.09641319650744053;
+  alpha: color.channel($c, "alpha");
+}
 
 <===> out_of_range/far/output.css
 a {
-  b: color(prophoto-rgb -65386295.193253286 -25672329.57753762 -9641319.650744053);
+  space: prophoto-rgb;
+  red: true;
+  green: true;
+  blue: true;
+  alpha: 1;
 }
 
-
-<===> out_of_range/far/options.yml
-# PORTABILITY NOTE: This synthetic far-out-of-range conversion exposes
-# differences in pow for the ProPhoto-RGB transfer function. MinGW/UCRT
-# uses UCRT pow to match the reference; other math libraries may round
-# differently for extreme inputs.
-{}
 <===>
 ================================================================================
 <===> alpha/partial/input.scss

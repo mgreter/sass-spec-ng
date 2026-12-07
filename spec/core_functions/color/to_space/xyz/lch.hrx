@@ -53,6 +53,17 @@ a {
 
 <===>
 ================================================================================
+<===> out_of_range/moderate/input.scss
+@use "sass:color";
+a {b: color.to-space(color(xyz -3 0 0), lch)}
+
+<===> out_of_range/moderate/output.css
+a {
+  b: color-mix(in lch, color(xyz -3 0 0) 100%, black);
+}
+
+<===>
+================================================================================
 <===> out_of_range/far/input.scss
 @use "sass:color";
 @use "sass:math";
@@ -62,12 +73,18 @@ $c: color.to-space(color(xyz -999999 0 0), lch);
 $xyz: color.to-space($c, xyz);
 a {
   space: color.space($c);
-  lightness: math.abs(color.channel($c, "lightness") - -26762663.166676287%) < 1%;
-  chroma: math.abs(color.channel($c, "chroma") - 4116104570.785314) < 100;
-  hue: math.abs(color.channel($c, "hue") - 180.6423748414deg) < 0.00001deg;
-  x: math.abs(color.channel($xyz, "x") - -999999) < 0.001;
-  y: math.abs(color.channel($xyz, "y")) < 0.001;
-  z: math.abs(color.channel($xyz, "z")) < 0.001;
+  lightness: math.unit(color.channel($c, "lightness")) == "%" and
+    math.abs(color.channel($c, "lightness") - -26762663.166676287%) < 1%;
+  chroma: math.unit(color.channel($c, "chroma")) == "" and
+    math.abs(color.channel($c, "chroma") - 4116104570.785314) < 100;
+  hue: math.unit(color.channel($c, "hue")) == "deg" and
+    math.abs(color.channel($c, "hue") - 180.6423748414deg) < 0.00001deg;
+  x: math.unit(color.channel($xyz, "x")) == "" and
+    math.abs(color.channel($xyz, "x") - -999999) < 0.001;
+  y: math.unit(color.channel($xyz, "y")) == "" and
+    math.abs(color.channel($xyz, "y")) < 0.001;
+  z: math.unit(color.channel($xyz, "z")) == "" and
+    math.abs(color.channel($xyz, "z")) < 0.001;
   alpha: color.channel($c, "alpha");
 }
 
