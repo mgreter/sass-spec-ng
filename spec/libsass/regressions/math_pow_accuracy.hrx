@@ -25,21 +25,42 @@ a {
 ================================================================================
 <===> integer_exponent/input.scss
 @use "sass:math";
+
+// FreeBSD libm returns the adjacent lower double for 11^20.
+@function expected-pow($value) {
+  @return $value == 672749994932560000000 or $value == 672749994932560100000;
+}
+
 a {
-  b: math.pow(11, 20);
+  b: expected-pow(math.pow(11, 20));
+  below: expected-pow(672749994932559806464);
+  lower: expected-pow(672749994932559937536);
+  upper: expected-pow(672749994932560068608);
+  above: expected-pow(672749994932560199680);
+  wrong-unit: expected-pow(672749994932560100000px);
   c: math.pow(11, 25);
   d: math.pow(13, 40);
 }
 <===> integer_exponent/output.css
 a {
-  b: 672749994932560100000;
+  b: true;
+  below: false;
+  lower: true;
+  upper: true;
+  above: false;
+  wrong-unit: false;
   c: 108347059433883730000000000;
   d: 361188648084531400000000000000000000000000000;
 }
 
 <===> integer_exponent/output-libsass.css
 a {
-  b: 672749994932560100000;
+  b: true;
+  below: false;
+  lower: true;
+  upper: true;
+  above: false;
+  wrong-unit: false;
   c: 108347059433883730000000000;
   d: 361188648084531400000000000000000000000000000;
 }
