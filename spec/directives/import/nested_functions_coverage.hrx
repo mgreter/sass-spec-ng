@@ -1,4 +1,4 @@
-<===> input.scss
+<===> basic/input.scss
 a {
   @import "other";
   x: one();
@@ -7,13 +7,13 @@ a {
   @include second;
 }
 
-<===> _other.scss
+<===> basic/_other.scss
 @function one() { @return 1; }
 @function two() { @return 2; }
 @mixin first { first: 3; }
 @mixin second { second: 4; }
 
-<===> output.css
+<===> basic/output.css
 a {
   x: 1;
   y: 2;
@@ -21,7 +21,7 @@ a {
   second: 4;
 }
 
-<===> warning
+<===> basic/warning
 DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
 
 More info and automated migrator: https://sass-lang.com/d/import
@@ -32,9 +32,10 @@ More info and automated migrator: https://sass-lang.com/d/import
   '
     input.scss 2:11  root stylesheet
 
-<===> warning-libsass
+<===> basic/warning-libsass
 
-
+<===>
+================================================================================
 <===> overrides/input.scss
 a {
   @import "other";
@@ -100,7 +101,8 @@ More info and automated migrator: https://sass-lang.com/d/import
 
 <===> overrides/warning-libsass
 
-
+<===>
+================================================================================
 <===> at-root/input.scss
 a {
   @at-root {
@@ -135,7 +137,8 @@ More info and automated migrator: https://sass-lang.com/d/import
 
 <===> at-root/warning-libsass
 
-
+<===>
+================================================================================
 <===> content/input.scss
 @mixin wrapper { @content; }
 @include wrapper {
